@@ -323,3 +323,219 @@ ansi = [
   "#00495b",
   "#2d1b1a",
 ]
+
+[[palette]]
+slug = "remilia-scarlet"
+subject = "touhou-project/remilia-scarlet"
+
+[palette.colors]
+background = "#201513"
+foreground = "#e0e1f1"
+cursor = "#d9564a"
+selection_background = "#57030a"
+ansi = [
+  "#2d211f",
+  "#de7974",
+  "#d6c312",
+  "#ffa855",
+  "#a985de",
+  "#ef91d8",
+  "#7abb6f",
+  "#e6cfcc",
+
+  "#857370",
+  "#efa1a3",
+  "#fddc17",
+  "#ffd5b0",
+  "#b79fe7",
+  "#ffbeeb",
+  "#98d689",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#1c1f2a"
+cursor = "#af372e"
+selection_background = "#ffcbc7"
+ansi = [
+  "#fff0ee",
+  "#ac3e3c",
+  "#395922",
+  "#955300",
+  "#7a47c2",
+  "#a53493",
+  "#1e5c1c",
+  "#362927",
+
+  "#857370",
+  "#8a3c41",
+  "#2f491c",
+  "#724d27",
+  "#6242a0",
+  "#803c71",
+  "#134d10",
+  "#2d1b19",
+]
+
+[[palette]]
+slug = "izayoi-sakuya"
+subject = "touhou-project/izayoi-sakuya"
+
+[palette.colors]
+background = "#15171f"
+foreground = "#e2e2e2"
+cursor = "#487bf2"
+selection_background = "#0d1b73"
+ansi = [
+  "#21232b",
+  "#f1659b",
+  "#67d872",
+  "#f6ad75",
+  "#5499e7",
+  "#b3a5ff",
+  "#00bbdb",
+  "#d3d4de",
+
+  "#757780",
+  "#ff97ba",
+  "#68f6b8",
+  "#fad7be",
+  "#79afeb",
+  "#d4cbff",
+  "#57d6f5",
+  "#ebedfe",
+]
+
+[palette.colors.light]
+background = "#faf8ff"
+foreground = "#1e2020"
+cursor = "#1c5ad0"
+selection_background = "#d1d4fc"
+ansi = [
+  "#f3f3fd",
+  "#b62968",
+  "#005e1d",
+  "#93531b",
+  "#0465b0",
+  "#714ac3",
+  "#005868",
+  "#2a2c33",
+
+  "#757780",
+  "#982a59",
+  "#004c32",
+  "#6d4e35",
+  "#14588e",
+  "#564c8a",
+  "#004957",
+  "#1b1f2b",
+]
+
+[[palette]]
+slug = "kochiya-sanae"
+subject = "touhou-project/kochiya-sanae"
+
+[palette.colors]
+background = "#121913"
+foreground = "#d8e6d7"
+cursor = "#58b675"
+selection_background = "#0f147e"
+ansi = [
+  "#1e251f",
+  "#e17551",
+  "#86d297",
+  "#d8b86d",
+  "#9291c6",
+  "#ef97ac",
+  "#72b8ad",
+  "#cfd7cc",
+
+  "#717971",
+  "#ff9a78",
+  "#87f589",
+  "#fdd984",
+  "#8da8e4",
+  "#fec1ce",
+  "#82d5c8",
+  "#e3f2e2",
+]
+
+[palette.colors.light]
+background = "#f4fcf1"
+foreground = "#172219"
+cursor = "#1d8247"
+selection_background = "#d3d4fc"
+ansi = [
+  "#eef6eb",
+  "#a44727",
+  "#075d2e",
+  "#7c5f1e",
+  "#5c5ca1",
+  "#a2435f",
+  "#025a52",
+  "#272e27",
+
+  "#717971",
+  "#953510",
+  "#004e14",
+  "#6d5006",
+  "#325392",
+  "#7e4352",
+  "#004b44",
+  "#162219",
+]
+
+[[palette]]
+slug = "alice-margatroid"
+subject = "touhou-project/alice-margatroid"
+
+[palette.colors]
+background = "#18180e"
+foreground = "#e6e4c9"
+cursor = "#d5d687"
+selection_background = "#353c5b"
+ansi = [
+  "#242419",
+  "#ed6f45",
+  "#83d46d",
+  "#edb12c",
+  "#7b97c9",
+  "#ff8eb0",
+  "#00bfb5",
+  "#d7d5c4",
+
+  "#797869",
+  "#efa1a3",
+  "#abee97",
+  "#ffd97a",
+  "#6cb0e2",
+  "#ffc1d0",
+  "#6ed8c9",
+  "#f1efd4",
+]
+
+[palette.colors.light]
+background = "#fdfae8"
+foreground = "#202010"
+cursor = "#747632"
+selection_background = "#cfd5fc"
+ansi = [
+  "#f7f4e2",
+  "#ac4019",
+  "#095e00",
+  "#825d00",
+  "#486492",
+  "#b03364",
+  "#005a55",
+  "#2d2d21",
+
+  "#797869",
+  "#8a3c41",
+  "#0f4d08",
+  "#6e4f00",
+  "#005a85",
+  "#7d4258",
+  "#004b44",
+  "#20200f",
+]

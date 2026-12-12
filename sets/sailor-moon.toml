@@ -269,3 +269,57 @@ ansi = [
   "#004b43",
   "#291e0e",
 ]
+
+[[palette]]
+slug = "chiba-mamoru"
+subject = "sailor-moon/chiba-mamoru"
+
+[palette.colors]
+background = "#1a161d"
+foreground = "#ebdef0"
+cursor = "#b295c9"
+selection_background = "#424b11"
+ansi = [
+  "#27222a",
+  "#ee689d",
+  "#5bd7a1",
+  "#f7ac71",
+  "#8392da",
+  "#caa3d6",
+  "#64b2ec",
+  "#dbd1dc",
+
+  "#7c757e",
+  "#ff96bf",
+  "#68f6b8",
+  "#fbd6bb",
+  "#9aa9de",
+  "#f0c3f6",
+  "#8ecdff",
+  "#f7e9fb",
+]
+
+[palette.colors.light]
+background = "#fff7fe"
+foreground = "#241d2a"
+cursor = "#8561a4"
+selection_background = "#d4dca7"
+ansi = [
+  "#fbf0fc",
+  "#b32c6a",
+  "#005c3e",
+  "#935318",
+  "#445cbd",
+  "#7f5191",
+  "#00557f",
+  "#2f2a32",
+
+  "#7c757e",
+  "#98275f",
+  "#004c32",
+  "#6f4e32",
+  "#3b5194",
+  "#72427e",
+  "#00466a",
+  "#241d29",
+]

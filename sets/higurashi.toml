@@ -215,3 +215,165 @@ ansi = [
   "#004b40",
   "#251f0d",
 ]
+
+[[palette]]
+slug = "maebara-keiichi"
+subject = "higurashi/maebara-keiichi"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fbdbd6"
+cursor = "#957b77"
+selection_background = "#353e4b"
+ansi = [
+  "#2e211f",
+  "#d77b8b",
+  "#c5c751",
+  "#ffa939",
+  "#a886d9",
+  "#e796d6",
+  "#7dba79",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9a9a",
+  "#e0e375",
+  "#ffd6a8",
+  "#b9a0e2",
+  "#ffbeee",
+  "#9fd496",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#745c58"
+selection_background = "#cfd8e8"
+ansi = [
+  "#fff0ee",
+  "#a34358",
+  "#37591f",
+  "#8e5700",
+  "#794abb",
+  "#9c3e8f",
+  "#075d32",
+  "#362927",
+
+  "#857370",
+  "#963237",
+  "#2c4a18",
+  "#714d1d",
+  "#634498",
+  "#803c74",
+  "#004d31",
+  "#2d1b19",
+]
+
+[[palette]]
+slug = "sonozaki-shion"
+subject = "higurashi/sonozaki-shion"
+
+[palette.colors]
+background = "#121914"
+foreground = "#d7e7d8"
+cursor = "#83d3a1"
+selection_background = "#1d4141"
+ansi = [
+  "#1e2620",
+  "#e8724a",
+  "#67d872",
+  "#dcb760",
+  "#4f9ecb",
+  "#b6a3f8",
+  "#73b8a9",
+  "#ced7ce",
+
+  "#717972",
+  "#ff9c7b",
+  "#7ef68f",
+  "#e2e194",
+  "#45b5ef",
+  "#d4cbfb",
+  "#8ed4c4",
+  "#e2f2e4",
+]
+
+[palette.colors.light]
+background = "#f3fcf2"
+foreground = "#152319"
+cursor = "#308055"
+selection_background = "#b9dede"
+ansi = [
+  "#edf6ec",
+  "#a9431f",
+  "#005e1d",
+  "#7f5e0d",
+  "#006a94",
+  "#6a4fc1",
+  "#075b4e",
+  "#262e28",
+
+  "#717972",
+  "#943613",
+  "#004e1b",
+  "#6b5010",
+  "#005b7f",
+  "#564d86",
+  "#004b41",
+  "#15221a",
+]
+
+[[palette]]
+slug = "hanyuu"
+subject = "higurashi/hanyuu"
+
+[palette.colors]
+background = "#17171e"
+foreground = "#e4e0f2"
+cursor = "#bab6f3"
+selection_background = "#862022"
+ansi = [
+  "#24232b",
+  "#f0669a",
+  "#59d7a0",
+  "#efaf7e",
+  "#6a94ec",
+  "#cf9aff",
+  "#4eb6e2",
+  "#d6d3de",
+
+  "#787680",
+  "#ff999b",
+  "#8ff0c1",
+  "#fbd6bb",
+  "#97a9e5",
+  "#dec8ff",
+  "#96ceeb",
+  "#f0ebfe",
+]
+
+[palette.colors.light]
+background = "#fcf8ff"
+foreground = "#1f1e2b"
+cursor = "#6d69b7"
+selection_background = "#ffcbc7"
+ansi = [
+  "#f6f2fd",
+  "#b52a67",
+  "#005c3e",
+  "#8d5627",
+  "#2c60bb",
+  "#863cc8",
+  "#005772",
+  "#2c2b33",
+
+  "#787680",
+  "#963139",
+  "#004c33",
+  "#6f4e32",
+  "#34519e",
+  "#61488a",
+  "#00485f",
+  "#1f1e2b",
+]

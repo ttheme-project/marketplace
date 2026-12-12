@@ -323,3 +323,111 @@ ansi = [
   "#094763",
   "#251c29",
 ]
+
+[[palette]]
+slug = "eugeo"
+subject = "sword-art-online/eugeo"
+
+[palette.colors]
+background = "#1d170c"
+foreground = "#e1e2e6"
+cursor = "#efc67c"
+selection_background = "#1a4852"
+ansi = [
+  "#292318",
+  "#f16d40",
+  "#9fd050",
+  "#d7bb00",
+  "#6c97da",
+  "#fc90ac",
+  "#4cbf92",
+  "#dfd3c1",
+
+  "#807667",
+  "#ff9c7c",
+  "#b9ed69",
+  "#fcdc19",
+  "#52b1ec",
+  "#fdc2cf",
+  "#6adbac",
+  "#feebd0",
+]
+
+[palette.colors.light]
+background = "#fff8f3"
+foreground = "#1d2023"
+cursor = "#8d6d2c"
+selection_background = "#b3deea"
+ansi = [
+  "#fff2e0",
+  "#af3d13",
+  "#305b0f",
+  "#805d00",
+  "#3664a3",
+  "#ad375e",
+  "#005c40",
+  "#322b1f",
+
+  "#807667",
+  "#943614",
+  "#264b09",
+  "#6e4f00",
+  "#005a83",
+  "#7c4353",
+  "#004c35",
+  "#271e0d",
+]
+
+[[palette]]
+slug = "yui"
+subject = "sword-art-online/yui"
+
+[palette.colors]
+background = "#1c161d"
+foreground = "#eeddee"
+cursor = "#e0cbe1"
+selection_background = "#3f484b"
+ansi = [
+  "#282229",
+  "#ed68a2",
+  "#dac607",
+  "#f7ac71",
+  "#7c90ec",
+  "#cf9cf4",
+  "#3bb6f4",
+  "#ddd1db",
+
+  "#7e747d",
+  "#ff95c1",
+  "#e9e199",
+  "#fbd6bc",
+  "#97a7f5",
+  "#e8c5ff",
+  "#83cfff",
+  "#fae9fa",
+]
+
+[palette.colors.light]
+background = "#fff7fb"
+foreground = "#261c28"
+cursor = "#816b85"
+selection_background = "#cfd9dc"
+ansi = [
+  "#fdf0fa",
+  "#b12e6f",
+  "#395922",
+  "#935318",
+  "#3557d9",
+  "#8643b9",
+  "#005679",
+  "#312a31",
+
+  "#7e747d",
+  "#9b2559",
+  "#314820",
+  "#6f4e33",
+  "#314bb4",
+  "#6b4489",
+  "#004765",
+  "#261c28",
+]

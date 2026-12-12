@@ -215,3 +215,57 @@ ansi = [
   "#034761",
   "#2b1b22",
 ]
+
+[[palette]]
+slug = "ushiromiya-maria"
+subject = "umineko/ushiromiya-maria"
+
+[palette.colors]
+background = "#20150f"
+foreground = "#fbddcb"
+cursor = "#b07347"
+selection_background = "#463379"
+ansi = [
+  "#2d211a",
+  "#f5696a",
+  "#b4cb55",
+  "#eab32e",
+  "#9e88e4",
+  "#e69ac3",
+  "#6fbc80",
+  "#e5d0c5",
+
+  "#84746a",
+  "#efa1a4",
+  "#cce87b",
+  "#ffd88a",
+  "#b29dff",
+  "#ffbeea",
+  "#8fd79c",
+  "#ffeade",
+]
+
+[palette.colors.light]
+background = "#fff8f5"
+foreground = "#2c1c11"
+cursor = "#8b542b"
+selection_background = "#ded1fa"
+ansi = [
+  "#fff1ea",
+  "#c02131",
+  "#345a19",
+  "#805d00",
+  "#6c4bcb",
+  "#9a4579",
+  "#005d34",
+  "#362a22",
+
+  "#84746a",
+  "#8a3c42",
+  "#294a11",
+  "#6d5000",
+  "#5b39c1",
+  "#803c70",
+  "#004c2c",
+  "#2c1c11",
+]

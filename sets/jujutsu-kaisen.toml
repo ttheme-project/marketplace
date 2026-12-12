@@ -377,3 +377,57 @@ ansi = [
   "#1f4566",
   "#2d1b18",
 ]
+
+[[palette]]
+slug = "okkotsu-yuta"
+subject = "jujutsu-kaisen/okkotsu-yuta"
+
+[palette.colors]
+background = "#11191c"
+foreground = "#e2e2e2"
+cursor = "#94d0e9"
+selection_background = "#374347"
+ansi = [
+  "#1d2528",
+  "#f1649a",
+  "#45d99d",
+  "#afc43f",
+  "#009bf8",
+  "#b8a3fc",
+  "#14bcce",
+  "#ced6da",
+
+  "#70787d",
+  "#ff99bb",
+  "#50f8b4",
+  "#cfe561",
+  "#54b5ec",
+  "#d2ccff",
+  "#14daee",
+  "#e1f0f8",
+]
+
+[palette.colors.light]
+background = "#f3faff"
+foreground = "#1e2020"
+cursor = "#3c7a90"
+selection_background = "#ccd9de"
+ansi = [
+  "#edf5fa",
+  "#b62868",
+  "#005c3e",
+  "#805d00",
+  "#0067a7",
+  "#6b4dc5",
+  "#005962",
+  "#252d31",
+
+  "#70787c",
+  "#972b59",
+  "#004c32",
+  "#6f5000",
+  "#005b80",
+  "#5a4b87",
+  "#004a51",
+  "#142127",
+]

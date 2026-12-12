@@ -161,3 +161,57 @@ ansi = [
   "#004b43",
   "#2a1d0f",
 ]
+
+[[palette]]
+slug = "okabe-rintarou"
+subject = "steins-gate/okabe-rintarou"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#e3e2e2"
+cursor = "#967f3a"
+selection_background = "#2a2e32"
+ansi = [
+  "#282318",
+  "#e97149",
+  "#a7ce54",
+  "#e2b62a",
+  "#00a5b8",
+  "#f394ac",
+  "#4cbf8c",
+  "#ddd3c1",
+
+  "#7d7667",
+  "#fb9c7d",
+  "#c3eb73",
+  "#f7da8b",
+  "#45bac9",
+  "#fdc2cf",
+  "#96d4b1",
+  "#faedd0",
+]
+
+[palette.colors.light]
+background = "#fff8f0"
+foreground = "#1f2020"
+cursor = "#74601d"
+selection_background = "#d4d7dc"
+ansi = [
+  "#fdf3e0",
+  "#a9421e",
+  "#315a12",
+  "#805d00",
+  "#006e7b",
+  "#a63f5f",
+  "#005c3d",
+  "#302c20",
+
+  "#7d7667",
+  "#923817",
+  "#274b0d",
+  "#6d5110",
+  "#005e68",
+  "#7c4353",
+  "#084c32",
+  "#251f0d",
+]

@@ -215,3 +215,111 @@ ansi = [
   "#004860",
   "#2d1b19",
 ]
+
+[[palette]]
+slug = "ikari-shinji"
+subject = "evangelion/ikari-shinji"
+
+[palette.colors]
+background = "#201514"
+foreground = "#dae3f1"
+cursor = "#688fb6"
+selection_background = "#4a4359"
+ansi = [
+  "#1f242a",
+  "#f2649a",
+  "#6cd4a4",
+  "#b1c360",
+  "#5999e5",
+  "#c59ffb",
+  "#3ebbcd",
+  "#d0d5dd",
+
+  "#72777f",
+  "#ff99bb",
+  "#9aeec4",
+  "#d2e583",
+  "#7eafe7",
+  "#dcc9ff",
+  "#62d6e7",
+  "#e5effc",
+]
+
+[palette.colors.light]
+background = "#f7f9ff"
+foreground = "#17202a"
+cursor = "#426a8f"
+selection_background = "#ddd3ee"
+ansi = [
+  "#eff4fc",
+  "#b72767",
+  "#005c3e",
+  "#815e00",
+  "#1565ae",
+  "#7a46c2",
+  "#005963",
+  "#272d33",
+
+  "#72777f",
+  "#972b59",
+  "#004c33",
+  "#6e5000",
+  "#1f578a",
+  "#5e4989",
+  "#004a52",
+  "#17202a",
+]
+
+[[palette]]
+slug = "makinami-mari-illustrious"
+subject = "evangelion/makinami-mari-illustrious"
+
+[palette.colors]
+background = "#201515"
+foreground = "#d5e5ec"
+cursor = "#77b6ca"
+selection_background = "#881737"
+ansi = [
+  "#1d2528",
+  "#f2639a",
+  "#a7cb94",
+  "#c2c12f",
+  "#7d92e0",
+  "#c9a3d7",
+  "#71b7ba",
+  "#cdd6da",
+
+  "#70787c",
+  "#ff98bb",
+  "#b5eba2",
+  "#f5de21",
+  "#6faeff",
+  "#f6c1f0",
+  "#8fd1e1",
+  "#e0f1f7",
+]
+
+[palette.colors.light]
+background = "#f2fbff"
+foreground = "#132227"
+cursor = "#397a8d"
+selection_background = "#ffcad0"
+ansi = [
+  "#ecf5f9",
+  "#b72768",
+  "#39582c",
+  "#815e00",
+  "#3b5cc3",
+  "#7e5193",
+  "#00595c",
+  "#252d30",
+
+  "#70787c",
+  "#972a59",
+  "#1e4c15",
+  "#6e4f00",
+  "#00569b",
+  "#784077",
+  "#004955",
+  "#132226",
+]

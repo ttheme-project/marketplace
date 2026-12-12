@@ -323,3 +323,165 @@ ansi = [
   "#004d27",
   "#2b1d0f",
 ]
+
+[[palette]]
+slug = "morgana"
+subject = "persona-5/morgana"
+
+[palette.colors]
+background = "#12181d"
+foreground = "#d9e3f0"
+cursor = "#3387c3"
+selection_background = "#573528"
+ansi = [
+  "#1f242a",
+  "#f2649a",
+  "#6cd4a4",
+  "#d5ba46",
+  "#5699e4",
+  "#c3a0fc",
+  "#3dbbcb",
+  "#d0d5dd",
+
+  "#72787e",
+  "#ff98bb",
+  "#99eec4",
+  "#d2e583",
+  "#7dafe6",
+  "#dbc9ff",
+  "#61d7e6",
+  "#e5effc",
+]
+
+[palette.colors.light]
+background = "#f7f9ff"
+foreground = "#17212a"
+cursor = "#00679e"
+selection_background = "#ffccba"
+ansi = [
+  "#eff4fc",
+  "#b72767",
+  "#005c3e",
+  "#805d00",
+  "#0d65ad",
+  "#7847c4",
+  "#005962",
+  "#272d33",
+
+  "#72787e",
+  "#972a59",
+  "#004c33",
+  "#6e5000",
+  "#1e5889",
+  "#5d4a8a",
+  "#004a51",
+  "#17212a",
+]
+
+[[palette]]
+slug = "okumura-haru"
+subject = "persona-5/okumura-haru"
+
+[palette.colors]
+background = "#201510"
+foreground = "#fcdcce"
+cursor = "#b27152"
+selection_background = "#303d5b"
+ansi = [
+  "#2d211b",
+  "#f46c4d",
+  "#ccc542",
+  "#ffa93a",
+  "#8f8beb",
+  "#ff8aca",
+  "#75b995",
+  "#e6d0c7",
+
+  "#85736c",
+  "#ff9c85",
+  "#e9e15b",
+  "#ffd6ab",
+  "#a5a1ff",
+  "#ffc0d7",
+  "#90d5b0",
+  "#ffeae1",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1c13"
+cursor = "#8d5336"
+selection_background = "#cad7fc"
+ansi = [
+  "#fff1eb",
+  "#b63416",
+  "#385921",
+  "#8e5700",
+  "#574fd6",
+  "#b22681",
+  "#125b3e",
+  "#362924",
+
+  "#85736c",
+  "#943520",
+  "#2e491a",
+  "#714d21",
+  "#4940c2",
+  "#7f415c",
+  "#004c32",
+  "#2d1b13",
+]
+
+[[palette]]
+slug = "akechi-goro"
+subject = "persona-5/akechi-goro"
+
+[palette.colors]
+background = "#1e160d"
+foreground = "#e5e3d5"
+cursor = "#d9a866"
+selection_background = "#564332"
+ansi = [
+  "#2b2218",
+  "#ef7044",
+  "#b4cb5a",
+  "#e2b467",
+  "#a48bc1",
+  "#e79cad",
+  "#76b98f",
+  "#e2d2c2",
+
+  "#817568",
+  "#ff9d7c",
+  "#cfe872",
+  "#ffd799",
+  "#baa1d8",
+  "#fdc2cf",
+  "#91d5a9",
+  "#ffebd5",
+]
+
+[palette.colors.light]
+background = "#fff8f4"
+foreground = "#202017"
+cursor = "#936a2f"
+selection_background = "#eed2bb"
+ansi = [
+  "#fff1e4",
+  "#ac4017",
+  "#335918",
+  "#815d18",
+  "#74559b",
+  "#9a495f",
+  "#155b39",
+  "#332b20",
+
+  "#817567",
+  "#943714",
+  "#2a4a12",
+  "#714e05",
+  "#64468b",
+  "#7c4353",
+  "#004d2c",
+  "#291d0e",
+]

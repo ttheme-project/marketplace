@@ -269,3 +269,57 @@ ansi = [
   "#0c4760",
   "#281c26",
 ]
+
+[[palette]]
+slug = "frisk"
+subject = "undertale/frisk"
+
+[palette.colors]
+background = "#13181e"
+foreground = "#dae3f1"
+cursor = "#67a4e0"
+selection_background = "#471915"
+ansi = [
+  "#1f242a",
+  "#cc7f98",
+  "#4bd89e",
+  "#b3c17a",
+  "#7498c7",
+  "#f389f4",
+  "#4bbac3",
+  "#d0d5dd",
+
+  "#73777f",
+  "#e8a3b8",
+  "#96efc4",
+  "#d5e3a1",
+  "#8baed9",
+  "#e0c7ff",
+  "#8cd2da",
+  "#e6effc",
+]
+
+[palette.colors.light]
+background = "#f8f9ff"
+foreground = "#17202a"
+cursor = "#3174ad"
+selection_background = "#ffcbc5"
+ansi = [
+  "#f0f4fc",
+  "#964b66",
+  "#005c3e",
+  "#7d5f1b",
+  "#416591",
+  "#a527ae",
+  "#00595f",
+  "#282d33",
+
+  "#73777f",
+  "#843d57",
+  "#004c34",
+  "#6b5117",
+  "#33577d",
+  "#63478a",
+  "#004a50",
+  "#18202a",
+]
