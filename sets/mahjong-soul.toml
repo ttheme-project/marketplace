@@ -269,3 +269,57 @@ ansi = [
   "#004e19",
   "#2a1d0f",
 ]
+
+[[palette]]
+slug = "kujou-riu"
+subject = "mahjong-soul/kujou-riu"
+
+[palette.colors]
+background = "#211512"
+foreground = "#fddbd5"
+cursor = "#e56049"
+selection_background = "#762e47"
+ansi = [
+  "#2e211e",
+  "#f56965",
+  "#d7c419",
+  "#f8ab62",
+  "#ad80ed",
+  "#ff8ac9",
+  "#72bc77",
+  "#e6cfcb",
+
+  "#85736f",
+  "#ff9a95",
+  "#f0e066",
+  "#ffd5b3",
+  "#c297ff",
+  "#ffc0dd",
+  "#8cd890",
+  "#ffe9e5",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#b53c28"
+selection_background = "#ffc9d6"
+ansi = [
+  "#fff0ee",
+  "#c0212b",
+  "#395922",
+  "#915512",
+  "#7f3ad8",
+  "#b22780",
+  "#0e5d24",
+  "#372926",
+
+  "#857370",
+  "#963232",
+  "#2e491b",
+  "#724d2a",
+  "#6e2dc1",
+  "#7f4062",
+  "#004e1a",
+  "#2d1b17",
+]
