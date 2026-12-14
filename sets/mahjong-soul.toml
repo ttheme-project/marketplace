@@ -215,3 +215,57 @@ ansi = [
   "#004d31",
   "#2d1b18",
 ]
+
+[[palette]]
+slug = "mikami-chiori"
+subject = "mahjong-soul/mikami-chiori"
+
+[palette.colors]
+background = "#1f160d"
+foreground = "#f8dec7"
+cursor = "#edb376"
+selection_background = "#3c3e3e"
+ansi = [
+  "#2b2218",
+  "#ee6f66",
+  "#bfca1d",
+  "#f5ae2e",
+  "#6f9ac0",
+  "#fc8ebc",
+  "#72bc77",
+  "#e3d1c3",
+
+  "#837568",
+  "#f0a489",
+  "#dae63f",
+  "#ffd796",
+  "#8fadf0",
+  "#ffc1d6",
+  "#8fd791",
+  "#ffead9",
+]
+
+[palette.colors.light]
+background = "#fff8f4"
+foreground = "#2a1d0f"
+cursor = "#986832"
+selection_background = "#d7d7d7"
+ansi = [
+  "#fff1e7",
+  "#bb2c2b",
+  "#36591d",
+  "#865b00",
+  "#3b678b",
+  "#af3271",
+  "#0e5d24",
+  "#342a20",
+
+  "#837568",
+  "#884024",
+  "#2c4a16",
+  "#714e00",
+  "#2552a0",
+  "#7e415a",
+  "#004e19",
+  "#2a1d0f",
+]
