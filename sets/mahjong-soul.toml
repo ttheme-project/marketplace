@@ -107,3 +107,57 @@ ansi = [
   "#114d1e",
   "#2d1b19",
 ]
+
+[[palette]]
+slug = "nikaidou-miki"
+subject = "mahjong-soul/nikaidou-miki"
+
+[palette.colors]
+background = "#1c161c"
+foreground = "#efddee"
+cursor = "#a66cb3"
+selection_background = "#5b3b61"
+ansi = [
+  "#282129",
+  "#f06795",
+  "#d7c537",
+  "#f7ac72",
+  "#8c89fa",
+  "#e392f9",
+  "#45b5f4",
+  "#ddd1db",
+
+  "#7e747d",
+  "#ff97b6",
+  "#cde592",
+  "#ffd798",
+  "#9aa6f7",
+  "#efc2ff",
+  "#8aceff",
+  "#fbe8f9",
+]
+
+[palette.colors.light]
+background = "#fff7fb"
+foreground = "#261c28"
+cursor = "#834c91"
+selection_background = "#efccf1"
+ansi = [
+  "#fdf0fa",
+  "#b62a62",
+  "#395922",
+  "#935319",
+  "#5248ed",
+  "#9b2cbe",
+  "#00567b",
+  "#312a31",
+
+  "#7e747d",
+  "#982b55",
+  "#2a4a12",
+  "#714e03",
+  "#3749b6",
+  "#724089",
+  "#004768",
+  "#261c28",
+]
