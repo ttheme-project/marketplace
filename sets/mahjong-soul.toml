@@ -53,3 +53,57 @@ ansi = [
   "#024d33",
   "#2d1b18",
 ]
+
+[[palette]]
+slug = "kaguyahime"
+subject = "mahjong-soul/kaguyahime"
+
+[palette.colors]
+background = "#201513"
+foreground = "#fddbd7"
+cursor = "#da574c"
+selection_background = "#5c3f43"
+ansi = [
+  "#2d211f",
+  "#f4686e",
+  "#d3c44b",
+  "#ffa85e",
+  "#ab85d5",
+  "#ef95c0",
+  "#83b97a",
+  "#e6cfcc",
+
+  "#857371",
+  "#ff9b8f",
+  "#f0e063",
+  "#ffd5b6",
+  "#c29bec",
+  "#ffc0db",
+  "#9dd593",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b19"
+cursor = "#af3830"
+selection_background = "#f7cdd2"
+ansi = [
+  "#fff0ee",
+  "#bf2337",
+  "#395822",
+  "#985100",
+  "#7d49b6",
+  "#a33e76",
+  "#105c33",
+  "#362927",
+
+  "#857371",
+  "#95342b",
+  "#2e491b",
+  "#724d2d",
+  "#6d3aa5",
+  "#7f4060",
+  "#114d1e",
+  "#2d1b19",
+]
