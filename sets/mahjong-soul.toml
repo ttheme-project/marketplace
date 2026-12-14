@@ -1,0 +1,55 @@
+"$schema" = "https://www.schemastore.org/ttheme-set.json"
+
+[[palette]]
+slug = "ichihime"
+subject = "mahjong-soul/ichihime"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#f79585"
+selection_background = "#6c3643"
+ansi = [
+  "#2e211e",
+  "#f46873",
+  "#ccc468",
+  "#ffa851",
+  "#9889e6",
+  "#ff8cbe",
+  "#8ab783",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b8e",
+  "#e9e081",
+  "#ffd6a9",
+  "#ae9ffd",
+  "#ffc0d7",
+  "#a5d29d",
+  "#ffe9e5",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#bb5141"
+selection_background = "#ffcad3"
+ansi = [
+  "#fff0ee",
+  "#be233d",
+  "#385921",
+  "#945300",
+  "#654dcf",
+  "#b12d73",
+  "#1e5b3b",
+  "#362927",
+
+  "#857370",
+  "#95342a",
+  "#2e491a",
+  "#714d1e",
+  "#563dbe",
+  "#7f415c",
+  "#024d33",
+  "#2d1b18",
+]
