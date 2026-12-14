@@ -1,0 +1,55 @@
+"$schema" = "https://www.schemastore.org/ttheme-set.json"
+
+[[palette]]
+slug = "femme-soule"
+subject = "pukey-goddess-shot-trick/femme-soule"
+
+[palette.colors]
+background = "#201517"
+foreground = "#fadbe1"
+cursor = "#d8849b"
+selection_background = "#4d4447"
+ansi = [
+  "#2c2123",
+  "#d28077",
+  "#d1c460",
+  "#fda863",
+  "#8d92c7",
+  "#ff8fa4",
+  "#7db0e2",
+  "#e4cfd3",
+
+  "#847376",
+  "#f2a296",
+  "#eadf89",
+  "#ffd5b5",
+  "#a1a8dd",
+  "#ffc0db",
+  "#a2caf5",
+  "#ffe8ec",
+]
+
+[palette.colors.light]
+background = "#fff8f8"
+foreground = "#2c1b1f"
+cursor = "#af4e6d"
+selection_background = "#e2d4d7"
+ansi = [
+  "#fff0f2",
+  "#a1473f",
+  "#395822",
+  "#975107",
+  "#565da3",
+  "#ae365e",
+  "#165480",
+  "#35292c",
+
+  "#847376",
+  "#8b3d32",
+  "#2e491a",
+  "#724d2c",
+  "#455092",
+  "#7f4060",
+  "#184569",
+  "#2c1b1f",
+]
