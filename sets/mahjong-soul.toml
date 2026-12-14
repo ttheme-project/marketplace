@@ -161,3 +161,57 @@ ansi = [
   "#004768",
   "#261c28",
 ]
+
+[[palette]]
+slug = "fujita-kana"
+subject = "mahjong-soul/fujita-kana"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#f2c8c1"
+selection_background = "#7c2a36"
+ansi = [
+  "#2e211e",
+  "#f26885",
+  "#c5c751",
+  "#ffa939",
+  "#a886d9",
+  "#e796d6",
+  "#7dba79",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9a9a",
+  "#dfe375",
+  "#ffd6a8",
+  "#b99fe2",
+  "#ffbeee",
+  "#9fd496",
+  "#ffe9e5",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#936760"
+selection_background = "#ffcacd"
+ansi = [
+  "#fff0ee",
+  "#bb2651",
+  "#37591f",
+  "#8e5700",
+  "#794abb",
+  "#9c3e8f",
+  "#075d32",
+  "#362927",
+
+  "#857370",
+  "#963237",
+  "#2c4a18",
+  "#714d1d",
+  "#644399",
+  "#803c74",
+  "#004d31",
+  "#2d1b18",
+]
