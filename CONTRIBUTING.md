@@ -5,15 +5,17 @@ Thank you for helping make ttheme's palettes better!
 ## Before you start
 
 - **One palette per pull request, and at most three open at a time.**
-- **The work and the character come first.** The list of works and characters
-  palettes are of is
+- **Ask for a work or a character the lists lack.** The list of works and
+  characters palettes are of is
   [aninames' authority](https://github.com/ttheme-project/aninames/blob/main/authority/README.md),
-  `authority/works/<work>.toml`, one file per work. Every built-in palette's
-  subject is in it, so a palette of a new work or character waits until the
-  record is there and ttheme takes a version of aninames that holds it. Ask for
-  the record with
+  `authority/works/<work>.toml`, one file per work. A palette whose work or
+  character it lacks is not refused: its shelf is named by the work's id until
+  aninames holds it. Ask for the record with
   [an issue](https://github.com/ttheme-project/aninames/issues/new/choose); it is
   added once it has been talked over.
+- **Write a pull request for the person who reads it.** They come to it without
+  your context: say plainly which palette it adds or changes and why, keep it
+  short, and be kind.
 - **You do not need this repository to share a palette.** Every palette you make
   lives in a marketplace of your own, which anyone can add once you publish it:
   [Make a Palette](https://ttheme.dev/docs/guide/make) covers it. Open a pull
@@ -71,9 +73,9 @@ When preparing your pull request:
 
 - **Name it well.** Its `slug` is lowercase letters, digits and single hyphens,
   at most 40 characters, and no other palette of its work has it. A palette of a
-  character takes the character's `id` for its `slug`. `subject` names a work or
-  a character, as `<work>/<character>`; one aninames' authority lacks is not
-  refused: its shelf is named by the work's id until aninames holds it.
+  character aninames holds takes the character's `id` for its `slug`. `subject`
+  names a work or a character, as `<work>/<character>`, and the set's file is
+  named by its work.
 - **Put the character's colors in `cursor`, `selection` and `foreground`**, which
   every screen and card draws a palette by; an ANSI color holds one only where
   its hue fits that color's role.
