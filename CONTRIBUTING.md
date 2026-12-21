@@ -26,12 +26,6 @@ All activity in ttheme-project is subject to our
 
 ### Things we will not merge
 
-- **Character art, or any other asset made of a character.** This repository
-  does not accept, host or redistribute character art, wallpapers, vector traces
-  or any other asset made of a character, transparent PNGs least of all. Color
-  values carry no copyright, so a palette named after a character is safe to
-  share; a character image is a different thing entirely, and this project stays
-  out of distributing it.
 - **Links, or anything but color values, names and post numbers.** A palette is
   twenty hex colors in each mode, the work or character it is of and, optionally,
   the numbers of booru posts that suit it as a background. That is the whole
