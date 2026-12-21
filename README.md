@@ -11,11 +11,7 @@ format, and how a palette is made from a character's official art, are in
 
 ## Adding or changing a palette
 
-One palette per pull request, with color values and post numbers only: no
-images, links or any other asset. The `ttheme-palette` skill in the ttheme
-repository makes one against a checkout of this repository
-(`bun src/bin.ts palette make --in ../marketplace`). The contrast checks are
-advice here as for any marketplace: `ttheme check` shows a palette's numbers.
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
