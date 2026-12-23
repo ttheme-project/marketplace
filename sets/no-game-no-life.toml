@@ -323,3 +323,111 @@ ansi = [
   "#004c3e",
   "#172217",
 ]
+
+[[palette]]
+slug = "schwi"
+subject = "no-game-no-life/schwi"
+
+[palette.colors]
+background = "#1f1519"
+foreground = "#f8dbe4"
+cursor = "#c65e8e"
+selection_background = "#431444"
+ansi = [
+  "#2c2125",
+  "#d27d8a",
+  "#d6c42b",
+  "#ecaf73",
+  "#8a93c6",
+  "#d1a1d0",
+  "#6db3e0",
+  "#e3d0d5",
+
+  "#837378",
+  "#efa1a3",
+  "#efe06c",
+  "#ffd5af",
+  "#9fa8dd",
+  "#f4c2f3",
+  "#9accf2",
+  "#ffe8ee",
+]
+
+[palette.colors.light]
+background = "#fff8f8"
+foreground = "#2b1b21"
+cursor = "#a03f6e"
+selection_background = "#f3cbed"
+ansi = [
+  "#fff0f3",
+  "#9e4757",
+  "#395922",
+  "#885925",
+  "#515fa2",
+  "#855088",
+  "#00567a",
+  "#35292d",
+
+  "#837378",
+  "#8a3c41",
+  "#2e491b",
+  "#724d26",
+  "#425093",
+  "#76417a",
+  "#044767",
+  "#2b1b21",
+]
+
+[[palette]]
+slug = "riku"
+subject = "no-game-no-life/riku"
+
+[palette.colors]
+background = "#1c151c"
+foreground = "#f0dded"
+cursor = "#ddafe0"
+selection_background = "#732e56"
+ansi = [
+  "#292129",
+  "#e67657",
+  "#d8c514",
+  "#faaa6b",
+  "#8d92c6",
+  "#d0a1d1",
+  "#00bdce",
+  "#ded1da",
+
+  "#7e747d",
+  "#ff9a98",
+  "#ebe18a",
+  "#fdd5b8",
+  "#a2a8dd",
+  "#f3c2f3",
+  "#8ed1de",
+  "#fce8f9",
+]
+
+[palette.colors.light]
+background = "#fff7fa"
+foreground = "#271c27"
+cursor = "#945e9c"
+selection_background = "#fdc9e0"
+ansi = [
+  "#fef0fa",
+  "#a74428",
+  "#395922",
+  "#965211",
+  "#565ea2",
+  "#85508a",
+  "#005962",
+  "#312a31",
+
+  "#7e747d",
+  "#963235",
+  "#2e491a",
+  "#714d30",
+  "#464f92",
+  "#75417b",
+  "#004953",
+  "#271c27",
+]
