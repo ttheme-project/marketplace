@@ -377,3 +377,327 @@ ansi = [
   "#81d0fd",
   "#ffe8ec",
 ]
+
+[[palette]]
+slug = "charlotte"
+subject = "madoka-magica/charlotte"
+
+[palette.colors]
+background = "#201515"
+foreground = "#fcdbdb"
+cursor = "#e0757b"
+selection_background = "#8a0a04"
+ansi = [
+  "#2d2021",
+  "#f46871",
+  "#ccc54c",
+  "#efb04b",
+  "#b67cee",
+  "#fe88d7",
+  "#74b0f1",
+  "#e6cfcf",
+
+  "#857373",
+  "#ff9a98",
+  "#e8e16f",
+  "#ffd5b8",
+  "#bf9ceb",
+  "#ffbfe5",
+  "#9fcbfd",
+  "#ffe9e8",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1b"
+cursor = "#b9414d"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff0f0",
+  "#be233a",
+  "#385921",
+  "#875a00",
+  "#8a30d9",
+  "#b31d91",
+  "#00538b",
+  "#362929",
+
+  "#857373",
+  "#963235",
+  "#2e491a",
+  "#724c2f",
+  "#6a3ca4",
+  "#7f3e6a",
+  "#084571",
+  "#2d1b1b",
+]
+
+[[palette]]
+slug = "tamaki-iroha"
+subject = "madoka-magica/tamaki-iroha"
+
+[palette.colors]
+background = "#201517"
+foreground = "#fadbe1"
+cursor = "#f484a4"
+selection_background = "#514255"
+ansi = [
+  "#2c2123",
+  "#e47575",
+  "#d1c427",
+  "#e6b271",
+  "#8390e4",
+  "#dc99e8",
+  "#4eb3f8",
+  "#e4cfd3",
+
+  "#847376",
+  "#fb9c9b",
+  "#e9e161",
+  "#fdd5b9",
+  "#9ba7ee",
+  "#f3c1f9",
+  "#8ecdff",
+  "#ffe8ec",
+]
+
+[palette.colors.light]
+background = "#fff8f8"
+foreground = "#2c1b1f"
+cursor = "#c4426f"
+selection_background = "#e6d1e8"
+ansi = [
+  "#fff0f2",
+  "#b1383e",
+  "#385821",
+  "#845b23",
+  "#4458cc",
+  "#923fa7",
+  "#005580",
+  "#35292c",
+
+  "#847376",
+  "#933538",
+  "#2e491a",
+  "#714d31",
+  "#3a4caa",
+  "#763f82",
+  "#00466a",
+  "#2c1b1f",
+]
+
+[[palette]]
+slug = "alina-gray"
+subject = "madoka-magica/alina-gray"
+
+[palette.colors]
+background = "#18180e"
+foreground = "#e4e4c9"
+cursor = "#a5ad55"
+selection_background = "#291e58"
+ansi = [
+  "#242419",
+  "#e9734b",
+  "#99d24a",
+  "#f3ad5c",
+  "#36a0cc",
+  "#c7a2e6",
+  "#7cb898",
+  "#d6d5c4",
+
+  "#787869",
+  "#ff9c7c",
+  "#dbe38a",
+  "#ffd5ac",
+  "#00b9ef",
+  "#f0c5ec",
+  "#97d4b3",
+  "#f0efd4",
+]
+
+[palette.colors.light]
+background = "#fcfae8"
+foreground = "#1f2110"
+cursor = "#707725"
+selection_background = "#dbd2fb"
+ansi = [
+  "#f6f4e3",
+  "#a8431f",
+  "#2e5a0c",
+  "#8d5708",
+  "#006b8e",
+  "#7c4ea6",
+  "#1e5a40",
+  "#2c2d21",
+
+  "#787869",
+  "#943614",
+  "#2c4a16",
+  "#724d23",
+  "#005c79",
+  "#714572",
+  "#0a4c33",
+  "#1f2110",
+]
+
+[[palette]]
+slug = "nanami-yachiyo"
+subject = "madoka-magica/nanami-yachiyo"
+
+[palette.colors]
+background = "#16171f"
+foreground = "#e2e1f3"
+cursor = "#727bca"
+selection_background = "#373d94"
+ansi = [
+  "#23232b",
+  "#e2719a",
+  "#83d0ab",
+  "#c7c003",
+  "#6799d3",
+  "#cea2d6",
+  "#71b4cf",
+  "#d5d3de",
+
+  "#777680",
+  "#f99abb",
+  "#aee9cb",
+  "#eeddb7",
+  "#7ab2d8",
+  "#f8c1ee",
+  "#8fd0e2",
+  "#edecfe",
+]
+
+[palette.colors.light]
+background = "#fbf8ff"
+foreground = "#1d1f2b"
+cursor = "#4d58b9"
+selection_background = "#d3d4fc"
+ansi = [
+  "#f4f2fd",
+  "#a93a68",
+  "#005c3f",
+  "#815e00",
+  "#30669d",
+  "#834f91",
+  "#00576e",
+  "#2b2b34",
+
+  "#777680",
+  "#932f5a",
+  "#0f4b36",
+  "#5f5436",
+  "#195a7c",
+  "#794075",
+  "#004956",
+  "#1e1f2b",
+]
+
+[[palette]]
+slug = "futaba-sana"
+subject = "madoka-magica/futaba-sana"
+
+[palette.colors]
+background = "#101918"
+foreground = "#d4e7e2"
+cursor = "#93dacd"
+selection_background = "#40484a"
+ansi = [
+  "#1c2624",
+  "#e4744e",
+  "#00db9f",
+  "#d8b86d",
+  "#319fda",
+  "#b8a3fb",
+  "#6fb6c5",
+  "#ccd7d3",
+
+  "#6f7976",
+  "#ff9b7a",
+  "#64f6b7",
+  "#e1df97",
+  "#74b2df",
+  "#d2ccff",
+  "#72d6d7",
+  "#dff2ed",
+]
+
+[palette.colors.light]
+background = "#f1fcf8"
+foreground = "#122320"
+cursor = "#367d73"
+selection_background = "#d0d9db"
+ansi = [
+  "#ecf6f2",
+  "#a64523",
+  "#005c41",
+  "#7c5f1e",
+  "#006a97",
+  "#6b4ec4",
+  "#005965",
+  "#252e2c",
+
+  "#6f7976",
+  "#953612",
+  "#004c32",
+  "#6b5117",
+  "#065a83",
+  "#5a4b87",
+  "#004a4b",
+  "#122320",
+]
+
+[[palette]]
+slug = "oktavia-von-seckendorff"
+subject = "madoka-magica/oktavia-von-seckendorff"
+
+[palette.colors]
+background = "#201517"
+foreground = "#fadbe0"
+cursor = "#d1597b"
+selection_background = "#162749"
+ansi = [
+  "#2d2123",
+  "#f46879",
+  "#7dd29f",
+  "#ffaa10",
+  "#a184f1",
+  "#f68aeb",
+  "#54b3f8",
+  "#e4cfd2",
+
+  "#847376",
+  "#ff99a4",
+  "#b2f295",
+  "#fdd5b8",
+  "#afa1ec",
+  "#ffbdf4",
+  "#94ccff",
+  "#ffe8eb",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2c1b1f"
+cursor = "#a93a5c"
+selection_background = "#cad7fc"
+ansi = [
+  "#fff0f1",
+  "#be2343",
+  "#005c37",
+  "#895900",
+  "#7041de",
+  "#a826a5",
+  "#005581",
+  "#35292b",
+
+  "#847376",
+  "#973042",
+  "#154d01",
+  "#714d30",
+  "#5844a7",
+  "#80397c",
+  "#00466d",
+  "#2c1b1f",
+]
