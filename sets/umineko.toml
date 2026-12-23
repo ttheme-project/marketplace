@@ -377,3 +377,111 @@ ansi = [
   "#004958",
   "#1c1f2b",
 ]
+
+[[palette]]
+slug = "ushiromiya-jessica"
+subject = "umineko/ushiromiya-jessica"
+
+[palette.colors]
+background = "#1d170c"
+foreground = "#f2e0c5"
+cursor = "#e4bd73"
+selection_background = "#643a49"
+ansi = [
+  "#292318",
+  "#f16e40",
+  "#b1cd30",
+  "#e5b600",
+  "#00a6af",
+  "#ff8fa4",
+  "#40bf9b",
+  "#dfd3c1",
+
+  "#7f7667",
+  "#ff9c7b",
+  "#cdea4c",
+  "#f9da8a",
+  "#00bec7",
+  "#fec2cf",
+  "#60dbb5",
+  "#feecd0",
+]
+
+[palette.colors.light]
+background = "#fff8f2"
+foreground = "#271e0d"
+cursor = "#8d6d2c"
+selection_background = "#ffc9d9"
+ansi = [
+  "#fff2e0",
+  "#ae3e12",
+  "#345a19",
+  "#805d00",
+  "#006e75",
+  "#ae365e",
+  "#005b47",
+  "#322b1f",
+
+  "#7f7667",
+  "#943613",
+  "#2a4a13",
+  "#6c500f",
+  "#005f63",
+  "#7d4353",
+  "#004c3a",
+  "#271e0d",
+]
+
+[[palette]]
+slug = "ushiromiya-george"
+subject = "umineko/ushiromiya-george"
+
+[palette.colors]
+background = "#18180e"
+foreground = "#e5e4c9"
+cursor = "#b6b971"
+selection_background = "#2d3b42"
+ansi = [
+  "#242419",
+  "#ea734b",
+  "#9cd147",
+  "#d1ba6e",
+  "#36a0cc",
+  "#fd8fac",
+  "#7db897",
+  "#d7d5c4",
+
+  "#787869",
+  "#ff9c7b",
+  "#b3ef64",
+  "#fbd7ab",
+  "#00b9ef",
+  "#ffc2cb",
+  "#98d3b2",
+  "#f1efd4",
+]
+
+[palette.colors.light]
+background = "#fcfae8"
+foreground = "#202110"
+cursor = "#737635"
+selection_background = "#cad9e2"
+ansi = [
+  "#f7f4e2",
+  "#a9431f",
+  "#2f5b0e",
+  "#7c5f1e",
+  "#006b8e",
+  "#af365f",
+  "#1f5a3f",
+  "#2d2d21",
+
+  "#787869",
+  "#943613",
+  "#254b08",
+  "#6e4f21",
+  "#005c79",
+  "#7e434e",
+  "#0e4c33",
+  "#202110",
+]
