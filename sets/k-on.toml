@@ -269,3 +269,111 @@ ansi = [
   "#004b43",
   "#192216",
 ]
+
+[[palette]]
+slug = "hirasawa-ui"
+subject = "k-on/hirasawa-ui"
+
+[palette.colors]
+background = "#1a180d"
+foreground = "#ebe2c6"
+cursor = "#e3d284"
+selection_background = "#683c1b"
+ansi = [
+  "#272418",
+  "#ea7076",
+  "#96cea2",
+  "#f4ae30",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0ad",
+  "#dbd4c2",
+
+  "#7c7768",
+  "#ff9c7c",
+  "#b4ed8f",
+  "#ffd88c",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#71d8c2",
+  "#f7eed1",
+]
+
+[palette.colors.light]
+background = "#fff9ec"
+foreground = "#24200e"
+cursor = "#7f722f"
+selection_background = "#ffcdad"
+ansi = [
+  "#faf3e0",
+  "#b63240",
+  "#265a37",
+  "#865b00",
+  "#006d7e",
+  "#b03363",
+  "#005b51",
+  "#2f2c20",
+
+  "#7c7768",
+  "#943614",
+  "#1e4c00",
+  "#6e5000",
+  "#005e6b",
+  "#7e4254",
+  "#004b40",
+  "#23200e",
+]
+
+[[palette]]
+slug = "manabe-nodoka"
+subject = "k-on/manabe-nodoka"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#d95743"
+selection_background = "#4f3a39"
+ansi = [
+  "#2e211e",
+  "#f06d60",
+  "#dbc031",
+  "#ffa85a",
+  "#649db8",
+  "#f58dde",
+  "#7abb6f",
+  "#e6cfcb",
+
+  "#857370",
+  "#ff9b8f",
+  "#f9dc46",
+  "#ffd5b2",
+  "#69b5ff",
+  "#ffbee9",
+  "#98d689",
+  "#ffe9e5",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#af3828"
+selection_background = "#efd0ce"
+ansi = [
+  "#fff0ee",
+  "#bc2a24",
+  "#395823",
+  "#965201",
+  "#2e6a83",
+  "#ab299a",
+  "#1e5c1c",
+  "#362926",
+
+  "#857370",
+  "#95342b",
+  "#2f491c",
+  "#724d29",
+  "#005891",
+  "#803d6f",
+  "#134d10",
+  "#2d1b18",
+]
