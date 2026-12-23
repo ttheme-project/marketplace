@@ -593,3 +593,219 @@ ansi = [
   "#074c35",
   "#1e2111",
 ]
+
+[[palette]]
+slug = "black-hanekawa"
+subject = "monogatari/black-hanekawa"
+
+[palette.colors]
+background = "#1b161d"
+foreground = "#eeddee"
+cursor = "#e0b8eb"
+selection_background = "#6a2c44"
+ansi = [
+  "#282229",
+  "#ee679c",
+  "#5dd7a2",
+  "#f5ac69",
+  "#9585ff",
+  "#cea2d3",
+  "#5ab2f6",
+  "#ddd1db",
+
+  "#7d747d",
+  "#ff99a1",
+  "#6bf5b9",
+  "#fcd6b9",
+  "#a5a1ff",
+  "#e6c5ff",
+  "#8ecdff",
+  "#fae9fa",
+]
+
+[palette.colors.light]
+background = "#fff7fb"
+foreground = "#261c28"
+cursor = "#8f60a0"
+selection_background = "#ffc9d8"
+ansi = [
+  "#fcf0fb",
+  "#b32d69",
+  "#005c3e",
+  "#8f561a",
+  "#5f3ef5",
+  "#83508d",
+  "#005482",
+  "#312a32",
+
+  "#7d747d",
+  "#96303f",
+  "#004c33",
+  "#6f4e30",
+  "#4940c2",
+  "#69448a",
+  "#00466a",
+  "#261c28",
+]
+
+[[palette]]
+slug = "oikura-sodachi"
+subject = "monogatari/oikura-sodachi"
+
+[palette.colors]
+background = "#11191c"
+foreground = "#e3e2e2"
+cursor = "#7bc5e0"
+selection_background = "#4f4062"
+ansi = [
+  "#1d2528",
+  "#e57568",
+  "#80d1a8",
+  "#b2c54a",
+  "#7798c3",
+  "#cb9ef4",
+  "#71b6bf",
+  "#cdd6da",
+
+  "#70787c",
+  "#f2a0ae",
+  "#abebc2",
+  "#d3e588",
+  "#8baed9",
+  "#ddc8ff",
+  "#8dd2db",
+  "#e1f0f8",
+]
+
+[palette.colors.light]
+background = "#f2fbff"
+foreground = "#1f2020"
+cursor = "#2a7b94"
+selection_background = "#e3cff8"
+ansi = [
+  "#edf5f9",
+  "#b3372d",
+  "#005c3d",
+  "#815e00",
+  "#44658d",
+  "#8146b8",
+  "#005961",
+  "#252d31",
+
+  "#70787c",
+  "#8c394c",
+  "#074c2f",
+  "#6f5000",
+  "#33577d",
+  "#60488a",
+  "#004a51",
+  "#132227",
+]
+
+[[palette]]
+slug = "kaiki-deishuu"
+subject = "monogatari/kaiki-deishuu"
+
+[palette.colors]
+background = "#1b1714"
+foreground = "#eae1dc"
+cursor = "#d8d0cb"
+selection_background = "#8c121c"
+ansi = [
+  "#272320",
+  "#e57566",
+  "#94d180",
+  "#dbb848",
+  "#6b98d8",
+  "#e994db",
+  "#58babe",
+  "#dbd3ce",
+
+  "#7c7672",
+  "#ff9b8d",
+  "#afed99",
+  "#ffda66",
+  "#81adef",
+  "#ffbdf1",
+  "#76d5d9",
+  "#f5ece7",
+]
+
+[palette.colors.light]
+background = "#fff8f4"
+foreground = "#231f1c"
+cursor = "#78716b"
+selection_background = "#ffcbc7"
+ansi = [
+  "#fbf2ed",
+  "#b3372b",
+  "#255b19",
+  "#805d00",
+  "#3464a1",
+  "#9c3c94",
+  "#005a5c",
+  "#2f2b28",
+
+  "#7c7672",
+  "#953429",
+  "#164d0b",
+  "#6e4f00",
+  "#235692",
+  "#803a78",
+  "#004a4d",
+  "#231f1c",
+]
+
+[[palette]]
+slug = "numachi-rouka"
+subject = "monogatari/numachi-rouka"
+
+[palette.colors]
+background = "#1d170c"
+foreground = "#f4e0c5"
+cursor = "#b88f4d"
+selection_background = "#6e1129"
+ansi = [
+  "#2a2318",
+  "#ef703e",
+  "#afcd33",
+  "#f1b012",
+  "#00a7a9",
+  "#fc90ac",
+  "#4ec082",
+  "#e0d2c1",
+
+  "#807567",
+  "#ff9d7a",
+  "#c6eb5b",
+  "#ffd88c",
+  "#39bdbb",
+  "#fec2cf",
+  "#78da9c",
+  "#ffebd1",
+]
+
+[palette.colors.light]
+background = "#fff8f3"
+foreground = "#281e0d"
+cursor = "#896527"
+selection_background = "#ffcacf"
+ansi = [
+  "#fff2e3",
+  "#ac400f",
+  "#335918",
+  "#825d00",
+  "#006f70",
+  "#ad375e",
+  "#005d36",
+  "#332b20",
+
+  "#807567",
+  "#933711",
+  "#294a10",
+  "#6e5000",
+  "#005f5e",
+  "#7d4353",
+  "#004d2a",
+  "#281e0d",
+]
