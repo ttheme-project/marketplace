@@ -215,3 +215,165 @@ ansi = [
   "#27493a",
   "#2d1b18",
 ]
+
+[[palette]]
+slug = "hiroi-kikuri"
+subject = "bocchi-the-rock/hiroi-kikuri"
+
+[palette.colors]
+background = "#201517"
+foreground = "#fadbe1"
+cursor = "#b66c81"
+selection_background = "#464543"
+ansi = [
+  "#2c2123",
+  "#f46873",
+  "#a5cc95",
+  "#f8ac70",
+  "#a18ad2",
+  "#eb95ce",
+  "#6fb2e4",
+  "#e4cfd3",
+
+  "#847376",
+  "#ff9a9b",
+  "#d6ea5f",
+  "#ffd5b0",
+  "#a2a2fe",
+  "#ffbdf5",
+  "#8ccdff",
+  "#ffe8ec",
+]
+
+[palette.colors.light]
+background = "#fff8f8"
+foreground = "#2c1b1f"
+cursor = "#914d61"
+selection_background = "#dad7d4"
+ansi = [
+  "#fff0f2",
+  "#be233d",
+  "#37582c",
+  "#945316",
+  "#7051b1",
+  "#a03c87",
+  "#00557e",
+  "#35292c",
+
+  "#847376",
+  "#963238",
+  "#2b4a15",
+  "#724d27",
+  "#4542c1",
+  "#80397d",
+  "#004669",
+  "#2c1b1f",
+]
+
+[[palette]]
+slug = "ijichi-seika"
+subject = "bocchi-the-rock/ijichi-seika"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#eee1c5"
+cursor = "#e8cd7e"
+selection_background = "#444547"
+ansi = [
+  "#282318",
+  "#f06f57",
+  "#b0cd32",
+  "#ddb831",
+  "#00a5ba",
+  "#fe8fab",
+  "#42bf94",
+  "#ddd3c1",
+
+  "#7d7667",
+  "#ff9c7b",
+  "#caea4f",
+  "#ffda45",
+  "#00bcd1",
+  "#ffc1cf",
+  "#55ddaa",
+  "#faedd0",
+]
+
+[palette.colors.light]
+background = "#fff8f0"
+foreground = "#251f0d"
+cursor = "#85702b"
+selection_background = "#d7d7d9"
+ansi = [
+  "#fcf3e0",
+  "#b8321c",
+  "#335918",
+  "#815d00",
+  "#006e7c",
+  "#af355d",
+  "#005c43",
+  "#302c20",
+
+  "#7d7667",
+  "#943613",
+  "#2a4a12",
+  "#6e4f00",
+  "#005e69",
+  "#7e4253",
+  "#004c35",
+  "#251f0d",
+]
+
+[[palette]]
+slug = "pa-san"
+subject = "bocchi-the-rock/pa-san"
+
+[palette.colors]
+background = "#101918"
+foreground = "#d4e6e3"
+cursor = "#6fb5ad"
+selection_background = "#3e316a"
+ansi = [
+  "#1c2524",
+  "#e07552",
+  "#33db8d",
+  "#cebb6f",
+  "#589dcb",
+  "#b4a7e5",
+  "#70b7b9",
+  "#ccd7d4",
+
+  "#6f7977",
+  "#ff9a78",
+  "#57f8a9",
+  "#edde89",
+  "#72b2df",
+  "#d4cbfb",
+  "#80d4d6",
+  "#dff2ee",
+]
+
+[palette.colors.light]
+background = "#f1fcf9"
+foreground = "#132221"
+cursor = "#357d76"
+selection_background = "#dcd1fa"
+ansi = [
+  "#ebf6f3",
+  "#a34728",
+  "#005c37",
+  "#7c5f1e",
+  "#176995",
+  "#6757a6",
+  "#005a5c",
+  "#242e2d",
+
+  "#6f7977",
+  "#953510",
+  "#004d2e",
+  "#6d5008",
+  "#005a83",
+  "#564d86",
+  "#004a4c",
+  "#122221",
+]
