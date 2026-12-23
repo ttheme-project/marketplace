@@ -593,3 +593,219 @@ ansi = [
   "#004a4f",
   "#20201d",
 ]
+
+[[palette]]
+slug = "yoru"
+subject = "chainsaw-man/yoru"
+
+[palette.colors]
+background = "#211512"
+foreground = "#e3e2e2"
+cursor = "#e86349"
+selection_background = "#1f2836"
+ansi = [
+  "#2e211e",
+  "#f56965",
+  "#d7c318",
+  "#f8ab62",
+  "#ae80ed",
+  "#ff8ac9",
+  "#72bc77",
+  "#e6cfcb",
+
+  "#85736f",
+  "#ff9b94",
+  "#f0e064",
+  "#ffd5b2",
+  "#c396ff",
+  "#ffc0dd",
+  "#8cd890",
+  "#ffe9e5",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#1f2020"
+cursor = "#b73d26"
+selection_background = "#ced7ea"
+ansi = [
+  "#fff0ee",
+  "#c0212b",
+  "#395922",
+  "#915512",
+  "#803ad8",
+  "#b22780",
+  "#0e5d24",
+  "#372926",
+
+  "#85736f",
+  "#953331",
+  "#2e491b",
+  "#724d29",
+  "#702bc1",
+  "#7f4062",
+  "#004e1a",
+  "#2d1b17",
+]
+
+[[palette]]
+slug = "mitaka-asa"
+subject = "chainsaw-man/mitaka-asa"
+
+[palette.colors]
+background = "#14181e"
+foreground = "#dfe2ed"
+cursor = "#c5c9d3"
+selection_background = "#3b3e45"
+ansi = [
+  "#20242a",
+  "#e57566",
+  "#94d180",
+  "#dbb848",
+  "#6b98d8",
+  "#e994db",
+  "#58babe",
+  "#d1d4dd",
+
+  "#73777f",
+  "#ff9b8d",
+  "#afed99",
+  "#ffda66",
+  "#81adef",
+  "#ffbdf1",
+  "#76d5d9",
+  "#eaeef8",
+]
+
+[palette.colors.light]
+background = "#f8f9ff"
+foreground = "#1c2028"
+cursor = "#6b727f"
+selection_background = "#d5d7e0"
+ansi = [
+  "#f1f3fd",
+  "#b3372b",
+  "#255b19",
+  "#805d00",
+  "#3464a1",
+  "#9c3c94",
+  "#005a5c",
+  "#282c33",
+
+  "#73777f",
+  "#953429",
+  "#164d0b",
+  "#6e4f00",
+  "#235692",
+  "#803a78",
+  "#004a4d",
+  "#1b2027",
+]
+
+[[palette]]
+slug = "fami"
+subject = "chainsaw-man/fami"
+
+[palette.colors]
+background = "#1d151b"
+foreground = "#f2dde9"
+cursor = "#a4929d"
+selection_background = "#5a3c5c"
+ansi = [
+  "#2a2127",
+  "#f16790",
+  "#d7c313",
+  "#faaa6b",
+  "#808df7",
+  "#ed98b1",
+  "#00b8f4",
+  "#e0d0d8",
+
+  "#80747b",
+  "#ff98b0",
+  "#ede077",
+  "#fcd6b9",
+  "#93a7f8",
+  "#ffc0db",
+  "#86cfff",
+  "#fde8f4",
+]
+
+[palette.colors.light]
+background = "#fff7f9"
+foreground = "#281c24"
+cursor = "#776771"
+selection_background = "#f1ccef"
+ansi = [
+  "#fff0f7",
+  "#b8285d",
+  "#395922",
+  "#965211",
+  "#3c4fe9",
+  "#a04464",
+  "#005675",
+  "#332930",
+
+  "#80747b",
+  "#972d4e",
+  "#2e491b",
+  "#6f4e30",
+  "#294bb9",
+  "#7f4060",
+  "#004766",
+  "#281c24",
+]
+
+[[palette]]
+slug = "nayuta"
+subject = "chainsaw-man/nayuta"
+
+[palette.colors]
+background = "#201510"
+foreground = "#fcdcce"
+cursor = "#e67534"
+selection_background = "#36241a"
+ansi = [
+  "#2d211b",
+  "#f36c4c",
+  "#cbc542",
+  "#ffa938",
+  "#8f8beb",
+  "#ff8ac9",
+  "#75b995",
+  "#e6d0c7",
+
+  "#85736c",
+  "#ff9c84",
+  "#e8e25c",
+  "#ffd6aa",
+  "#a5a1ff",
+  "#ffc0dd",
+  "#90d5b0",
+  "#ffeae1",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1c13"
+cursor = "#b04d09"
+selection_background = "#f0d1c1"
+ansi = [
+  "#fff1eb",
+  "#b53618",
+  "#385820",
+  "#8e5700",
+  "#574fd6",
+  "#b22780",
+  "#125b3e",
+  "#362923",
+
+  "#85736c",
+  "#94351f",
+  "#2e491a",
+  "#714d20",
+  "#4940c2",
+  "#7f4062",
+  "#004c32",
+  "#2d1c13",
+]
