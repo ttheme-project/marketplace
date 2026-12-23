@@ -215,3 +215,111 @@ ansi = [
   "#084c32",
   "#251f0d",
 ]
+
+[[palette]]
+slug = "akiha-rumiho"
+subject = "steins-gate/akiha-rumiho"
+
+[palette.colors]
+background = "#201515"
+foreground = "#e2e2e6"
+cursor = "#d1888e"
+selection_background = "#70353a"
+ansi = [
+  "#2d2021",
+  "#e5746e",
+  "#c5c65d",
+  "#f4ad76",
+  "#9b8adb",
+  "#e29db7",
+  "#7cafe9",
+  "#e5cfd0",
+
+  "#857374",
+  "#f4a09a",
+  "#e2e376",
+  "#fdd5b9",
+  "#afa4de",
+  "#febfe6",
+  "#9ecaff",
+  "#ffe9e9",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#1e2023"
+cursor = "#a8555e"
+selection_background = "#ffcacc"
+ansi = [
+  "#fff0f0",
+  "#b23736",
+  "#37591f",
+  "#91541e",
+  "#6950bf",
+  "#964b6b",
+  "#135387",
+  "#36292a",
+
+  "#857373",
+  "#8d3b37",
+  "#2d4a18",
+  "#714d31",
+  "#574a93",
+  "#7f3e6c",
+  "#004475",
+  "#2d1b1c",
+]
+
+[[palette]]
+slug = "hiyajou-maho"
+subject = "steins-gate/hiyajou-maho"
+
+[palette.colors]
+background = "#141912"
+foreground = "#ece0db"
+cursor = "#789e6d"
+selection_background = "#313528"
+ansi = [
+  "#20251d",
+  "#d27f83",
+  "#7cd663",
+  "#f3ae4d",
+  "#00a5bb",
+  "#b5a1f8",
+  "#41bea2",
+  "#d1d6ca",
+
+  "#73796e",
+  "#ff9978",
+  "#7ff58e",
+  "#ffd74e",
+  "#00bbe0",
+  "#e5c7f6",
+  "#2eddc8",
+  "#e6f1dd",
+]
+
+[palette.colors.light]
+background = "#f6fbee"
+foreground = "#241e1b"
+cursor = "#4f7346"
+selection_background = "#d6d9c6"
+ansi = [
+  "#f0f6e8",
+  "#a0474e",
+  "#0e5d00",
+  "#8a5900",
+  "#006d7d",
+  "#6b4ec3",
+  "#005b4b",
+  "#282e25",
+
+  "#73796e",
+  "#963511",
+  "#004e1a",
+  "#6f5000",
+  "#005d71",
+  "#68477e",
+  "#004b43",
+  "#192216",
+]
