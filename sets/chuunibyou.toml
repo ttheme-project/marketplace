@@ -269,3 +269,111 @@ ansi = [
   "#1d4661",
   "#231d2a",
 ]
+
+[[palette]]
+slug = "takanashi-touka"
+subject = "chuunibyou/takanashi-touka"
+
+[palette.colors]
+background = "#12181d"
+foreground = "#d9e4f0"
+cursor = "#5b89ab"
+selection_background = "#812629"
+ansi = [
+  "#1e242a",
+  "#f2649a",
+  "#6cd4a4",
+  "#b1c360",
+  "#539ae3",
+  "#c1a0fd",
+  "#3cbbc9",
+  "#cfd5dc",
+
+  "#72787e",
+  "#ff99bb",
+  "#99eec4",
+  "#d2e583",
+  "#82b1d4",
+  "#d9caff",
+  "#60d7e4",
+  "#e4effb",
+]
+
+[palette.colors.light]
+background = "#f6faff"
+foreground = "#162129"
+cursor = "#386888"
+selection_background = "#ffcbc8"
+ansi = [
+  "#eef4fb",
+  "#b72767",
+  "#005c3e",
+  "#815e00",
+  "#0066ac",
+  "#7648c6",
+  "#005961",
+  "#272d32",
+
+  "#72787e",
+  "#972b59",
+  "#004c33",
+  "#6e5000",
+  "#275979",
+  "#5b4b89",
+  "#004a50",
+  "#162129",
+]
+
+[[palette]]
+slug = "shichimiya-satone"
+subject = "chuunibyou/shichimiya-satone"
+
+[palette.colors]
+background = "#201516"
+foreground = "#fbdbdd"
+cursor = "#dc8993"
+selection_background = "#3b4569"
+ansi = [
+  "#2d2122",
+  "#f06794",
+  "#dbc100",
+  "#fca968",
+  "#9e89dc",
+  "#e895db",
+  "#6bb0f6",
+  "#e5cfd0",
+
+  "#847374",
+  "#ff9a9e",
+  "#efdf58",
+  "#ffd4b8",
+  "#b4a1e4",
+  "#febdf4",
+  "#96ceea",
+  "#ffe9ea",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2c1b1d"
+cursor = "#b15260"
+selection_background = "#ced6fc"
+ansi = [
+  "#fff0f0",
+  "#b62a61",
+  "#395823",
+  "#98510a",
+  "#6c4ec0",
+  "#9b3e94",
+  "#00538a",
+  "#36292a",
+
+  "#847374",
+  "#96313b",
+  "#2e491b",
+  "#734c30",
+  "#5e459b",
+  "#7f3a7c",
+  "#00485f",
+  "#2d1b1d",
+]
