@@ -377,3 +377,219 @@ ansi = [
   "#004a4b",
   "#132220",
 ]
+
+[[palette]]
+slug = "pochita"
+subject = "chainsaw-man/pochita"
+
+[palette.colors]
+background = "#201510"
+foreground = "#dae4e9"
+cursor = "#e8733c"
+selection_background = "#3a3c40"
+ansi = [
+  "#2d211c",
+  "#f46875",
+  "#bdc94e",
+  "#f1b030",
+  "#9e88e4",
+  "#e29ac9",
+  "#6fbc80",
+  "#e6d0c8",
+
+  "#85736d",
+  "#ff9a9a",
+  "#d4e674",
+  "#ffd796",
+  "#b29dff",
+  "#ffbdf2",
+  "#8fd79c",
+  "#ffe9e2",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#182125"
+cursor = "#b24b16"
+selection_background = "#d6d7dc"
+ansi = [
+  "#fff1ec",
+  "#be233f",
+  "#35591c",
+  "#845c00",
+  "#6c4bcb",
+  "#974581",
+  "#035d2c",
+  "#362924",
+
+  "#85736d",
+  "#963237",
+  "#2b4a14",
+  "#714e00",
+  "#5b39c1",
+  "#803a79",
+  "#004d22",
+  "#2d1b14",
+]
+
+[[palette]]
+slug = "angel-devil"
+subject = "chainsaw-man/angel-devil"
+
+[palette.colors]
+background = "#201511"
+foreground = "#e3e3dc"
+cursor = "#bb6d52"
+selection_background = "#871944"
+ansi = [
+  "#2d211d",
+  "#f46b52",
+  "#aeca8d",
+  "#c9be55",
+  "#9291c6",
+  "#f594ac",
+  "#84b78e",
+  "#e6d0c9",
+
+  "#85736e",
+  "#ff9c89",
+  "#cae6a6",
+  "#f0dcb6",
+  "#a6a6dd",
+  "#fec2cf",
+  "#9ed3a9",
+  "#ffe9e3",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#1e201c"
+cursor = "#954e36"
+selection_background = "#ffc9d5"
+ansi = [
+  "#fff1ed",
+  "#bb2d16",
+  "#3d5829",
+  "#815e00",
+  "#5c5ca1",
+  "#a73e5f",
+  "#1c5b42",
+  "#362925",
+
+  "#85736e",
+  "#943524",
+  "#2f491d",
+  "#635333",
+  "#4c4d93",
+  "#7d4353",
+  "#084c35",
+  "#2d1b15",
+]
+
+[[palette]]
+slug = "yoshida-hirofumi"
+subject = "chainsaw-man/yoshida-hirofumi"
+
+[palette.colors]
+background = "#111918"
+foreground = "#dbe4e1"
+cursor = "#cad4d1"
+selection_background = "#43407a"
+ansi = [
+  "#1d2524",
+  "#e57566",
+  "#94d180",
+  "#dbb848",
+  "#6b98d8",
+  "#e994db",
+  "#58babe",
+  "#cdd6d3",
+
+  "#707977",
+  "#ff9b8d",
+  "#afed99",
+  "#ffda66",
+  "#81adef",
+  "#ffbdf1",
+  "#76d5d9",
+  "#e7f0ed",
+]
+
+[palette.colors.light]
+background = "#f2fcf8"
+foreground = "#192120"
+cursor = "#6a7472"
+selection_background = "#d7d3fc"
+ansi = [
+  "#ecf6f3",
+  "#b3372b",
+  "#255b19",
+  "#805d00",
+  "#3464a1",
+  "#9c3c94",
+  "#005a5c",
+  "#252e2c",
+
+  "#6f7977",
+  "#953429",
+  "#164d0b",
+  "#6e4f00",
+  "#235692",
+  "#803a78",
+  "#004a4d",
+  "#182120",
+]
+
+[[palette]]
+slug = "quanxi"
+subject = "chainsaw-man/quanxi"
+
+[palette.colors]
+background = "#181815"
+foreground = "#e5e2dd"
+cursor = "#bab8b3"
+selection_background = "#353b59"
+ansi = [
+  "#242421",
+  "#e57568",
+  "#94d17d",
+  "#edaf76",
+  "#6698db",
+  "#dd9add",
+  "#56b9c2",
+  "#d7d4cf",
+
+  "#787773",
+  "#ff9b8e",
+  "#afed96",
+  "#ffd789",
+  "#7cadf2",
+  "#ffbbff",
+  "#74d5de",
+  "#f0eee8",
+]
+
+[palette.colors.light]
+background = "#fcf9f3"
+foreground = "#20201d"
+cursor = "#73726e"
+selection_background = "#d0d5fb"
+ansi = [
+  "#f6f3ee",
+  "#b3372d",
+  "#255b16",
+  "#895828",
+  "#2e65a4",
+  "#904696",
+  "#00595f",
+  "#2c2c29",
+
+  "#787773",
+  "#95342a",
+  "#174d07",
+  "#6e5000",
+  "#1a5695",
+  "#813589",
+  "#004a4f",
+  "#20201d",
+]
