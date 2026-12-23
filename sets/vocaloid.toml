@@ -323,3 +323,597 @@ ansi = [
   "#0d4d21",
   "#2d1b1b",
 ]
+
+[[palette]]
+slug = "yuzuki-yukari"
+subject = "vocaloid/yuzuki-yukari"
+
+[palette.colors]
+background = "#1b161d"
+foreground = "#eadfef"
+cursor = "#c499d7"
+selection_background = "#36273b"
+ansi = [
+  "#282229",
+  "#de7789",
+  "#5cd7a1",
+  "#f7ac72",
+  "#7991ec",
+  "#cd9bff",
+  "#37b6f2",
+  "#dcd1dc",
+
+  "#7d747e",
+  "#ff97ba",
+  "#6bf6b9",
+  "#fad6bc",
+  "#92a9f0",
+  "#e6c5ff",
+  "#80d0ff",
+  "#f9e9fa",
+]
+
+[palette.colors.light]
+background = "#fff7fc"
+foreground = "#231d29"
+cursor = "#925cad"
+selection_background = "#e7d0eb"
+ansi = [
+  "#fcf0fb",
+  "#a93e55",
+  "#005c3e",
+  "#935319",
+  "#2e58d7",
+  "#843ec8",
+  "#005678",
+  "#302a32",
+
+  "#7d747e",
+  "#982a59",
+  "#004c33",
+  "#6e4e34",
+  "#274fad",
+  "#69448a",
+  "#004764",
+  "#251c29",
+]
+
+[[palette]]
+slug = "gumi"
+subject = "vocaloid/gumi"
+
+[palette.colors]
+background = "#141911"
+foreground = "#dbe6d2"
+cursor = "#5db84b"
+selection_background = "#900039"
+ansi = [
+  "#20251d",
+  "#e97149",
+  "#99cf89",
+  "#faab44",
+  "#499dd8",
+  "#fb8fab",
+  "#4cbcb2",
+  "#d1d6ca",
+
+  "#73796e",
+  "#ff9c7b",
+  "#b4eba3",
+  "#ffd96d",
+  "#62b2ee",
+  "#fdc2cf",
+  "#69d9c7",
+  "#e6f1dd",
+]
+
+[palette.colors.light]
+background = "#f6fbee"
+foreground = "#192216"
+cursor = "#27831b"
+selection_background = "#ffcad1"
+ansi = [
+  "#f0f6e8",
+  "#a9421e",
+  "#2b5a22",
+  "#8d5700",
+  "#00699d",
+  "#ae375e",
+  "#005a54",
+  "#282e25",
+
+  "#73796e",
+  "#943613",
+  "#1d4c16",
+  "#6e5000",
+  "#005a87",
+  "#7c4353",
+  "#004b42",
+  "#192216",
+]
+
+[[palette]]
+slug = "ia"
+subject = "vocaloid/ia"
+
+[palette.colors]
+background = "#11191d"
+foreground = "#f1dfd2"
+cursor = "#52c5f9"
+selection_background = "#6023a0"
+ansi = [
+  "#1e2529",
+  "#dc788b",
+  "#7dd2ad",
+  "#b2c54a",
+  "#7a98c4",
+  "#e799c6",
+  "#72b6c2",
+  "#ced5db",
+
+  "#71787d",
+  "#efa0b9",
+  "#a8ebc6",
+  "#d3e588",
+  "#8eadda",
+  "#f0c2f2",
+  "#34dbdc",
+  "#e2f0fa",
+]
+
+[palette.colors.light]
+background = "#f5faff"
+foreground = "#271e16"
+cursor = "#007ba3"
+selection_background = "#e4cff7"
+ansi = [
+  "#edf4fa",
+  "#a74058",
+  "#005c41",
+  "#815e00",
+  "#47658e",
+  "#9b437c",
+  "#005963",
+  "#262d32",
+
+  "#71787d",
+  "#8a3958",
+  "#004c32",
+  "#6f5000",
+  "#37567e",
+  "#73427b",
+  "#004a4b",
+  "#142128",
+]
+
+[[palette]]
+slug = "akita-neru"
+subject = "vocaloid/akita-neru"
+
+[palette.colors]
+background = "#1a180d"
+foreground = "#ece2c6"
+cursor = "#f3d003"
+selection_background = "#25398b"
+ansi = [
+  "#272418",
+  "#f06d40",
+  "#91d261",
+  "#f2af4a",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0ac",
+  "#dbd4c2",
+
+  "#7c7767",
+  "#ff9c7c",
+  "#b5ec8e",
+  "#ffd78e",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#71d8c2",
+  "#f7edd1",
+]
+
+[palette.colors.light]
+background = "#fff9ee"
+foreground = "#241f0e"
+cursor = "#857100"
+selection_background = "#cfd5fc"
+ansi = [
+  "#fbf3e0",
+  "#ae3e13",
+  "#2a5b00",
+  "#895900",
+  "#006d7e",
+  "#b03363",
+  "#005b50",
+  "#2f2c20",
+
+  "#7c7767",
+  "#943614",
+  "#204c00",
+  "#6f4f00",
+  "#005e6b",
+  "#7e4254",
+  "#004b40",
+  "#241f0e",
+]
+
+[[palette]]
+slug = "rabbit-yukine"
+subject = "vocaloid/rabbit-yukine"
+
+[palette.colors]
+background = "#14181e"
+foreground = "#e2e2e2"
+cursor = "#3d84ce"
+selection_background = "#004883"
+ansi = [
+  "#20242a",
+  "#d07e99",
+  "#51d89f",
+  "#b3c17a",
+  "#6f99c8",
+  "#cc9cff",
+  "#49baca",
+  "#d1d4dd",
+
+  "#73777f",
+  "#efa1a3",
+  "#93efc2",
+  "#d5e3a1",
+  "#89afd8",
+  "#e2c7ff",
+  "#89d2df",
+  "#e7eefd",
+]
+
+[palette.colors.light]
+background = "#f8f9ff"
+foreground = "#1e2020"
+cursor = "#0564ac"
+selection_background = "#c4d9fa"
+ansi = [
+  "#f0f3fd",
+  "#994966",
+  "#005c3e",
+  "#7d5f1b",
+  "#3b6692",
+  "#8240c7",
+  "#005963",
+  "#282c33",
+
+  "#73777f",
+  "#8a3c41",
+  "#004c33",
+  "#6b5117",
+  "#30587c",
+  "#654789",
+  "#004a53",
+  "#18202a",
+]
+
+[[palette]]
+slug = "yowane-haku"
+subject = "vocaloid/yowane-haku"
+
+[palette.colors]
+background = "#201516"
+foreground = "#e4e2e4"
+cursor = "#d8536d"
+selection_background = "#291c97"
+ansi = [
+  "#2d2122",
+  "#cf8179",
+  "#cec475",
+  "#efae72",
+  "#9f81ff",
+  "#b6a6f5",
+  "#8aaed8",
+  "#e5cfd1",
+
+  "#847374",
+  "#f0a29a",
+  "#ebe08f",
+  "#ffd5b1",
+  "#9fa9dd",
+  "#e9c5fe",
+  "#a4caf5",
+  "#ffe9ea",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#1f2021"
+cursor = "#af344f"
+selection_background = "#d7d3fc"
+ansi = [
+  "#fff0f1",
+  "#9f4942",
+  "#3b5827",
+  "#8a5824",
+  "#6e36f5",
+  "#6852ba",
+  "#2d5278",
+  "#36292a",
+
+  "#847374",
+  "#893d37",
+  "#2e491b",
+  "#724d28",
+  "#415092",
+  "#6c4488",
+  "#1a4569",
+  "#2d1b1d",
+]
+
+[[palette]]
+slug = "kamui-gakupo"
+subject = "vocaloid/kamui-gakupo"
+
+[palette.colors]
+background = "#17171f"
+foreground = "#e3e0f2"
+cursor = "#8888bc"
+selection_background = "#343f4b"
+ansi = [
+  "#23232b",
+  "#f0669a",
+  "#66d5a3",
+  "#eeb052",
+  "#629cc4",
+  "#bda1ff",
+  "#1dbbda",
+  "#d6d3de",
+
+  "#787680",
+  "#ff98bb",
+  "#6ef5b9",
+  "#fbd7bc",
+  "#7fabfb",
+  "#e5c6ff",
+  "#5cd5f6",
+  "#efecfe",
+]
+
+[palette.colors.light]
+background = "#fcf8ff"
+foreground = "#1f1e2b"
+cursor = "#6060a2"
+selection_background = "#cdd8e7"
+ansi = [
+  "#f5f2fd",
+  "#b52a67",
+  "#005c3e",
+  "#885a00",
+  "#2a698e",
+  "#7149c9",
+  "#005868",
+  "#2c2b34",
+
+  "#777680",
+  "#972a59",
+  "#004c33",
+  "#6e4e33",
+  "#1053a5",
+  "#684589",
+  "#004958",
+  "#1e1e2b",
+]
+
+[[palette]]
+slug = "otomachi-una"
+subject = "vocaloid/otomachi-una"
+
+[palette.colors]
+background = "#17171f"
+foreground = "#e2e1f3"
+cursor = "#6a74f3"
+selection_background = "#3226c8"
+ansi = [
+  "#23232b",
+  "#e2729a",
+  "#83d0ab",
+  "#e5b531",
+  "#119bfa",
+  "#fa87eb",
+  "#71b4cf",
+  "#d5d3de",
+
+  "#777680",
+  "#f99aba",
+  "#aee9cb",
+  "#f8d9b9",
+  "#7eb0db",
+  "#f8c1ee",
+  "#90d0e3",
+  "#eeecfe",
+]
+
+[palette.colors.light]
+background = "#fbf8ff"
+foreground = "#1d1f2b"
+cursor = "#3e4aef"
+selection_background = "#d6d3fc"
+ansi = [
+  "#f5f2fd",
+  "#a93b67",
+  "#005c3f",
+  "#805d00",
+  "#0067a9",
+  "#ad1ba7",
+  "#00576e",
+  "#2b2b34",
+
+  "#777680",
+  "#932f59",
+  "#0f4b36",
+  "#6b502f",
+  "#21597f",
+  "#794075",
+  "#004957",
+  "#1e1f2b",
+]
+
+[[palette]]
+slug = "kaai-yuki"
+subject = "vocaloid/kaai-yuki"
+
+[palette.colors]
+background = "#201515"
+foreground = "#fcdbda"
+cursor = "#f38286"
+selection_background = "#373b5b"
+ansi = [
+  "#2d2121",
+  "#f46879",
+  "#acca8e",
+  "#f8ac4b",
+  "#a889cb",
+  "#d4a0ce",
+  "#86b0de",
+  "#e6cfcf",
+
+  "#857373",
+  "#f5a09a",
+  "#d6e49c",
+  "#fbd98b",
+  "#bba1db",
+  "#f9c0ec",
+  "#a3caf7",
+  "#ffe9e8",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1b"
+cursor = "#c5454f"
+selection_background = "#d2d4fc"
+ansi = [
+  "#fff0f0",
+  "#be2343",
+  "#3e5727",
+  "#8d5700",
+  "#7850a7",
+  "#855183",
+  "#25537c",
+  "#362929",
+
+  "#857373",
+  "#8d3a37",
+  "#2f491c",
+  "#6c5110",
+  "#65458e",
+  "#7b3f73",
+  "#16456c",
+  "#2d1b1b",
+]
+
+[[palette]]
+slug = "flower"
+subject = "vocaloid/flower"
+
+[palette.colors]
+background = "#1b161d"
+foreground = "#e7e1de"
+cursor = "#a477b4"
+selection_background = "#7f1571"
+ansi = [
+  "#282229",
+  "#c98290",
+  "#d5c64e",
+  "#efaf7e",
+  "#9191c6",
+  "#fe8acf",
+  "#73b3d8",
+  "#ddd1db",
+
+  "#7d747d",
+  "#eda1af",
+  "#e9e098",
+  "#fbd6bc",
+  "#a6a7dd",
+  "#f8c0f3",
+  "#9acdef",
+  "#fae9fa",
+]
+
+[palette.colors.light]
+background = "#fff7fb"
+foreground = "#211f1e"
+cursor = "#7f5490"
+selection_background = "#f8cae8"
+ansi = [
+  "#fcf0fb",
+  "#954d5d",
+  "#395822",
+  "#8d5627",
+  "#5b5ca1",
+  "#b22587",
+  "#005676",
+  "#302a32",
+
+  "#7d747d",
+  "#883c4e",
+  "#30481f",
+  "#6f4e33",
+  "#4b4e92",
+  "#7a3e7b",
+  "#044764",
+  "#261c28",
+]
+
+[[palette]]
+slug = "luo-tianyi"
+subject = "vocaloid/luo-tianyi"
+
+[palette.colors]
+background = "#12181e"
+foreground = "#d9e4f0"
+cursor = "#69b3eb"
+selection_background = "#4c4353"
+ansi = [
+  "#1e242a",
+  "#ef669a",
+  "#8bd369",
+  "#d8b95b",
+  "#7e97c5",
+  "#d59bed",
+  "#74b5c5",
+  "#cfd5dc",
+
+  "#72787e",
+  "#efa0b9",
+  "#acebc3",
+  "#dde282",
+  "#92acdb",
+  "#e5c5ff",
+  "#98cded",
+  "#e4effc",
+]
+
+[palette.colors.light]
+background = "#f7f9ff"
+foreground = "#162129"
+cursor = "#2278ad"
+selection_background = "#e0d3e7"
+ansi = [
+  "#eff4fc",
+  "#b42c68",
+  "#1e5c00",
+  "#805d04",
+  "#4b648f",
+  "#8c42af",
+  "#035866",
+  "#272d32",
+
+  "#72787e",
+  "#8a3958",
+  "#094c2f",
+  "#6f5000",
+  "#3a5581",
+  "#68458a",
+  "#004862",
+  "#16212a",
+]
