@@ -323,3 +323,111 @@ ansi = [
   "#004a50",
   "#18202a",
 ]
+
+[[palette]]
+slug = "chara"
+subject = "undertale/chara"
+
+[palette.colors]
+background = "#141912"
+foreground = "#f7e1a8"
+cursor = "#86e876"
+selection_background = "#5f2018"
+ansi = [
+  "#20251d",
+  "#e07653",
+  "#92d17e",
+  "#cbbe44",
+  "#1ca4b9",
+  "#f991ac",
+  "#5cbba7",
+  "#d0d6ca",
+
+  "#73796e",
+  "#ff9a78",
+  "#adee98",
+  "#ede062",
+  "#40bacf",
+  "#ffc0e4",
+  "#79d7c2",
+  "#e6f1de",
+]
+
+[palette.colors.light]
+background = "#f6fbee"
+foreground = "#281e00"
+cursor = "#21841e"
+selection_background = "#ffcbc3"
+ansi = [
+  "#f0f6e8",
+  "#a34828",
+  "#235c17",
+  "#815e00",
+  "#006d7d",
+  "#ab3a5f",
+  "#005b4e",
+  "#282e25",
+
+  "#73796e",
+  "#953510",
+  "#124d09",
+  "#6e5000",
+  "#005e6b",
+  "#7f3f69",
+  "#004b40",
+  "#192216",
+]
+
+[[palette]]
+slug = "asriel-dreemurr"
+subject = "undertale/asriel-dreemurr"
+
+[palette.colors]
+background = "#141911"
+foreground = "#e2e2e2"
+cursor = "#92e66d"
+selection_background = "#283197"
+ansi = [
+  "#20251d",
+  "#e4744e",
+  "#7ad664",
+  "#c8bf30",
+  "#00a3c5",
+  "#fb90ac",
+  "#2bc0a4",
+  "#d1d6c9",
+
+  "#73796e",
+  "#ff9b7a",
+  "#94f37e",
+  "#ede12b",
+  "#00bbdd",
+  "#fdc1ce",
+  "#4cdcc6",
+  "#e7f1dc",
+]
+
+[palette.colors.light]
+background = "#f6fbed"
+foreground = "#1e2020"
+cursor = "#348212"
+selection_background = "#d3d4fc"
+ansi = [
+  "#f1f5e8",
+  "#a64523",
+  "#075e00",
+  "#805d00",
+  "#006d84",
+  "#ad385f",
+  "#005b4c",
+  "#282e25",
+
+  "#73796e",
+  "#953612",
+  "#014e00",
+  "#6f5000",
+  "#005d6f",
+  "#7d4353",
+  "#004b42",
+  "#1a2215",
+]
