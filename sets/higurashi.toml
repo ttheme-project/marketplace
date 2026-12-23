@@ -377,3 +377,111 @@ ansi = [
   "#00485f",
   "#1f1e2b",
 ]
+
+[[palette]]
+slug = "takano-miyo"
+subject = "higurashi/takano-miyo"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#efe1c5"
+cursor = "#c2a554"
+selection_background = "#2f4f20"
+ansi = [
+  "#282318",
+  "#f26e41",
+  "#8fd36b",
+  "#e1b556",
+  "#00a6b4",
+  "#f290d2",
+  "#62bb9d",
+  "#ddd3c1",
+
+  "#7e7667",
+  "#ff9d7c",
+  "#a4f171",
+  "#ffd888",
+  "#00bdcd",
+  "#fec2cf",
+  "#7ed7b8",
+  "#faedd0",
+]
+
+[palette.colors.light]
+background = "#fff8f1"
+foreground = "#261f0d"
+cursor = "#886f24"
+selection_background = "#c6dfb4"
+ansi = [
+  "#fdf2e0",
+  "#af3d13",
+  "#215c00",
+  "#805d00",
+  "#006e78",
+  "#a7338c",
+  "#005b46",
+  "#312c20",
+
+  "#7e7667",
+  "#943714",
+  "#204c00",
+  "#6d5000",
+  "#005e67",
+  "#7d4353",
+  "#004c3a",
+  "#251f0d",
+]
+
+[[palette]]
+slug = "akasaka-miyuki"
+subject = "higurashi/akasaka-miyuki"
+
+[palette.colors]
+background = "#201514"
+foreground = "#fcdbd9"
+cursor = "#e08b8a"
+selection_background = "#5b3d24"
+ansi = [
+  "#2d2120",
+  "#f46875",
+  "#d3c411",
+  "#fca95e",
+  "#b17ef0",
+  "#ff86e1",
+  "#6ab0fd",
+  "#e6cfce",
+
+  "#857372",
+  "#f0a29e",
+  "#ece153",
+  "#ffd5b1",
+  "#be9bf3",
+  "#ffbee8",
+  "#9ecbfd",
+  "#ffe9e8",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1a"
+cursor = "#b35354"
+selection_background = "#fcceac"
+ansi = [
+  "#fff0ef",
+  "#be233f",
+  "#385821",
+  "#94530a",
+  "#8434dc",
+  "#b40f9d",
+  "#00528d",
+  "#362928",
+
+  "#857372",
+  "#893d3b",
+  "#2e4a1a",
+  "#724d28",
+  "#6939af",
+  "#803d6e",
+  "#084570",
+  "#2d1b1a",
+]
