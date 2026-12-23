@@ -377,3 +377,219 @@ ansi = [
   "#00495a",
   "#201e2b",
 ]
+
+[[palette]]
+slug = "oshino-ougi"
+subject = "monogatari/oshino-ougi"
+
+[palette.colors]
+background = "#1a1711"
+foreground = "#e9e1d7"
+cursor = "#d8d1c6"
+selection_background = "#3b3b3b"
+ansi = [
+  "#27231c",
+  "#ed6f6d",
+  "#94d17d",
+  "#dab852",
+  "#6698db",
+  "#dd9add",
+  "#56b9c2",
+  "#dbd3c9",
+
+  "#7c766d",
+  "#f0a1a1",
+  "#afed96",
+  "#fed970",
+  "#7cadf2",
+  "#ffbbff",
+  "#74d5de",
+  "#f5ede2",
+]
+
+[palette.colors.light]
+background = "#fff8f0"
+foreground = "#231f19"
+cursor = "#767168"
+selection_background = "#d9d7d6"
+ansi = [
+  "#faf3e7",
+  "#b92d34",
+  "#255b16",
+  "#805d00",
+  "#2e65a4",
+  "#904696",
+  "#00595f",
+  "#2f2c24",
+
+  "#7c766d",
+  "#8a3c3f",
+  "#174d07",
+  "#6e5000",
+  "#1a5695",
+  "#813589",
+  "#004a4f",
+  "#221f18",
+]
+
+[[palette]]
+slug = "ononoki-yotsugi"
+subject = "monogatari/ononoki-yotsugi"
+
+[palette.colors]
+background = "#101919"
+foreground = "#d3e6e5"
+cursor = "#59bebe"
+selection_background = "#2d3e5a"
+ansi = [
+  "#1c2525",
+  "#f56962",
+  "#7cd2a9",
+  "#faaa6c",
+  "#00a1d7",
+  "#b8a3fa",
+  "#39bcc4",
+  "#ccd6d6",
+
+  "#6f7979",
+  "#ff9977",
+  "#65f6bc",
+  "#ffd18b",
+  "#36b7ef",
+  "#d5cbfd",
+  "#5dd8e0",
+  "#dff2f1",
+]
+
+[palette.colors.light]
+background = "#f1fbfb"
+foreground = "#122222"
+cursor = "#007f80"
+selection_background = "#c6d8fb"
+ansi = [
+  "#ebf6f5",
+  "#c02127",
+  "#005c3f",
+  "#965211",
+  "#006b90",
+  "#6c4ec2",
+  "#00595e",
+  "#242e2e",
+
+  "#6f7979",
+  "#963510",
+  "#004c34",
+  "#734e00",
+  "#005b7c",
+  "#574c88",
+  "#004a4e",
+  "#122222",
+]
+
+[[palette]]
+slug = "araragi-karen"
+subject = "monogatari/araragi-karen"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#ede2c5"
+cursor = "#efcf65"
+selection_background = "#45445d"
+ansi = [
+  "#272318",
+  "#f16e41",
+  "#afcd34",
+  "#dcb832",
+  "#00a5ba",
+  "#fe8faa",
+  "#41bf95",
+  "#dcd4c2",
+
+  "#7d7767",
+  "#ff9c7b",
+  "#c9ea50",
+  "#ffd799",
+  "#00bcd1",
+  "#ffc1ce",
+  "#54ddaa",
+  "#f9edd0",
+]
+
+[palette.colors.light]
+background = "#fff8f0"
+foreground = "#241f0d"
+cursor = "#897007"
+selection_background = "#d7d4f3"
+ansi = [
+  "#fcf3e0",
+  "#ae3e14",
+  "#335918",
+  "#805d00",
+  "#006e7c",
+  "#af365c",
+  "#005c43",
+  "#302c20",
+
+  "#7d7767",
+  "#943613",
+  "#2a4a12",
+  "#714e05",
+  "#005e69",
+  "#7e4252",
+  "#004c36",
+  "#251f0d",
+]
+
+[[palette]]
+slug = "araragi-tsukihi"
+subject = "monogatari/araragi-tsukihi"
+
+[palette.colors]
+background = "#17180e"
+foreground = "#e3e4cb"
+cursor = "#bdcd72"
+selection_background = "#52424a"
+ansi = [
+  "#23251a",
+  "#e9734b",
+  "#95d24e",
+  "#e9b346",
+  "#36a0cc",
+  "#ff8acb",
+  "#7bb89a",
+  "#d5d5c5",
+
+  "#77786a",
+  "#ff9c7b",
+  "#acf06a",
+  "#ffd6aa",
+  "#00b9ef",
+  "#ffc2cb",
+  "#96d4b5",
+  "#eef0d6",
+]
+
+[palette.colors.light]
+background = "#fbfae9"
+foreground = "#1f2111"
+cursor = "#6b7828"
+selection_background = "#e8d1db"
+ansi = [
+  "#f5f5e3",
+  "#a8431f",
+  "#2d5b08",
+  "#825d00",
+  "#006b8e",
+  "#b22682",
+  "#1c5a42",
+  "#2b2d22",
+
+  "#77786a",
+  "#943613",
+  "#284b00",
+  "#714d20",
+  "#005c79",
+  "#7e434e",
+  "#074c35",
+  "#1e2111",
+]
