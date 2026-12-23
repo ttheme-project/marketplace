@@ -431,3 +431,165 @@ ansi = [
   "#004a51",
   "#142127",
 ]
+
+[[palette]]
+slug = "zen-in-maki"
+subject = "jujutsu-kaisen/zen-in-maki"
+
+[palette.colors]
+background = "#101918"
+foreground = "#d4e6e3"
+cursor = "#79bfb8"
+selection_background = "#334b47"
+ansi = [
+  "#1c2524",
+  "#e07552",
+  "#31db8e",
+  "#cabc71",
+  "#589dcb",
+  "#b4a7e5",
+  "#70b7b9",
+  "#ccd7d4",
+
+  "#6f7977",
+  "#ff9a78",
+  "#55f8aa",
+  "#ecde89",
+  "#73b2df",
+  "#d4cbfb",
+  "#80d4d7",
+  "#dff2ef",
+]
+
+[palette.colors.light]
+background = "#f1fcf9"
+foreground = "#132221"
+cursor = "#357d77"
+selection_background = "#c2ddd7"
+ansi = [
+  "#ebf6f3",
+  "#a34728",
+  "#005c37",
+  "#7c5f1f",
+  "#176995",
+  "#6757a6",
+  "#005a5c",
+  "#242e2d",
+
+  "#6f7977",
+  "#953510",
+  "#004d2e",
+  "#6d5008",
+  "#035a83",
+  "#564d86",
+  "#004a4c",
+  "#122221",
+]
+
+[[palette]]
+slug = "fushiguro-toji"
+subject = "jujutsu-kaisen/fushiguro-toji"
+
+[palette.colors]
+background = "#16171b"
+foreground = "#e3e2e7"
+cursor = "#cccbd0"
+selection_background = "#3b3e43"
+ansi = [
+  "#232427",
+  "#e57566",
+  "#94d180",
+  "#dbb848",
+  "#6b98d8",
+  "#e994db",
+  "#58babe",
+  "#d5d4d9",
+
+  "#77777b",
+  "#ff9b8d",
+  "#afed99",
+  "#ffda66",
+  "#81adef",
+  "#ffbdf1",
+  "#76d5d9",
+  "#eeedf2",
+]
+
+[palette.colors.light]
+background = "#faf8fe"
+foreground = "#1e1f23"
+cursor = "#717278"
+selection_background = "#d5d7dd"
+ansi = [
+  "#f4f3f8",
+  "#b3372b",
+  "#255b19",
+  "#805d00",
+  "#3464a1",
+  "#9c3c94",
+  "#005a5c",
+  "#2b2c30",
+
+  "#77777b",
+  "#953429",
+  "#164d0b",
+  "#6e4f00",
+  "#235692",
+  "#803a78",
+  "#004a4d",
+  "#1e1f23",
+]
+
+[[palette]]
+slug = "choso"
+subject = "jujutsu-kaisen/choso"
+
+[palette.colors]
+background = "#1d151b"
+foreground = "#e2e3de"
+cursor = "#a1729b"
+selection_background = "#3b203f"
+ansi = [
+  "#2a2128",
+  "#f16790",
+  "#d8c418",
+  "#f6ad75",
+  "#938ce1",
+  "#ec8cfe",
+  "#57b6dd",
+  "#dfd0d9",
+
+  "#7f747c",
+  "#ff97b2",
+  "#ece082",
+  "#fcd6ba",
+  "#a8a0ff",
+  "#f8beff",
+  "#64d3ff",
+  "#fee8f7",
+]
+
+[palette.colors.light]
+background = "#fff7f9"
+foreground = "#1e201d"
+cursor = "#7f537a"
+selection_background = "#f0ccf0"
+ansi = [
+  "#ffeff9",
+  "#b8285d",
+  "#395922",
+  "#93531b",
+  "#5d52c7",
+  "#a416c5",
+  "#005771",
+  "#322930",
+
+  "#7f747c",
+  "#982b51",
+  "#2e491b",
+  "#6f4d31",
+  "#4e3fc2",
+  "#7b3a89",
+  "#00485e",
+  "#281c26",
+]
