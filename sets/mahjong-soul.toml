@@ -323,3 +323,111 @@ ansi = [
   "#004e1a",
   "#2d1b17",
 ]
+
+[[palette]]
+slug = "wanjirou"
+subject = "mahjong-soul/wanjirou"
+
+[palette.colors]
+background = "#201514"
+foreground = "#fcdbd8"
+cursor = "#f86c68"
+selection_background = "#394248"
+ansi = [
+  "#2d2120",
+  "#ea716c",
+  "#d1c35b",
+  "#f5ac65",
+  "#5e9ad5",
+  "#e79abd",
+  "#87b881",
+  "#e6cfcd",
+
+  "#857371",
+  "#ff9b94",
+  "#ede074",
+  "#ffd5b1",
+  "#95aced",
+  "#ffc0db",
+  "#a0d39a",
+  "#ffe9e7",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1a"
+cursor = "#ce2b32"
+selection_background = "#cfd8e0"
+ansi = [
+  "#fff0ef",
+  "#b73133",
+  "#395922",
+  "#8f5616",
+  "#22679f",
+  "#9b4672",
+  "#165c3b",
+  "#362928",
+
+  "#857371",
+  "#953331",
+  "#2e491a",
+  "#724d28",
+  "#2b51a4",
+  "#7f4060",
+  "#004c32",
+  "#2d1b1a",
+]
+
+[[palette]]
+slug = "morikawa-ayako"
+subject = "mahjong-soul/morikawa-ayako"
+
+[palette.colors]
+background = "#18171e"
+foreground = "#e5e2dc"
+cursor = "#9b95ac"
+selection_background = "#49416a"
+ansi = [
+  "#25232b",
+  "#f0669a",
+  "#55d79f",
+  "#f7ad73",
+  "#7f94d0",
+  "#c4a3e8",
+  "#71b4d2",
+  "#d8d2de",
+
+  "#79757f",
+  "#ff98ba",
+  "#74f4ba",
+  "#fad7bd",
+  "#94aae7",
+  "#e2c6ff",
+  "#8cd0ee",
+  "#f2ebfe",
+]
+
+[palette.colors.light]
+background = "#fdf8ff"
+foreground = "#20201c"
+cursor = "#6f6886"
+selection_background = "#dbd2fb"
+ansi = [
+  "#f7f1fd",
+  "#b52a67",
+  "#005c3e",
+  "#935318",
+  "#4761a4",
+  "#794fa8",
+  "#005771",
+  "#2d2b33",
+
+  "#79757f",
+  "#972b58",
+  "#004c33",
+  "#6e4e34",
+  "#31529c",
+  "#65468a",
+  "#00485d",
+  "#211e2b",
+]
