@@ -971,3 +971,6159 @@ ansi = [
   "#004767",
   "#2d1b1a",
 ]
+
+[[palette]]
+slug = "inubashiri-momiji"
+subject = "touhou-project/inubashiri-momiji"
+
+[palette.colors]
+background = "#211513"
+foreground = "#e2e2e2"
+cursor = "#d95745"
+selection_background = "#880000"
+ansi = [
+  "#2e211f",
+  "#e57567",
+  "#d4c44a",
+  "#ffa85b",
+  "#ad85d4",
+  "#f095bf",
+  "#83b97a",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b8d",
+  "#f0e063",
+  "#ffd5b5",
+  "#c39aeb",
+  "#ffc0da",
+  "#9dd593",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#1e2020"
+cursor = "#af382a"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff0ee",
+  "#b3372c",
+  "#395922",
+  "#975100",
+  "#7e49b4",
+  "#a33e74",
+  "#035c38",
+  "#362927",
+
+  "#857370",
+  "#953429",
+  "#2e491b",
+  "#724d2c",
+  "#6f39a4",
+  "#7f405f",
+  "#114d1e",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "yakumo-ran"
+subject = "touhou-project/yakumo-ran"
+
+[palette.colors]
+background = "#19180d"
+foreground = "#e7e3c8"
+cursor = "#ded720"
+selection_background = "#3d2f85"
+ansi = [
+  "#252419",
+  "#f46b57",
+  "#87d469",
+  "#f0b02d",
+  "#00a5bd",
+  "#e697d1",
+  "#00c0b2",
+  "#d8d5c3",
+
+  "#7a7768",
+  "#ff9c7b",
+  "#aeee94",
+  "#ffd881",
+  "#4fb9cd",
+  "#fdc1d5",
+  "#6fd8c7",
+  "#f3efd3",
+]
+
+[palette.colors.light]
+background = "#fefae7"
+foreground = "#21200f"
+cursor = "#797500"
+selection_background = "#dad2fb"
+ansi = [
+  "#f8f4e1",
+  "#bf2516",
+  "#185d00",
+  "#835c00",
+  "#006d7e",
+  "#9c408a",
+  "#005a53",
+  "#2e2d21",
+
+  "#7a7768",
+  "#943613",
+  "#144d04",
+  "#6e5000",
+  "#005e6b",
+  "#7d425a",
+  "#004b43",
+  "#21200f",
+]
+
+[[palette]]
+slug = "kaenbyou-rin"
+subject = "touhou-project/kaenbyou-rin"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#d95745"
+selection_background = "#00494d"
+ansi = [
+  "#2e211f",
+  "#f06d61",
+  "#dcc031",
+  "#ffa85b",
+  "#9b83ff",
+  "#f48dde",
+  "#7abb6f",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b90",
+  "#fadc45",
+  "#ffd5b2",
+  "#c099f7",
+  "#ffbeea",
+  "#98d689",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#af382a"
+selection_background = "#b1e0e3"
+ansi = [
+  "#fff0ee",
+  "#bc2a25",
+  "#395823",
+  "#975100",
+  "#683af4",
+  "#aa2a9a",
+  "#1e5c1c",
+  "#362927",
+
+  "#857370",
+  "#95342c",
+  "#2f491c",
+  "#724d29",
+  "#6c34b5",
+  "#803c70",
+  "#134d10",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "rumia"
+subject = "touhou-project/rumia"
+
+[palette.colors]
+background = "#19180d"
+foreground = "#e7e3c8"
+cursor = "#d9d673"
+selection_background = "#930001"
+ansi = [
+  "#252419",
+  "#f46c4e",
+  "#86d46b",
+  "#efb12d",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0b3",
+  "#d8d5c3",
+
+  "#797869",
+  "#ff9b7a",
+  "#adee96",
+  "#ffd87e",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#6ed8c8",
+  "#f2efd3",
+]
+
+[palette.colors.light]
+background = "#fefae7"
+foreground = "#21200f"
+cursor = "#77751c"
+selection_background = "#ffcbc3"
+ansi = [
+  "#f8f4e2",
+  "#b73316",
+  "#145d00",
+  "#825c00",
+  "#006d7e",
+  "#b03363",
+  "#005a54",
+  "#2d2d21",
+
+  "#797869",
+  "#953612",
+  "#134d07",
+  "#6e5000",
+  "#005e6b",
+  "#7e4254",
+  "#004b43",
+  "#21200f",
+]
+
+[[palette]]
+slug = "moriya-suwako"
+subject = "touhou-project/moriya-suwako"
+
+[palette.colors]
+background = "#1a180d"
+foreground = "#ebe2c6"
+cursor = "#e4d283"
+selection_background = "#601090"
+ansi = [
+  "#272418",
+  "#f06d40",
+  "#9bd067",
+  "#f4ae30",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0ad",
+  "#dbd4c2",
+
+  "#7c7768",
+  "#ff9c7c",
+  "#b5ed8e",
+  "#ffd88d",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#71d8c2",
+  "#f7eed1",
+]
+
+[palette.colors.light]
+background = "#fff9ed"
+foreground = "#24200e"
+cursor = "#80722e"
+selection_background = "#e9cef5"
+ansi = [
+  "#fbf3e0",
+  "#ae3e13",
+  "#315a00",
+  "#865b00",
+  "#006d7e",
+  "#b03363",
+  "#005b51",
+  "#2f2c20",
+
+  "#7c7768",
+  "#943614",
+  "#204c00",
+  "#6e5000",
+  "#005e6b",
+  "#7e4254",
+  "#004b40",
+  "#24200e",
+]
+
+[[palette]]
+slug = "reiuji-utsuho"
+subject = "touhou-project/reiuji-utsuho"
+
+[palette.colors]
+background = "#111915"
+foreground = "#d5e7dc"
+cursor = "#54c49b"
+selection_background = "#0b1e8b"
+ansi = [
+  "#1d2621",
+  "#df7552",
+  "#54d97e",
+  "#faaa6c",
+  "#00a0dc",
+  "#b8a3fa",
+  "#24bfae",
+  "#cdd7d0",
+
+  "#707974",
+  "#ff9876",
+  "#72f797",
+  "#ffd28d",
+  "#00b7fb",
+  "#d4cbfb",
+  "#28ddca",
+  "#e0f2e7",
+]
+
+[palette.colors.light]
+background = "#f2fcf4"
+foreground = "#13231c"
+cursor = "#008260"
+selection_background = "#d1d4fc"
+ansi = [
+  "#ecf6ef",
+  "#a34728",
+  "#005d2b",
+  "#965211",
+  "#006a94",
+  "#6c4ec2",
+  "#005b52",
+  "#252e2a",
+
+  "#707974",
+  "#96340f",
+  "#004d22",
+  "#724e00",
+  "#005b7f",
+  "#564d86",
+  "#004b44",
+  "#14231c",
+]
+
+[[palette]]
+slug = "chen"
+subject = "touhou-project/chen"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#d95745"
+selection_background = "#782f2f"
+ansi = [
+  "#2e211f",
+  "#e57567",
+  "#d4c44a",
+  "#ffa85b",
+  "#ad85d4",
+  "#f095bf",
+  "#83b97a",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b8d",
+  "#f0e063",
+  "#ffd5b5",
+  "#c39aeb",
+  "#ffc0da",
+  "#9dd593",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#af382a"
+selection_background = "#ffcbc8"
+ansi = [
+  "#fff0ee",
+  "#b3372c",
+  "#395922",
+  "#975100",
+  "#7e49b4",
+  "#a33e74",
+  "#035c38",
+  "#362927",
+
+  "#857370",
+  "#953429",
+  "#2e491b",
+  "#724d2c",
+  "#6f39a4",
+  "#7f405f",
+  "#114d1e",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "kazami-yuuka"
+subject = "touhou-project/kazami-yuuka"
+
+[palette.colors]
+background = "#131912"
+foreground = "#dae6d4"
+cursor = "#558e54"
+selection_background = "#930000"
+ansi = [
+  "#1f251e",
+  "#f56965",
+  "#78d666",
+  "#c9bf37",
+  "#00a4bd",
+  "#b5a1f8",
+  "#3fbea4",
+  "#d0d6cb",
+
+  "#72796f",
+  "#ff9978",
+  "#7af692",
+  "#dce54a",
+  "#00bae2",
+  "#e5c7f6",
+  "#2addcb",
+  "#e5f2df",
+]
+
+[palette.colors.light]
+background = "#f5fbef"
+foreground = "#182217"
+cursor = "#366d37"
+selection_background = "#ffcbc3"
+ansi = [
+  "#eff6e9",
+  "#c0212b",
+  "#005e02",
+  "#805d00",
+  "#006d7e",
+  "#6b4ec3",
+  "#005b4c",
+  "#272e26",
+
+  "#72796f",
+  "#963511",
+  "#004d1e",
+  "#6e5000",
+  "#005d72",
+  "#68477e",
+  "#004b44",
+  "#182217",
+]
+
+[[palette]]
+slug = "kawashiro-nitori"
+subject = "touhou-project/kawashiro-nitori"
+
+[palette.colors]
+background = "#13181e"
+foreground = "#dae3f1"
+cursor = "#60a0e0"
+selection_background = "#194b6a"
+ansi = [
+  "#1f242a",
+  "#c58398",
+  "#7dd663",
+  "#b3c279",
+  "#609bcc",
+  "#c7a0f2",
+  "#74b5c5",
+  "#d0d4dd",
+
+  "#73777f",
+  "#e7a3b8",
+  "#91f0c2",
+  "#d5e3a0",
+  "#83b0d5",
+  "#e1c7ff",
+  "#76d5de",
+  "#e6eefd",
+]
+
+[palette.colors.light]
+background = "#f8f9ff"
+foreground = "#17202a"
+cursor = "#2a72af"
+selection_background = "#bcdbf6"
+ansi = [
+  "#f0f4fc",
+  "#8f5066",
+  "#105d00",
+  "#7d5e18",
+  "#266896",
+  "#7c49b6",
+  "#035866",
+  "#282c33",
+
+  "#73777f",
+  "#843e58",
+  "#004c33",
+  "#6b5115",
+  "#29597a",
+  "#64478a",
+  "#004a4f",
+  "#18202a",
+]
+
+[[palette]]
+slug = "tatara-kogasa"
+subject = "touhou-project/tatara-kogasa"
+
+[palette.colors]
+background = "#10191b"
+foreground = "#d4e6ea"
+cursor = "#459cac"
+selection_background = "#554053"
+ansi = [
+  "#1c2527",
+  "#f56a5d",
+  "#69d5a7",
+  "#bdc072",
+  "#7198ce",
+  "#d89ed0",
+  "#2dbdc1",
+  "#cdd6d8",
+
+  "#6f797b",
+  "#ff99ad",
+  "#86f1c1",
+  "#dee290",
+  "#86ade5",
+  "#e2c7f6",
+  "#55d9dd",
+  "#e0f1f5",
+]
+
+[palette.colors.light]
+background = "#f2fbfd"
+foreground = "#122225"
+cursor = "#037383"
+selection_background = "#eccfe6"
+ansi = [
+  "#ecf5f8",
+  "#c1221f",
+  "#005c40",
+  "#7d5e17",
+  "#3c6598",
+  "#8a4e86",
+  "#005a5c",
+  "#252e30",
+
+  "#6f797b",
+  "#972e4b",
+  "#004c34",
+  "#6d5007",
+  "#2c5689",
+  "#65487f",
+  "#004a4c",
+  "#122225",
+]
+
+[[palette]]
+slug = "houraisan-kaguya"
+subject = "touhou-project/houraisan-kaguya"
+
+[palette.colors]
+background = "#1e151a"
+foreground = "#f5dce8"
+cursor = "#f5b5da"
+selection_background = "#6c0b0b"
+ansi = [
+  "#2b2126",
+  "#f26785",
+  "#d8c418",
+  "#f6ad74",
+  "#998ae0",
+  "#f28af6",
+  "#57b6dd",
+  "#e1d0d7",
+
+  "#81737a",
+  "#ff98aa",
+  "#ece082",
+  "#fdd5b9",
+  "#af9eff",
+  "#ffbbfd",
+  "#64d3ff",
+  "#ffe8f2",
+]
+
+[palette.colors.light]
+background = "#fff8f9"
+foreground = "#291b24"
+cursor = "#a25a88"
+selection_background = "#ffcbc5"
+ansi = [
+  "#fff0f5",
+  "#bb2652",
+  "#395922",
+  "#92541b",
+  "#664fc6",
+  "#a523b3",
+  "#005771",
+  "#34292f",
+
+  "#81737a",
+  "#972e48",
+  "#2e491b",
+  "#714d31",
+  "#573bc1",
+  "#813687",
+  "#00485e",
+  "#2a1b24",
+]
+
+[[palette]]
+slug = "kamishirasawa-keine"
+subject = "touhou-project/kamishirasawa-keine"
+
+[palette.colors]
+background = "#14181e"
+foreground = "#dde2f2"
+cursor = "#9fbae9"
+selection_background = "#2b1c5c"
+ansi = [
+  "#20242b",
+  "#f1649a",
+  "#66d5a3",
+  "#b0c35c",
+  "#7096dc",
+  "#c0a0ff",
+  "#52b8d6",
+  "#d2d4dd",
+
+  "#74777f",
+  "#ff9a9a",
+  "#8bf1c0",
+  "#cfe667",
+  "#84acf4",
+  "#dcc9ff",
+  "#65d4f6",
+  "#e8eefd",
+]
+
+[palette.colors.light]
+background = "#f9f9ff"
+foreground = "#1a202b"
+cursor = "#4a73af"
+selection_background = "#dcd1fb"
+ansi = [
+  "#f1f3fd",
+  "#b62868",
+  "#005c3e",
+  "#805d00",
+  "#3b63a5",
+  "#7547c8",
+  "#00586b",
+  "#292c33",
+
+  "#74777f",
+  "#963237",
+  "#004c33",
+  "#6e5000",
+  "#1f549c",
+  "#5e4989",
+  "#004959",
+  "#19202b",
+]
+
+[[palette]]
+slug = "koakuma"
+subject = "touhou-project/koakuma"
+
+[palette.colors]
+background = "#201513"
+foreground = "#fddbd7"
+cursor = "#d9564b"
+selection_background = "#393131"
+ansi = [
+  "#2d211f",
+  "#e57569",
+  "#d3c44b",
+  "#ffa85e",
+  "#ab85d5",
+  "#ef95c0",
+  "#83b97a",
+  "#e6cfcc",
+
+  "#857371",
+  "#ff9b8f",
+  "#f0e063",
+  "#ffd5b6",
+  "#c29bec",
+  "#ffc0db",
+  "#9dd593",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b19"
+cursor = "#af372f"
+selection_background = "#e2d4d4"
+ansi = [
+  "#fff0ee",
+  "#b3372e",
+  "#395822",
+  "#985100",
+  "#7d49b6",
+  "#a33e76",
+  "#105c33",
+  "#362927",
+
+  "#857371",
+  "#95342b",
+  "#2e491b",
+  "#724d2d",
+  "#6d3aa5",
+  "#7f4060",
+  "#114d1e",
+  "#2d1b19",
+]
+
+[[palette]]
+slug = "nazrin"
+subject = "touhou-project/nazrin"
+
+[palette.colors]
+background = "#12181d"
+foreground = "#d8e4ef"
+cursor = "#788a98"
+selection_background = "#543313"
+ansi = [
+  "#1e2429",
+  "#f2639a",
+  "#6cd4a4",
+  "#f1b000",
+  "#4f9ae2",
+  "#bfa1fe",
+  "#3bbbc7",
+  "#cfd5dc",
+
+  "#71787e",
+  "#ff98bb",
+  "#99eec4",
+  "#eadd76",
+  "#79b0e4",
+  "#d8caff",
+  "#60d7e2",
+  "#e3effb",
+]
+
+[palette.colors.light]
+background = "#f6faff"
+foreground = "#162129"
+cursor = "#556774"
+selection_background = "#ffcea5"
+ansi = [
+  "#eef4fb",
+  "#b72768",
+  "#005c3e",
+  "#815d00",
+  "#0067a9",
+  "#7349c7",
+  "#005960",
+  "#262d32",
+
+  "#71787e",
+  "#972a59",
+  "#004c33",
+  "#6e5000",
+  "#165988",
+  "#5a4b8a",
+  "#004a4f",
+  "#152129",
+]
+
+[[palette]]
+slug = "mystia-lorelei"
+subject = "touhou-project/mystia-lorelei"
+
+[palette.colors]
+background = "#201516"
+foreground = "#fbdbdd"
+cursor = "#cc848c"
+selection_background = "#5b2324"
+ansi = [
+  "#2d2122",
+  "#de7973",
+  "#6bd68c",
+  "#ffa861",
+  "#978fc6",
+  "#e291ff",
+  "#81afe1",
+  "#e5cfd0",
+
+  "#847374",
+  "#f59f99",
+  "#c0ed9b",
+  "#ffd5b6",
+  "#aca5dc",
+  "#f8c2e8",
+  "#a5caf5",
+  "#ffe9ea",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2c1b1d"
+cursor = "#a5535e"
+selection_background = "#ffcbc9"
+ansi = [
+  "#fff0f0",
+  "#ac3e3b",
+  "#005d2e",
+  "#995000",
+  "#6359a2",
+  "#9a28c7",
+  "#1f5380",
+  "#36292a",
+
+  "#847374",
+  "#8e3a36",
+  "#274b0b",
+  "#724d2d",
+  "#544c91",
+  "#79426e",
+  "#1a456a",
+  "#2d1b1d",
+]
+
+[[palette]]
+slug = "ibuki-suika"
+subject = "touhou-project/ibuki-suika"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#efe1c5"
+cursor = "#efce78"
+selection_background = "#5200c9"
+ansi = [
+  "#282318",
+  "#f46b57",
+  "#b6ca6a",
+  "#dab84b",
+  "#00a6b4",
+  "#fd90ac",
+  "#77b8a2",
+  "#ddd3c1",
+
+  "#7e7667",
+  "#ff9c7b",
+  "#d3e591",
+  "#f5de21",
+  "#59b9c6",
+  "#fec2cf",
+  "#91d4bd",
+  "#fbedd0",
+]
+
+[palette.colors.light]
+background = "#fff8f1"
+foreground = "#261f0d"
+cursor = "#896f23"
+selection_background = "#ded1fa"
+ansi = [
+  "#fdf2e0",
+  "#bf2516",
+  "#335918",
+  "#815e00",
+  "#006e78",
+  "#ae375e",
+  "#145a49",
+  "#312c20",
+
+  "#7e7667",
+  "#943613",
+  "#2b4a14",
+  "#6e4f00",
+  "#005e67",
+  "#7d4353",
+  "#004c3b",
+  "#261f0d",
+]
+
+[[palette]]
+slug = "inaba-tewi"
+subject = "touhou-project/inaba-tewi"
+
+[palette.colors]
+background = "#201515"
+foreground = "#fcdbdc"
+cursor = "#eacacb"
+selection_background = "#731a1a"
+ansi = [
+  "#2d2021",
+  "#e2757e",
+  "#d2c353",
+  "#f5ac64",
+  "#9f8bce",
+  "#e09bcb",
+  "#80aee6",
+  "#e5cfd0",
+
+  "#857373",
+  "#f0a29e",
+  "#ebdf7f",
+  "#ffd5ae",
+  "#b2a3da",
+  "#fcc0e9",
+  "#a4c9fa",
+  "#ffe9e9",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1c"
+cursor = "#8b6a6b"
+selection_background = "#ffcbc6"
+ansi = [
+  "#fff0f0",
+  "#ae3a49",
+  "#395922",
+  "#8f5615",
+  "#6e53ac",
+  "#954783",
+  "#1d5285",
+  "#362929",
+
+  "#857373",
+  "#893d3b",
+  "#2e491b",
+  "#724d25",
+  "#5b498e",
+  "#7d3f6f",
+  "#114472",
+  "#2d1b1c",
+]
+
+[[palette]]
+slug = "hijiri-byakuren"
+subject = "touhou-project/hijiri-byakuren"
+
+[palette.colors]
+background = "#1d170c"
+foreground = "#f3e0c5"
+cursor = "#a07b36"
+selection_background = "#441155"
+ansi = [
+  "#292318",
+  "#f16e40",
+  "#9fd050",
+  "#d8bb00",
+  "#9191c6",
+  "#fc90ac",
+  "#4dbf91",
+  "#e0d3c1",
+
+  "#807667",
+  "#ff9c7c",
+  "#baed69",
+  "#fddc18",
+  "#7fa5f5",
+  "#fdc2cf",
+  "#6bdbab",
+  "#feebd0",
+]
+
+[palette.colors.light]
+background = "#fff8f3"
+foreground = "#281e0d"
+cursor = "#7d5c19"
+selection_background = "#eecdf2"
+ansi = [
+  "#fff2e1",
+  "#ae3e12",
+  "#305b0f",
+  "#815e00",
+  "#5b5ca1",
+  "#ad375e",
+  "#005c40",
+  "#322b20",
+
+  "#807667",
+  "#943614",
+  "#264b0a",
+  "#6e4f00",
+  "#1c52a6",
+  "#7c4353",
+  "#004c34",
+  "#281e0d",
+]
+
+[[palette]]
+slug = "houjuu-nue"
+subject = "touhou-project/houjuu-nue"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#d95745"
+selection_background = "#830000"
+ansi = [
+  "#2e211f",
+  "#f56a5e",
+  "#7cd2ae",
+  "#feaa31",
+  "#44a0c7",
+  "#ff8cbd",
+  "#6fbe67",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b94",
+  "#95f79a",
+  "#ffd6a6",
+  "#76b4f2",
+  "#ffc0d9",
+  "#97d790",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#af382a"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff0ee",
+  "#c12220",
+  "#005c42",
+  "#8c5800",
+  "#006b8d",
+  "#b12d72",
+  "#075e12",
+  "#362927",
+
+  "#857370",
+  "#953331",
+  "#004e18",
+  "#714e1b",
+  "#00588f",
+  "#7f405e",
+  "#004c31",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "mizuhashi-parsee"
+subject = "touhou-project/mizuhashi-parsee"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#ede2c6"
+cursor = "#d0b020"
+selection_background = "#502080"
+ansi = [
+  "#272418",
+  "#f46b57",
+  "#93d25f",
+  "#ffa769",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0ab",
+  "#dcd4c2",
+
+  "#7c7767",
+  "#ff9c7b",
+  "#b7ec8d",
+  "#ffd69e",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#72d8c1",
+  "#f8edd1",
+]
+
+[palette.colors.light]
+background = "#fff9ef"
+foreground = "#241f0e"
+cursor = "#877000"
+selection_background = "#e5cff7"
+ansi = [
+  "#fbf3e0",
+  "#bf2516",
+  "#2d5b00",
+  "#9d4d00",
+  "#006d7e",
+  "#b03363",
+  "#005b50",
+  "#302c20",
+
+  "#7c7767",
+  "#943613",
+  "#234c00",
+  "#724e10",
+  "#005e6b",
+  "#7e4254",
+  "#004b40",
+  "#241f0e",
+]
+
+[[palette]]
+slug = "yagokoro-eirin"
+subject = "touhou-project/yagokoro-eirin"
+
+[palette.colors]
+background = "#12181d"
+foreground = "#d8e4f0"
+cursor = "#c4d4e3"
+selection_background = "#930303"
+ansi = [
+  "#1e242a",
+  "#f2649a",
+  "#6cd4a4",
+  "#b1c360",
+  "#519ae3",
+  "#c0a0fd",
+  "#3cbbc9",
+  "#cfd5dc",
+
+  "#72787e",
+  "#ff98bb",
+  "#99eec4",
+  "#d2e583",
+  "#7ab0e5",
+  "#d9caff",
+  "#60d7e3",
+  "#e4effb",
+]
+
+[palette.colors.light]
+background = "#f6faff"
+foreground = "#152129"
+cursor = "#5e7587"
+selection_background = "#ffcbc3"
+ansi = [
+  "#eef4fb",
+  "#b72767",
+  "#005c3e",
+  "#815e00",
+  "#0066ab",
+  "#7548c6",
+  "#005961",
+  "#272d32",
+
+  "#72787e",
+  "#972a59",
+  "#004c33",
+  "#6e5000",
+  "#175888",
+  "#5b4b89",
+  "#004a50",
+  "#162129",
+]
+
+[[palette]]
+slug = "yasaka-kanako"
+subject = "touhou-project/yasaka-kanako"
+
+[palette.colors]
+background = "#19161e"
+foreground = "#e7dff2"
+cursor = "#8b6beb"
+selection_background = "#930000"
+ansi = [
+  "#25222b",
+  "#f0669a",
+  "#51d89f",
+  "#e1b46e",
+  "#7a8dff",
+  "#c4a3e5",
+  "#72b3da",
+  "#d8d2dd",
+
+  "#79757f",
+  "#ff98ba",
+  "#5df7b6",
+  "#fdd5b9",
+  "#94a6ff",
+  "#edc3ff",
+  "#8dcef7",
+  "#f2ebfd",
+]
+
+[palette.colors.light]
+background = "#fdf7ff"
+foreground = "#211e2b"
+cursor = "#6c3de3"
+selection_background = "#ffcbc3"
+ansi = [
+  "#f8f1fd",
+  "#b52a67",
+  "#005c3e",
+  "#805d20",
+  "#2c4df6",
+  "#7950a5",
+  "#005677",
+  "#2d2b33",
+
+  "#79757f",
+  "#972b58",
+  "#004c32",
+  "#714d31",
+  "#2948c2",
+  "#704189",
+  "#004764",
+  "#211e2b",
+]
+
+[[palette]]
+slug = "kagiyama-hina"
+subject = "touhou-project/kagiyama-hina"
+
+[palette.colors]
+background = "#101917"
+foreground = "#d4e7df"
+cursor = "#00d0b0"
+selection_background = "#930006"
+ansi = [
+  "#1c2623",
+  "#e07552",
+  "#49da84",
+  "#cfbb6f",
+  "#539ec9",
+  "#b5a7e5",
+  "#70b7b6",
+  "#ccd7d2",
+
+  "#6f7975",
+  "#ff9a78",
+  "#67f79f",
+  "#f2dd87",
+  "#6eb3dd",
+  "#d4cbfb",
+  "#80d5d2",
+  "#dff2eb",
+]
+
+[palette.colors.light]
+background = "#f2fcf7"
+foreground = "#12231e"
+cursor = "#00816c"
+selection_background = "#ffcbc4"
+ansi = [
+  "#ecf6f1",
+  "#a34728",
+  "#005d30",
+  "#7b5e1f",
+  "#086a93",
+  "#6857a6",
+  "#005a59",
+  "#252e2b",
+
+  "#6f7975",
+  "#953510",
+  "#004d28",
+  "#6d5008",
+  "#005b7f",
+  "#564d86",
+  "#004b49",
+  "#13231e",
+]
+
+[[palette]]
+slug = "toyosatomimi-no-miko"
+subject = "touhou-project/toyosatomimi-no-miko"
+
+[palette.colors]
+background = "#1c170c"
+foreground = "#efe1c5"
+cursor = "#c3b493"
+selection_background = "#4c117e"
+ansi = [
+  "#282318",
+  "#ec7249",
+  "#bec951",
+  "#dfb56a",
+  "#00a6b4",
+  "#fd8fb0",
+  "#51bda4",
+  "#ddd3c1",
+
+  "#7e7667",
+  "#ff9c7b",
+  "#dae56a",
+  "#ffd793",
+  "#00bdcd",
+  "#ffc1d0",
+  "#6fd9bf",
+  "#fbecd0",
+]
+
+[palette.colors.light]
+background = "#fff8f1"
+foreground = "#261f0d"
+cursor = "#7d7154"
+selection_background = "#e6cff7"
+ansi = [
+  "#fdf2e0",
+  "#aa421d",
+  "#36591c",
+  "#7e5e1b",
+  "#006e78",
+  "#af3563",
+  "#005b4b",
+  "#312c1f",
+
+  "#7e7667",
+  "#943613",
+  "#2c4a16",
+  "#704f00",
+  "#005e67",
+  "#7e4254",
+  "#004c3e",
+  "#261f0d",
+]
+
+[[palette]]
+slug = "daiyousei"
+subject = "touhou-project/daiyousei"
+
+[palette.colors]
+background = "#131912"
+foreground = "#dae6d3"
+cursor = "#70d66b"
+selection_background = "#042658"
+ansi = [
+  "#1f251d",
+  "#ea7047",
+  "#7ad664",
+  "#eeb13b",
+  "#4696fd",
+  "#fd8dab",
+  "#76b8a4",
+  "#d0d6ca",
+
+  "#73796f",
+  "#ff9c7b",
+  "#90f482",
+  "#ffd796",
+  "#47b4ef",
+  "#fec0ce",
+  "#91d4bf",
+  "#e6f2de",
+]
+
+[palette.colors.light]
+background = "#f5fbef"
+foreground = "#182216"
+cursor = "#178424"
+selection_background = "#c9d7fb"
+ansi = [
+  "#f0f6e9",
+  "#aa411c",
+  "#075e00",
+  "#835c00",
+  "#0063bc",
+  "#b0345f",
+  "#115a4a",
+  "#282e26",
+
+  "#73796f",
+  "#943613",
+  "#004e07",
+  "#714e00",
+  "#005b80",
+  "#7e4253",
+  "#004c3d",
+  "#182216",
+]
+
+[[palette]]
+slug = "mononobe-no-futo"
+subject = "touhou-project/mononobe-no-futo"
+
+[palette.colors]
+background = "#11191d"
+foreground = "#d6e5ee"
+cursor = "#bdcbd4"
+selection_background = "#1d205e"
+ansi = [
+  "#1d2529",
+  "#f1649a",
+  "#84d55c",
+  "#ffa849",
+  "#009afe",
+  "#b3a5ff",
+  "#59b8c9",
+  "#ced5db",
+
+  "#71787d",
+  "#ff99bb",
+  "#68f7a9",
+  "#ffd16e",
+  "#57b4ed",
+  "#d4cbff",
+  "#19daf1",
+  "#e2f0f9",
+]
+
+[palette.colors.light]
+background = "#f4faff"
+foreground = "#142128"
+cursor = "#66747c"
+selection_background = "#d4d4fc"
+ansi = [
+  "#edf5fa",
+  "#b62868",
+  "#215c00",
+  "#925500",
+  "#0066ab",
+  "#714ac3",
+  "#005964",
+  "#262d31",
+
+  "#71787d",
+  "#972b59",
+  "#004d2c",
+  "#6d5000",
+  "#005b82",
+  "#564c8a",
+  "#004a52",
+  "#142128",
+]
+
+[[palette]]
+slug = "shiki-eiki"
+subject = "touhou-project/shiki-eiki"
+
+[palette.colors]
+background = "#111915"
+foreground = "#d6e7da"
+cursor = "#349169"
+selection_background = "#2d3383"
+ansi = [
+  "#1d2621",
+  "#f56966",
+  "#89d288",
+  "#d8b86d",
+  "#5c9dc6",
+  "#b7a3f9",
+  "#3ebea7",
+  "#ced7cf",
+
+  "#707973",
+  "#ff9978",
+  "#a4efa2",
+  "#f2dd87",
+  "#73b2dc",
+  "#d5cbfc",
+  "#5fdac2",
+  "#e1f2e6",
+]
+
+[palette.colors.light]
+background = "#f3fcf3"
+foreground = "#14231b"
+cursor = "#00704b"
+selection_background = "#d3d4fc"
+ansi = [
+  "#edf6ee",
+  "#c0212c",
+  "#135d21",
+  "#7c5f1e",
+  "#1f6990",
+  "#6b4fc1",
+  "#005b4e",
+  "#262e29",
+
+  "#707973",
+  "#963511",
+  "#004e16",
+  "#6d5008",
+  "#055b80",
+  "#574d86",
+  "#004b40",
+  "#15231b",
+]
+
+[[palette]]
+slug = "hoshiguma-yuugi"
+subject = "touhou-project/hoshiguma-yuugi"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#ede2c5"
+cursor = "#d7c073"
+selection_background = "#800030"
+ansi = [
+  "#272318",
+  "#f06e41",
+  "#94d25e",
+  "#f6ad31",
+  "#8393d4",
+  "#ff8bc5",
+  "#00c0aa",
+  "#dcd4c2",
+
+  "#7d7767",
+  "#ff9c7b",
+  "#b8ec8c",
+  "#ffd792",
+  "#7aace6",
+  "#ffc1d0",
+  "#72d8c0",
+  "#f9edd0",
+]
+
+[palette.colors.light]
+background = "#fff8ef"
+foreground = "#241f0d"
+cursor = "#83712d"
+selection_background = "#ffcad1"
+ansi = [
+  "#fcf3e0",
+  "#ae3e14",
+  "#2e5b00",
+  "#875a00",
+  "#455eb4",
+  "#b22a7b",
+  "#005b50",
+  "#302c20",
+
+  "#7d7767",
+  "#943613",
+  "#244b00",
+  "#704f00",
+  "#1d578c",
+  "#7e4254",
+  "#004b3f",
+  "#241f0d",
+]
+
+[[palette]]
+slug = "wriggle-nightbug"
+subject = "touhou-project/wriggle-nightbug"
+
+[palette.colors]
+background = "#101917"
+foreground = "#d4e7e1"
+cursor = "#408e80"
+selection_background = "#7b2942"
+ansi = [
+  "#1c2623",
+  "#e4734d",
+  "#5cd97d",
+  "#b0c451",
+  "#8e92c6",
+  "#bba2ff",
+  "#29bdbe",
+  "#ccd7d3",
+
+  "#6f7976",
+  "#ff9b79",
+  "#8af3a1",
+  "#d0e768",
+  "#76a7fc",
+  "#d9caff",
+  "#3bdbdb",
+  "#dff2ec",
+]
+
+[palette.colors.light]
+background = "#f1fcf8"
+foreground = "#12231f"
+cursor = "#176e61"
+selection_background = "#ffc9d4"
+ansi = [
+  "#ecf6f2",
+  "#a64523",
+  "#005d28",
+  "#805d00",
+  "#575da1",
+  "#6e4bc8",
+  "#005a5a",
+  "#252e2c",
+
+  "#6f7976",
+  "#953611",
+  "#004d22",
+  "#6e5000",
+  "#0b53a6",
+  "#5b4b89",
+  "#004a4a",
+  "#12231f",
+]
+
+[[palette]]
+slug = "onozuka-komachi"
+subject = "touhou-project/onozuka-komachi"
+
+[palette.colors]
+background = "#201514"
+foreground = "#fcdbd8"
+cursor = "#da5554"
+selection_background = "#1f227a"
+ansi = [
+  "#2d2120",
+  "#e0786d",
+  "#d0c35f",
+  "#eeae78",
+  "#9b8ec4",
+  "#f491cb",
+  "#88b882",
+  "#e6cfcd",
+
+  "#857371",
+  "#ff9b8f",
+  "#eedf6f",
+  "#ffd5af",
+  "#b49ef2",
+  "#ffbfe1",
+  "#9ed598",
+  "#ffe9e7",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1a"
+cursor = "#b03638"
+selection_background = "#d4d4fc"
+ansi = [
+  "#fff0ef",
+  "#ae3c33",
+  "#395822",
+  "#8a5829",
+  "#69589f",
+  "#a83582",
+  "#155c3c",
+  "#362928",
+
+  "#857372",
+  "#95342b",
+  "#2e491b",
+  "#724d26",
+  "#5e3faf",
+  "#7f3f66",
+  "#094d26",
+  "#2d1b1a",
+]
+
+[[palette]]
+slug = "imaizumi-kagerou"
+subject = "touhou-project/imaizumi-kagerou"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd6"
+cursor = "#d95745"
+selection_background = "#580201"
+ansi = [
+  "#2e211f",
+  "#f06d61",
+  "#dcc031",
+  "#ffa85b",
+  "#8b93c6",
+  "#f48dde",
+  "#7abb6f",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b90",
+  "#fadc45",
+  "#ffd5b2",
+  "#b99bfb",
+  "#ffbeea",
+  "#98d689",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#af382a"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff0ee",
+  "#bc2a25",
+  "#395823",
+  "#975100",
+  "#525fa1",
+  "#aa2a9a",
+  "#1e5c1c",
+  "#362927",
+
+  "#857370",
+  "#95342c",
+  "#2f491c",
+  "#724d29",
+  "#6437bb",
+  "#803c70",
+  "#134d10",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "toramaru-shou"
+subject = "touhou-project/toramaru-shou"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#ede2c6"
+cursor = "#f0d050"
+selection_background = "#700020"
+ansi = [
+  "#272418",
+  "#f16e41",
+  "#93d25f",
+  "#ffa76a",
+  "#9b8ade",
+  "#ff8eb0",
+  "#00c0ab",
+  "#dcd4c2",
+
+  "#7c7767",
+  "#ff9c7b",
+  "#b7ec8d",
+  "#ffd69e",
+  "#92a4e8",
+  "#ffc1d0",
+  "#72d8c1",
+  "#f8edd1",
+]
+
+[palette.colors.light]
+background = "#fff9ef"
+foreground = "#241f0e"
+cursor = "#877000"
+selection_background = "#ffcacd"
+ansi = [
+  "#fbf3e0",
+  "#ae3e14",
+  "#2d5b00",
+  "#9d4d01",
+  "#684fc3",
+  "#b03363",
+  "#005b50",
+  "#302c20",
+
+  "#7c7767",
+  "#943613",
+  "#234c00",
+  "#724e10",
+  "#314fa8",
+  "#7e4254",
+  "#004b40",
+  "#241f0e",
+]
+
+[[palette]]
+slug = "himekaidou-hatate"
+subject = "touhou-project/himekaidou-hatate"
+
+[palette.colors]
+background = "#201515"
+foreground = "#fcdbda"
+cursor = "#e5999a"
+selection_background = "#661766"
+ansi = [
+  "#2d2121",
+  "#e87177",
+  "#cec452",
+  "#f9ab5e",
+  "#a488d6",
+  "#e995d4",
+  "#7bafea",
+  "#e6cfcf",
+
+  "#857373",
+  "#ff9a9e",
+  "#e8e07b",
+  "#ffd5af",
+  "#b6a1e0",
+  "#ffbeea",
+  "#9ecbfe",
+  "#ffe9e8",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1b"
+cursor = "#ad595c"
+selection_background = "#f4cbec"
+ansi = [
+  "#fff0f0",
+  "#b43341",
+  "#385921",
+  "#91550b",
+  "#744db7",
+  "#9e3c8e",
+  "#105388",
+  "#362929",
+
+  "#857372",
+  "#96313b",
+  "#2e4a1a",
+  "#724d26",
+  "#604696",
+  "#803c70",
+  "#044572",
+  "#2d1b1b",
+]
+
+[[palette]]
+slug = "murasa-minamitsu"
+subject = "touhou-project/murasa-minamitsu"
+
+[palette.colors]
+background = "#201513"
+foreground = "#e1e1f2"
+cursor = "#da564e"
+selection_background = "#1a4e4e"
+ansi = [
+  "#2d211f",
+  "#f46870",
+  "#d0c518",
+  "#faaa5c",
+  "#b47dee",
+  "#ff87db",
+  "#76bc68",
+  "#e6cfcd",
+
+  "#857371",
+  "#ff999f",
+  "#e8e256",
+  "#ffd5af",
+  "#c19af1",
+  "#ffbfe6",
+  "#97d785",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#1d1f2b"
+cursor = "#af3732"
+selection_background = "#b0e0df"
+ansi = [
+  "#fff0ef",
+  "#bf2339",
+  "#385921",
+  "#925408",
+  "#8733d9",
+  "#b41796",
+  "#185d14",
+  "#362927",
+
+  "#857371",
+  "#96303d",
+  "#2d4919",
+  "#724d26",
+  "#6d37ad",
+  "#7f3e6b",
+  "#114d0b",
+  "#2d1b19",
+]
+
+[[palette]]
+slug = "kaku-seiga"
+subject = "touhou-project/kaku-seiga"
+
+[palette.colors]
+background = "#13181e"
+foreground = "#dbe3f1"
+cursor = "#5385b8"
+selection_background = "#003b63"
+ansi = [
+  "#1f242a",
+  "#f1659a",
+  "#54d79f",
+  "#edb22d",
+  "#499be1",
+  "#d697ff",
+  "#54b8cd",
+  "#d0d4dd",
+
+  "#73777f",
+  "#ff9abb",
+  "#6ef5b9",
+  "#e8dc76",
+  "#67afff",
+  "#ecc3ff",
+  "#8bd3d1",
+  "#e6eefd",
+]
+
+[palette.colors.light]
+background = "#f8f9ff"
+foreground = "#18202a"
+cursor = "#306596"
+selection_background = "#c1daf9"
+ansi = [
+  "#f0f4fc",
+  "#b62967",
+  "#005c3e",
+  "#815d00",
+  "#0067a5",
+  "#8e36c7",
+  "#005866",
+  "#282c33",
+
+  "#73777f",
+  "#962c58",
+  "#004c33",
+  "#6e5000",
+  "#005796",
+  "#6f4189",
+  "#004b4a",
+  "#18202a",
+]
+
+[[palette]]
+slug = "miyako-yoshika"
+subject = "touhou-project/miyako-yoshika"
+
+[palette.colors]
+background = "#201514"
+foreground = "#fddbd8"
+cursor = "#e15b55"
+selection_background = "#474170"
+ansi = [
+  "#2d211f",
+  "#e67561",
+  "#d1c269",
+  "#f0ae7c",
+  "#998bdb",
+  "#e992e7",
+  "#8ab785",
+  "#e6cfcd",
+
+  "#857371",
+  "#eea1ab",
+  "#eede82",
+  "#fdd5b9",
+  "#aea3e5",
+  "#ffbcfc",
+  "#a4d39f",
+  "#ffe9e7",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b19"
+cursor = "#b33936"
+selection_background = "#d9d2fb"
+ansi = [
+  "#fff0ef",
+  "#b13a27",
+  "#395822",
+  "#8e5626",
+  "#6651bf",
+  "#9a3b9f",
+  "#1e5b3c",
+  "#362928",
+
+  "#857371",
+  "#893c4a",
+  "#2e491b",
+  "#714d31",
+  "#56489c",
+  "#803785",
+  "#024d34",
+  "#2d1b19",
+]
+
+[[palette]]
+slug = "clownpiece"
+subject = "touhou-project/clownpiece"
+
+[palette.colors]
+background = "#1c170c"
+foreground = "#efe1c5"
+cursor = "#ebb900"
+selection_background = "#8b0059"
+ansi = [
+  "#282318",
+  "#f46b57",
+  "#bec951",
+  "#dfb56a",
+  "#339edc",
+  "#fd8fb0",
+  "#51bda4",
+  "#ddd3c1",
+
+  "#7e7667",
+  "#ff9c7b",
+  "#dae56a",
+  "#ffd793",
+  "#27b9dc",
+  "#ffc1d0",
+  "#6fd9bf",
+  "#fbecd0",
+]
+
+[palette.colors.light]
+background = "#fff8f1"
+foreground = "#261f0d"
+cursor = "#8d6e00"
+selection_background = "#ffc9de"
+ansi = [
+  "#fdf2e0",
+  "#bf2516",
+  "#36591c",
+  "#7e5e1b",
+  "#006999",
+  "#af3563",
+  "#005b4b",
+  "#312c1f",
+
+  "#7e7667",
+  "#943613",
+  "#2c4a16",
+  "#704f00",
+  "#005d71",
+  "#7e4254",
+  "#004c3e",
+  "#261f0d",
+]
+
+[[palette]]
+slug = "junko"
+subject = "touhou-project/junko"
+
+[palette.colors]
+background = "#1e160d"
+foreground = "#f5dfc6"
+cursor = "#ffab00"
+selection_background = "#930000"
+ansi = [
+  "#2a2218",
+  "#f16f37",
+  "#c7c72c",
+  "#e8b256",
+  "#00a7a7",
+  "#ff86e0",
+  "#67bd80",
+  "#e1d2c2",
+
+  "#817567",
+  "#ff9d76",
+  "#e3e448",
+  "#ffd799",
+  "#00bebe",
+  "#fcc2d5",
+  "#82d99a",
+  "#ffebd4",
+]
+
+[palette.colors.light]
+background = "#fff8f4"
+foreground = "#291e0e"
+cursor = "#9c6700"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff1e4",
+  "#ae3f04",
+  "#37591f",
+  "#855b00",
+  "#006f6f",
+  "#b4109c",
+  "#005d2f",
+  "#332b20",
+
+  "#817567",
+  "#933709",
+  "#2d4a18",
+  "#714e05",
+  "#005f5f",
+  "#7c4359",
+  "#004d26",
+  "#291e0e",
+]
+
+[[palette]]
+slug = "soga-no-tojiko"
+subject = "touhou-project/soga-no-tojiko"
+
+[palette.colors]
+background = "#151910"
+foreground = "#dfe5ce"
+cursor = "#bbd595"
+selection_background = "#2d4443"
+ansi = [
+  "#21251b",
+  "#ea7148",
+  "#89d0a5",
+  "#cebc5a",
+  "#9589ec",
+  "#fc90ac",
+  "#56bbb0",
+  "#d3d6c7",
+
+  "#75796c",
+  "#ff9c7b",
+  "#b3ed9b",
+  "#f1de77",
+  "#85a4f7",
+  "#fdc2cf",
+  "#74d7cc",
+  "#eaf1d9",
+]
+
+[palette.colors.light]
+background = "#f8fbeb"
+foreground = "#1c2113"
+cursor = "#627943"
+selection_background = "#c3dcda"
+ansi = [
+  "#f2f5e6",
+  "#aa421d",
+  "#0f5c3a",
+  "#805d00",
+  "#604bd8",
+  "#ad375e",
+  "#005a53",
+  "#2a2d23",
+
+  "#75796c",
+  "#943613",
+  "#1b4c0d",
+  "#6e5000",
+  "#194fb4",
+  "#7c4353",
+  "#004b45",
+  "#1c2213",
+]
+
+[[palette]]
+slug = "kasodani-kyouko"
+subject = "touhou-project/kasodani-kyouko"
+
+[palette.colors]
+background = "#10191a"
+foreground = "#d4e6e7"
+cursor = "#358d92"
+selection_background = "#733332"
+ansi = [
+  "#1c2526",
+  "#f3639a",
+  "#00db99",
+  "#b0c54c",
+  "#00a0dc",
+  "#b6a2f7",
+  "#2bbdc3",
+  "#ccd6d7",
+
+  "#6f7979",
+  "#f0a1a1",
+  "#48f8b2",
+  "#cfe656",
+  "#3eb4ff",
+  "#d4cbfc",
+  "#1bdaee",
+  "#dff1f2",
+]
+
+[palette.colors.light]
+background = "#f1fbfb"
+foreground = "#122223"
+cursor = "#006d71"
+selection_background = "#ffcbc8"
+ansi = [
+  "#ebf6f6",
+  "#b82567",
+  "#005c3e",
+  "#805d00",
+  "#006a94",
+  "#6b4fc0",
+  "#00595d",
+  "#242e2e",
+
+  "#6f7979",
+  "#8a3c3f",
+  "#004c32",
+  "#6e4f00",
+  "#005a87",
+  "#564d87",
+  "#004a51",
+  "#122223",
+]
+
+[[palette]]
+slug = "kumoi-ichirin"
+subject = "touhou-project/kumoi-ichirin"
+
+[palette.colors]
+background = "#16171f"
+foreground = "#e2e1f3"
+cursor = "#a4aae6"
+selection_background = "#0e2652"
+ansi = [
+  "#23232b",
+  "#f0669b",
+  "#5cd6a1",
+  "#f7ac71",
+  "#5d96f1",
+  "#c59eff",
+  "#4ab7df",
+  "#d5d3de",
+
+  "#777680",
+  "#f0a1a1",
+  "#6df5b9",
+  "#fbd7bc",
+  "#7aadf9",
+  "#f6c0fa",
+  "#80d1f3",
+  "#edecfe",
+]
+
+[palette.colors.light]
+background = "#fbf8ff"
+foreground = "#1d1f2b"
+cursor = "#626cba"
+selection_background = "#cad7fc"
+ansi = [
+  "#f4f2fd",
+  "#b52a68",
+  "#005c3e",
+  "#935318",
+  "#1c62ba",
+  "#7b44c8",
+  "#005770",
+  "#2b2b34",
+
+  "#777680",
+  "#8a3c3f",
+  "#004c33",
+  "#6e4e33",
+  "#13559b",
+  "#783d83",
+  "#00485d",
+  "#1d1f2b",
+]
+
+[[palette]]
+slug = "kurodani-yamame"
+subject = "touhou-project/kurodani-yamame"
+
+[palette.colors]
+background = "#1a180d"
+foreground = "#ebe2c6"
+cursor = "#d0c070"
+selection_background = "#702020"
+ansi = [
+  "#262418",
+  "#f06e41",
+  "#8fd363",
+  "#f1b101",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0ae",
+  "#dbd4c2",
+
+  "#7c7768",
+  "#ff9c7b",
+  "#b4ed8f",
+  "#ffd88b",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#71d8c3",
+  "#f6eed1",
+]
+
+[palette.colors.light]
+background = "#fff9ec"
+foreground = "#24200e"
+cursor = "#7f722b"
+selection_background = "#ffcbc7"
+ansi = [
+  "#faf3e0",
+  "#ae3e14",
+  "#275c00",
+  "#815d00",
+  "#006d7e",
+  "#b03363",
+  "#005b51",
+  "#2f2c20",
+
+  "#7c7768",
+  "#943613",
+  "#1e4c00",
+  "#6e5000",
+  "#005e6b",
+  "#7e4254",
+  "#004b41",
+  "#23200e",
+]
+
+[[palette]]
+slug = "sekibanki"
+subject = "touhou-project/sekibanki"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#d95745"
+selection_background = "#171a70"
+ansi = [
+  "#2e211f",
+  "#f06d61",
+  "#dcc031",
+  "#ffa85b",
+  "#8a8af7",
+  "#f48dde",
+  "#7abb6f",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b90",
+  "#fadc45",
+  "#ffd5b2",
+  "#c099f7",
+  "#ffbeea",
+  "#98d689",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#af382a"
+selection_background = "#d4d4fc"
+ansi = [
+  "#fff0ee",
+  "#bc2a25",
+  "#395823",
+  "#975100",
+  "#4f4be9",
+  "#aa2a9a",
+  "#1e5c1c",
+  "#362927",
+
+  "#857370",
+  "#95342c",
+  "#2f491c",
+  "#724d29",
+  "#6c34b5",
+  "#803c70",
+  "#134d10",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "kijin-seija"
+subject = "touhou-project/kijin-seija"
+
+[palette.colors]
+background = "#201513"
+foreground = "#fddbd6"
+cursor = "#da5749"
+selection_background = "#5a3279"
+ansi = [
+  "#2e211f",
+  "#e57568",
+  "#d3c34a",
+  "#ffa85c",
+  "#ac85d4",
+  "#f095bf",
+  "#83b97a",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b8e",
+  "#f0e063",
+  "#ffd5b6",
+  "#c29aeb",
+  "#ffc0db",
+  "#9dd593",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b18"
+cursor = "#af382d"
+selection_background = "#e8cef6"
+ansi = [
+  "#fff0ee",
+  "#b3372d",
+  "#395922",
+  "#975100",
+  "#7e49b4",
+  "#a33e74",
+  "#035c38",
+  "#362927",
+
+  "#857370",
+  "#95342a",
+  "#2e491b",
+  "#724d2d",
+  "#6e3aa5",
+  "#7f4060",
+  "#114d1e",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "aki-minoriko"
+subject = "touhou-project/aki-minoriko"
+
+[palette.colors]
+background = "#18180e"
+foreground = "#e6e4c8"
+cursor = "#d6d679"
+selection_background = "#800000"
+ansi = [
+  "#242419",
+  "#f46b58",
+  "#84d46c",
+  "#eeb12d",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00bfb4",
+  "#d8d5c3",
+
+  "#797869",
+  "#ff9c7b",
+  "#acee97",
+  "#ffd87b",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#6ed8c9",
+  "#f2efd3",
+]
+
+[palette.colors.light]
+background = "#fdfae7"
+foreground = "#20210f"
+cursor = "#757624"
+selection_background = "#ffcbc3"
+ansi = [
+  "#f7f4e2",
+  "#bf2518",
+  "#0e5d00",
+  "#825d00",
+  "#006d7e",
+  "#b03363",
+  "#005a55",
+  "#2d2d21",
+
+  "#797869",
+  "#943613",
+  "#114d08",
+  "#6e5000",
+  "#005e6b",
+  "#7e4254",
+  "#004b44",
+  "#20200f",
+]
+
+[[palette]]
+slug = "hecatia-lapislazuli"
+subject = "touhou-project/hecatia-lapislazuli"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#d95745"
+selection_background = "#930000"
+ansi = [
+  "#2e211f",
+  "#d97c71",
+  "#78d666",
+  "#ebb075",
+  "#9d8dc6",
+  "#df9dbf",
+  "#8cb685",
+  "#e6cfcc",
+
+  "#857370",
+  "#f1a298",
+  "#d2e69c",
+  "#ffd5af",
+  "#b2a3da",
+  "#ffbfe0",
+  "#a7d29f",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#af382a"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff0ee",
+  "#a84238",
+  "#005e02",
+  "#875926",
+  "#6b57a1",
+  "#944a75",
+  "#345930",
+  "#362927",
+
+  "#857370",
+  "#8a3d35",
+  "#2d4a19",
+  "#724d26",
+  "#5b498e",
+  "#7f3f65",
+  "#0e4c32",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "sukuna-shinmyoumaru"
+subject = "touhou-project/sukuna-shinmyoumaru"
+
+[palette.colors]
+background = "#18171e"
+foreground = "#e5e0f2"
+cursor = "#827baf"
+selection_background = "#93001a"
+ansi = [
+  "#24232b",
+  "#f0669b",
+  "#51d89f",
+  "#f7ac71",
+  "#758eff",
+  "#c2a4e7",
+  "#70b3d8",
+  "#d7d2de",
+
+  "#78767f",
+  "#fd9aa4",
+  "#5df7b6",
+  "#fdd5b9",
+  "#90a7ff",
+  "#eac4ff",
+  "#8bcff5",
+  "#f1ebfe",
+]
+
+[palette.colors.light]
+background = "#fdf8ff"
+foreground = "#201e2b"
+cursor = "#625a97"
+selection_background = "#ffcbc8"
+ansi = [
+  "#f7f2fd",
+  "#b52a68",
+  "#005c3e",
+  "#935318",
+  "#1b4ff6",
+  "#7651a7",
+  "#005675",
+  "#2d2b33",
+
+  "#78767f",
+  "#953142",
+  "#004c32",
+  "#714d31",
+  "#1d49c3",
+  "#6d4389",
+  "#004862",
+  "#201e2b",
+]
+
+[[palette]]
+slug = "letty-whiterock"
+subject = "touhou-project/letty-whiterock"
+
+[palette.colors]
+background = "#1b161d"
+foreground = "#ecdeef"
+cursor = "#e8c5fc"
+selection_background = "#4e00d1"
+ansi = [
+  "#27222a",
+  "#c9828f",
+  "#5cd7a1",
+  "#f1af7c",
+  "#8b92cd",
+  "#f08eea",
+  "#5eb5df",
+  "#dbd1dc",
+
+  "#7c747e",
+  "#eda1ae",
+  "#a1edc7",
+  "#fad7bd",
+  "#a1a8dd",
+  "#ffbcfa",
+  "#95ceef",
+  "#f8e9fb",
+]
+
+[palette.colors.light]
+background = "#fff7fd"
+foreground = "#241d29"
+cursor = "#8a62a5"
+selection_background = "#dcd1fb"
+ansi = [
+  "#fbf0fb",
+  "#954d5c",
+  "#005c3e",
+  "#8f5624",
+  "#525dab",
+  "#a133a2",
+  "#005774",
+  "#302a32",
+
+  "#7c747e",
+  "#883c4d",
+  "#004c34",
+  "#6e4e34",
+  "#455092",
+  "#813783",
+  "#004862",
+  "#241d29",
+]
+
+[[palette]]
+slug = "futatsuiwa-mamizou"
+subject = "touhou-project/futatsuiwa-mamizou"
+
+[palette.colors]
+background = "#1f160d"
+foreground = "#f7dec7"
+cursor = "#ca8e48"
+selection_background = "#7a0637"
+ansi = [
+  "#2b2218",
+  "#e47664",
+  "#64d874",
+  "#e4b460",
+  "#a988cd",
+  "#f494b2",
+  "#80b985",
+  "#e3d1c2",
+
+  "#827568",
+  "#ff9b8b",
+  "#cbe7a3",
+  "#ede067",
+  "#bd9fde",
+  "#ffc1d1",
+  "#9fd3a1",
+  "#ffead8",
+]
+
+[palette.colors.light]
+background = "#fff8f4"
+foreground = "#2a1d0f"
+cursor = "#966220"
+selection_background = "#ffc9d4"
+ansi = [
+  "#fff1e6",
+  "#b13a29",
+  "#005d20",
+  "#825c0e",
+  "#794eaa",
+  "#a73d65",
+  "#285b2e",
+  "#342a20",
+
+  "#827568",
+  "#953427",
+  "#2e4a1a",
+  "#6e5000",
+  "#684393",
+  "#7e4255",
+  "#014c32",
+  "#2a1d0f",
+]
+
+[[palette]]
+slug = "aki-shizuha"
+subject = "touhou-project/aki-shizuha"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#ede2c5"
+cursor = "#efcf5f"
+selection_background = "#8f1000"
+ansi = [
+  "#272318",
+  "#f46b57",
+  "#94d25e",
+  "#ffa761",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0aa",
+  "#dcd4c2",
+
+  "#7d7767",
+  "#ff9c7b",
+  "#b8ec8c",
+  "#ffd792",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#72d8c0",
+  "#f9edd0",
+]
+
+[palette.colors.light]
+background = "#fff8ef"
+foreground = "#241f0d"
+cursor = "#887000"
+selection_background = "#ffcbc1"
+ansi = [
+  "#fcf3e0",
+  "#bf2516",
+  "#2e5b00",
+  "#9a5000",
+  "#006d7e",
+  "#b03363",
+  "#005b50",
+  "#302c20",
+
+  "#7d7767",
+  "#943613",
+  "#244b00",
+  "#704f00",
+  "#005e6b",
+  "#7e4254",
+  "#004b3f",
+  "#251f0d",
+]
+
+[[palette]]
+slug = "wakasagihime"
+subject = "touhou-project/wakasagihime"
+
+[palette.colors]
+background = "#13181e"
+foreground = "#d9e3f0"
+cursor = "#98c2ea"
+selection_background = "#004466"
+ansi = [
+  "#1f242a",
+  "#f2649a",
+  "#95cea9",
+  "#b1c360",
+  "#5699e4",
+  "#c3a0fc",
+  "#3dbbcb",
+  "#d0d5dd",
+
+  "#72787f",
+  "#ff98bb",
+  "#99eec4",
+  "#d2e583",
+  "#7dafe6",
+  "#dbc9ff",
+  "#61d7e6",
+  "#e5effc",
+]
+
+[palette.colors.light]
+background = "#f7f9ff"
+foreground = "#17212a"
+cursor = "#4476a0"
+selection_background = "#bcdbf6"
+ansi = [
+  "#eff4fc",
+  "#b72767",
+  "#235a3d",
+  "#815e00",
+  "#0d65ad",
+  "#7847c4",
+  "#005962",
+  "#272d33",
+
+  "#72787e",
+  "#972a59",
+  "#004c33",
+  "#6e5000",
+  "#1e5889",
+  "#5d4a8a",
+  "#004a51",
+  "#17212a",
+]
+
+[[palette]]
+slug = "kishin-sagume"
+subject = "touhou-project/kishin-sagume"
+
+[palette.colors]
+background = "#15181a"
+foreground = "#e1e3e6"
+cursor = "#d0d2d5"
+selection_background = "#83115c"
+ansi = [
+  "#212426",
+  "#f46b57",
+  "#94d180",
+  "#dbb848",
+  "#6b98d8",
+  "#e994db",
+  "#58babe",
+  "#d2d4d7",
+
+  "#75777a",
+  "#ff9b8d",
+  "#afed99",
+  "#ffda66",
+  "#81adef",
+  "#ffbdf1",
+  "#76d5d9",
+  "#eceef1",
+]
+
+[palette.colors.light]
+background = "#f8f9fc"
+foreground = "#1d2022"
+cursor = "#6e7276"
+selection_background = "#fdc9e0"
+ansi = [
+  "#f2f4f7",
+  "#bf2516",
+  "#255b19",
+  "#805d00",
+  "#3464a1",
+  "#9c3c94",
+  "#005a5c",
+  "#292c2f",
+
+  "#75777a",
+  "#953429",
+  "#164d0b",
+  "#6e4f00",
+  "#235692",
+  "#803a78",
+  "#004a4d",
+  "#1d2022",
+]
+
+[[palette]]
+slug = "lily-white"
+subject = "touhou-project/lily-white"
+
+[palette.colors]
+background = "#1e160d"
+foreground = "#f5dfc6"
+cursor = "#ffaa00"
+selection_background = "#2b3f5a"
+ansi = [
+  "#2b2218",
+  "#e37949",
+  "#c4c75e",
+  "#e3b46a",
+  "#9191c6",
+  "#f48de2",
+  "#75ba8a",
+  "#e1d2c2",
+
+  "#817567",
+  "#ff9a9a",
+  "#e0e283",
+  "#ffd799",
+  "#85a6ea",
+  "#ffc0d8",
+  "#95d5a6",
+  "#ffebd4",
+]
+
+[palette.colors.light]
+background = "#fff8f4"
+foreground = "#291e0e"
+cursor = "#9d6700"
+selection_background = "#c4d8fa"
+ansi = [
+  "#fff1e4",
+  "#a3481c",
+  "#36581e",
+  "#815d1b",
+  "#5b5ca1",
+  "#a82a9d",
+  "#0a5c39",
+  "#332b20",
+
+  "#817567",
+  "#963237",
+  "#2c4a18",
+  "#714e05",
+  "#2b5397",
+  "#7f415d",
+  "#004d31",
+  "#291e0e",
+]
+
+[[palette]]
+slug = "doremy-sweet"
+subject = "touhou-project/doremy-sweet"
+
+[palette.colors]
+background = "#201515"
+foreground = "#fcdbdb"
+cursor = "#d95461"
+selection_background = "#1c1b6c"
+ansi = [
+  "#2d2021",
+  "#e87178",
+  "#cfc451",
+  "#f9aa5f",
+  "#a488d6",
+  "#ef93d1",
+  "#7bafea",
+  "#e6cfcf",
+
+  "#857373",
+  "#ff9a9e",
+  "#e8e07b",
+  "#ffd5af",
+  "#b5a1e1",
+  "#ffbeeb",
+  "#9ecbfe",
+  "#ffe9e9",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1b"
+cursor = "#af3544"
+selection_background = "#d5d4fc"
+ansi = [
+  "#fff0f0",
+  "#b43342",
+  "#385821",
+  "#92540e",
+  "#744db7",
+  "#a4388a",
+  "#105388",
+  "#362929",
+
+  "#857373",
+  "#96313b",
+  "#2e4a1a",
+  "#724d26",
+  "#5f4697",
+  "#803c71",
+  "#044572",
+  "#2d1b1b",
+]
+
+[[palette]]
+slug = "medicine-melancholy"
+subject = "touhou-project/medicine-melancholy"
+
+[palette.colors]
+background = "#1b170d"
+foreground = "#ece2c6"
+cursor = "#c5ab3c"
+selection_background = "#91080d"
+ansi = [
+  "#272418",
+  "#f56966",
+  "#92d260",
+  "#f5ae30",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0ab",
+  "#dbd4c2",
+
+  "#7c7767",
+  "#fe9b9b",
+  "#b6ec8d",
+  "#ffd78f",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#72d8c1",
+  "#f8edd1",
+]
+
+[palette.colors.light]
+background = "#fff9ee"
+foreground = "#241f0e"
+cursor = "#867100"
+selection_background = "#ffcbc5"
+ansi = [
+  "#fbf3e0",
+  "#c0212c",
+  "#2c5b00",
+  "#865a00",
+  "#006d7e",
+  "#b03363",
+  "#005b50",
+  "#302c20",
+
+  "#7c7767",
+  "#953338",
+  "#224c00",
+  "#6f4f00",
+  "#005e6b",
+  "#7e4254",
+  "#004b40",
+  "#241f0e",
+]
+
+[[palette]]
+slug = "kudamaki-tsukasa"
+subject = "touhou-project/kudamaki-tsukasa"
+
+[palette.colors]
+background = "#1d160c"
+foreground = "#f4dfc5"
+cursor = "#dfb16c"
+selection_background = "#2f261c"
+ansi = [
+  "#2a2218",
+  "#cc846f",
+  "#4fd994",
+  "#deb66e",
+  "#5ba1a1",
+  "#e49db1",
+  "#8db684",
+  "#e1d2c2",
+
+  "#817567",
+  "#f0a38e",
+  "#bcecac",
+  "#ffd78f",
+  "#71b7b4",
+  "#ffc1d3",
+  "#a6d29f",
+  "#ffebd3",
+]
+
+[palette.colors.light]
+background = "#fff8f3"
+foreground = "#281e0d"
+cursor = "#916b2d"
+selection_background = "#e5d4c5"
+ansi = [
+  "#fff1e3",
+  "#915340",
+  "#005c38",
+  "#7d5e1f",
+  "#226e6e",
+  "#974b64",
+  "#005b52",
+  "#332b20",
+
+  "#817567",
+  "#893f2a",
+  "#234b1c",
+  "#6f4f00",
+  "#095f5d",
+  "#7e4257",
+  "#074c34",
+  "#281e0e",
+]
+
+[[palette]]
+slug = "kisume"
+subject = "touhou-project/kisume"
+
+[palette.colors]
+background = "#111916"
+foreground = "#d5e7dd"
+cursor = "#099272"
+selection_background = "#801000"
+ansi = [
+  "#1d2622",
+  "#e07552",
+  "#53d97e",
+  "#cebb6f",
+  "#509ec7",
+  "#b5a7e5",
+  "#71b7b3",
+  "#cdd7d1",
+
+  "#707974",
+  "#ff9a78",
+  "#6ff799",
+  "#f4dc86",
+  "#6cb4db",
+  "#d4cbfb",
+  "#81d5cf",
+  "#e0f2e9",
+]
+
+[palette.colors.light]
+background = "#f2fcf5"
+foreground = "#13231c"
+cursor = "#006f56"
+selection_background = "#ffcbc1"
+ansi = [
+  "#ecf6f0",
+  "#a34728",
+  "#005d2b",
+  "#7c5f1e",
+  "#006b91",
+  "#6857a6",
+  "#005a57",
+  "#252e2a",
+
+  "#707974",
+  "#953510",
+  "#004d24",
+  "#6e5006",
+  "#005b7c",
+  "#564d86",
+  "#004b48",
+  "#13231d",
+]
+
+[[palette]]
+slug = "matara-okina"
+subject = "touhou-project/matara-okina"
+
+[palette.colors]
+background = "#20150f"
+foreground = "#fbdccc"
+cursor = "#f97f22"
+selection_background = "#005323"
+ansi = [
+  "#2d211a",
+  "#f4686d",
+  "#b6cb53",
+  "#ecb22f",
+  "#9e88e4",
+  "#ff89cf",
+  "#6fbc80",
+  "#e5d0c6",
+
+  "#85746b",
+  "#ff9b94",
+  "#cee879",
+  "#ffd88e",
+  "#b29dff",
+  "#ffbeec",
+  "#8fd79c",
+  "#ffeadf",
+]
+
+[palette.colors.light]
+background = "#fff8f5"
+foreground = "#2c1c12"
+cursor = "#b45500"
+selection_background = "#bde0be"
+ansi = [
+  "#fff1ea",
+  "#bf2336",
+  "#345a19",
+  "#815d00",
+  "#6c4bcb",
+  "#b32387",
+  "#005d34",
+  "#362922",
+
+  "#85746b",
+  "#953331",
+  "#294b11",
+  "#6e5000",
+  "#5b39c1",
+  "#803c72",
+  "#004c2a",
+  "#2c1c12",
+]
+
+[[palette]]
+slug = "lunasa-prismriver"
+subject = "touhou-project/lunasa-prismriver"
+
+[palette.colors]
+background = "#18180d"
+foreground = "#e6e4c8"
+cursor = "#d8d828"
+selection_background = "#542a43"
+ansi = [
+  "#252419",
+  "#ee6f44",
+  "#84d46c",
+  "#fcaa69",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00bfb4",
+  "#d8d5c3",
+
+  "#797869",
+  "#ff9c7b",
+  "#acee96",
+  "#ffd696",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#6ed8c8",
+  "#f2efd3",
+]
+
+[palette.colors.light]
+background = "#fdfae7"
+foreground = "#20210f"
+cursor = "#767600"
+selection_background = "#fcc9e2"
+ansi = [
+  "#f7f4e2",
+  "#ad3f18",
+  "#0e5d00",
+  "#97510b",
+  "#006d7e",
+  "#b03363",
+  "#005a55",
+  "#2d2d21",
+
+  "#797869",
+  "#943613",
+  "#114d07",
+  "#724e01",
+  "#005e6b",
+  "#7e4254",
+  "#004b43",
+  "#21200f",
+]
+
+[[palette]]
+slug = "kicchou-yachie"
+subject = "touhou-project/kicchou-yachie"
+
+[palette.colors]
+background = "#19180d"
+foreground = "#e7e3c8"
+cursor = "#d9d67b"
+selection_background = "#245100"
+ansi = [
+  "#252419",
+  "#ed6f43",
+  "#86d46b",
+  "#cdbc70",
+  "#729ac1",
+  "#ff8eb0",
+  "#00c0b3",
+  "#d8d5c3",
+
+  "#797869",
+  "#ff9b7a",
+  "#adee95",
+  "#ffd87e",
+  "#5db5da",
+  "#ffc1d0",
+  "#6ed8c8",
+  "#f2efd3",
+]
+
+[palette.colors.light]
+background = "#fefae7"
+foreground = "#21200f"
+cursor = "#777525"
+selection_background = "#c7dfb2"
+ansi = [
+  "#f8f4e2",
+  "#ac4017",
+  "#145d00",
+  "#7c5f1f",
+  "#3e678b",
+  "#b03363",
+  "#005a54",
+  "#2d2d21",
+
+  "#797869",
+  "#953612",
+  "#134d05",
+  "#6e5000",
+  "#005c77",
+  "#7e4254",
+  "#004b43",
+  "#21200f",
+]
+
+[[palette]]
+slug = "lyrica-prismriver"
+subject = "touhou-project/lyrica-prismriver"
+
+[palette.colors]
+background = "#201514"
+foreground = "#fcdbd8"
+cursor = "#de5857"
+selection_background = "#930000"
+ansi = [
+  "#2d2120",
+  "#cc837b",
+  "#cdc375",
+  "#ecb072",
+  "#988fc5",
+  "#d5a0cc",
+  "#88b783",
+  "#e6cfce",
+
+  "#857372",
+  "#f79da9",
+  "#eadf90",
+  "#ffd5ad",
+  "#aca5dc",
+  "#f7c1ef",
+  "#a5d29f",
+  "#ffe9e7",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1a"
+cursor = "#b23739"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff0ef",
+  "#9c4b44",
+  "#3c5727",
+  "#885923",
+  "#6559a0",
+  "#875082",
+  "#135b40",
+  "#362928",
+
+  "#857372",
+  "#903647",
+  "#2f491c",
+  "#724d24",
+  "#544c91",
+  "#794076",
+  "#014d35",
+  "#2d1b1a",
+]
+
+[[palette]]
+slug = "merlin-prismriver"
+subject = "touhou-project/merlin-prismriver"
+
+[palette.colors]
+background = "#17171f"
+foreground = "#e3e0f2"
+cursor = "#aaaae0"
+selection_background = "#453b39"
+ansi = [
+  "#23232b",
+  "#f0669a",
+  "#59d7a0",
+  "#c1bf75",
+  "#6895ec",
+  "#cd9bff",
+  "#4cb7e1",
+  "#d6d3de",
+
+  "#777680",
+  "#fc98b9",
+  "#8ff0c1",
+  "#eeddb5",
+  "#95aae5",
+  "#ddc8ff",
+  "#95ceea",
+  "#efecfe",
+]
+
+[palette.colors.light]
+background = "#fcf8ff"
+foreground = "#1f1e2b"
+cursor = "#6a6bb1"
+selection_background = "#e4d4d1"
+ansi = [
+  "#f5f2fd",
+  "#b52a67",
+  "#005c3e",
+  "#7c5f1e",
+  "#2c61b7",
+  "#843ec8",
+  "#005771",
+  "#2c2b34",
+
+  "#777680",
+  "#962c59",
+  "#004c33",
+  "#635335",
+  "#32529a",
+  "#60488a",
+  "#00485e",
+  "#1e1e2b",
+]
+
+[[palette]]
+slug = "toutetsu-yuuma"
+subject = "touhou-project/toutetsu-yuuma"
+
+[palette.colors]
+background = "#201511"
+foreground = "#fddbd2"
+cursor = "#d25e37"
+selection_background = "#0a4a75"
+ansi = [
+  "#2d211d",
+  "#f46b57",
+  "#c1c84a",
+  "#f4af32",
+  "#5b9bd2",
+  "#e19bcb",
+  "#6fbc80",
+  "#e6d0c9",
+
+  "#85736e",
+  "#ff9a9d",
+  "#d8e571",
+  "#ffd79b",
+  "#89acff",
+  "#ffbcf6",
+  "#8fd79c",
+  "#ffe9e3",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b16"
+cursor = "#a8401b"
+selection_background = "#c0daf8"
+ansi = [
+  "#fff1ed",
+  "#bf2516",
+  "#36591d",
+  "#865b00",
+  "#1d689c",
+  "#964683",
+  "#035d2c",
+  "#362925",
+
+  "#85736e",
+  "#96313a",
+  "#2b4a15",
+  "#714e09",
+  "#004fb7",
+  "#81387e",
+  "#004d22",
+  "#2d1b15",
+]
+
+[[palette]]
+slug = "iizunamaru-megumu"
+subject = "touhou-project/iizunamaru-megumu"
+
+[palette.colors]
+background = "#19180d"
+foreground = "#e8e3c7"
+cursor = "#e3d51b"
+selection_background = "#0c4a76"
+ansi = [
+  "#252418",
+  "#ef6e41",
+  "#89d468",
+  "#f1b02e",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0b1",
+  "#d9d4c3",
+
+  "#7a7768",
+  "#ff9c7b",
+  "#b0ed93",
+  "#ffd884",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#6fd8c6",
+  "#f4eed2",
+]
+
+[palette.colors.light]
+background = "#fff9e7"
+foreground = "#22200e"
+cursor = "#7c7400"
+selection_background = "#c0daf8"
+ansi = [
+  "#f9f4e1",
+  "#ad3f15",
+  "#1c5d00",
+  "#845c00",
+  "#006d7e",
+  "#b03363",
+  "#005a53",
+  "#2e2c20",
+
+  "#7a7768",
+  "#943613",
+  "#184d04",
+  "#6e4f00",
+  "#005e6b",
+  "#7e4254",
+  "#004b42",
+  "#22200f",
+]
+
+[[palette]]
+slug = "komano-aunn"
+subject = "touhou-project/komano-aunn"
+
+[palette.colors]
+background = "#111916"
+foreground = "#d5e7dd"
+cursor = "#86c8b0"
+selection_background = "#862029"
+ansi = [
+  "#1d2622",
+  "#f16c6a",
+  "#52d97f",
+  "#d1ba6e",
+  "#509ec7",
+  "#b5a7e5",
+  "#71b7b4",
+  "#cdd7d1",
+
+  "#707974",
+  "#ff9a78",
+  "#6ff79a",
+  "#f4dc86",
+  "#6cb3db",
+  "#d4cbfb",
+  "#81d5d0",
+  "#e0f2e9",
+]
+
+[palette.colors.light]
+background = "#f2fcf5"
+foreground = "#13231c"
+cursor = "#3c7e69"
+selection_background = "#ffcbc9"
+ansi = [
+  "#ecf6f0",
+  "#bd2831",
+  "#005d2c",
+  "#7c5f1e",
+  "#006b91",
+  "#6857a6",
+  "#005a58",
+  "#252e2a",
+
+  "#707974",
+  "#953510",
+  "#004d24",
+  "#6e5006",
+  "#005b7d",
+  "#564d86",
+  "#004b48",
+  "#13231d",
+]
+
+[[palette]]
+slug = "kurokoma-saki"
+subject = "touhou-project/kurokoma-saki"
+
+[palette.colors]
+background = "#1e160d"
+foreground = "#f7dec7"
+cursor = "#c07600"
+selection_background = "#560402"
+ansi = [
+  "#2b2218",
+  "#f16f38",
+  "#bbcb23",
+  "#f3af00",
+  "#b879f2",
+  "#ff8fa6",
+  "#36c18d",
+  "#e3d1c2",
+
+  "#827568",
+  "#ff9d75",
+  "#d7e74e",
+  "#ffd792",
+  "#c597f8",
+  "#ffc2cc",
+  "#79d9ac",
+  "#ffead8",
+]
+
+[palette.colors.light]
+background = "#fff8f4"
+foreground = "#2a1d0f"
+cursor = "#905700"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff1e6",
+  "#ae3f06",
+  "#36591c",
+  "#825c00",
+  "#8c29de",
+  "#b03658",
+  "#005c3f",
+  "#342a20",
+
+  "#827568",
+  "#933708",
+  "#2b4a15",
+  "#704f00",
+  "#7130b6",
+  "#7e434f",
+  "#004c33",
+  "#2a1d0f",
+]
+
+[[palette]]
+slug = "seiran"
+subject = "touhou-project/seiran"
+
+[palette.colors]
+background = "#14181e"
+foreground = "#dce3f2"
+cursor = "#3283da"
+selection_background = "#731c3d"
+ansi = [
+  "#20242b",
+  "#f56967",
+  "#50d89f",
+  "#b3c17a",
+  "#8096c5",
+  "#cc9bff",
+  "#4cbac6",
+  "#d1d4dd",
+
+  "#73777f",
+  "#e9a3b4",
+  "#97eec3",
+  "#d5e3a1",
+  "#8dadda",
+  "#e2c6ff",
+  "#8cd2dc",
+  "#e7eefd",
+]
+
+[palette.colors.light]
+background = "#f8f9ff"
+foreground = "#19202b"
+cursor = "#0063b2"
+selection_background = "#ffc9d6"
+ansi = [
+  "#f1f3fd",
+  "#c0212d",
+  "#005c3e",
+  "#7d5f1b",
+  "#4d638f",
+  "#833fc8",
+  "#005961",
+  "#282c33",
+
+  "#73777f",
+  "#853e53",
+  "#004c33",
+  "#6b5117",
+  "#36567e",
+  "#65468a",
+  "#004a51",
+  "#19202b",
+]
+
+[[palette]]
+slug = "haniyasushin-keiki"
+subject = "touhou-project/haniyasushin-keiki"
+
+[palette.colors]
+background = "#13181e"
+foreground = "#dae3f1"
+cursor = "#2daaff"
+selection_background = "#0e423c"
+ansi = [
+  "#1f242a",
+  "#c58398",
+  "#91d361",
+  "#b3c083",
+  "#6d9ac8",
+  "#c6a1eb",
+  "#4dbac5",
+  "#d0d5dd",
+
+  "#72777f",
+  "#e9a2b8",
+  "#aeeac0",
+  "#e9e230",
+  "#87afd7",
+  "#e2c7ff",
+  "#8cd2dc",
+  "#e5effc",
+]
+
+[palette.colors.light]
+background = "#f7f9ff"
+foreground = "#17202a"
+cursor = "#0076b8"
+selection_background = "#b1e1d8"
+ansi = [
+  "#eff4fc",
+  "#8f5066",
+  "#2a5b00",
+  "#7a5f27",
+  "#386792",
+  "#7b4dad",
+  "#005960",
+  "#272d33",
+
+  "#72777f",
+  "#853c58",
+  "#104c2d",
+  "#6e5000",
+  "#2e587c",
+  "#654789",
+  "#004a51",
+  "#17202a",
+]
+
+[[palette]]
+slug = "shinki"
+subject = "touhou-project/shinki"
+
+[palette.colors]
+background = "#17171f"
+foreground = "#e3e0f2"
+cursor = "#aaaaff"
+selection_background = "#880000"
+ansi = [
+  "#23232b",
+  "#f56962",
+  "#59d7a0",
+  "#efaf7e",
+  "#6895ec",
+  "#cd9bff",
+  "#4cb7e2",
+  "#d6d3de",
+
+  "#777680",
+  "#fe98af",
+  "#8ff0c1",
+  "#fbd6bb",
+  "#95aae5",
+  "#ddc8ff",
+  "#95ceea",
+  "#efecfe",
+]
+
+[palette.colors.light]
+background = "#fcf8ff"
+foreground = "#1f1e2b"
+cursor = "#6564d7"
+selection_background = "#ffcbc3"
+ansi = [
+  "#f5f2fd",
+  "#c02127",
+  "#005c3e",
+  "#8d5627",
+  "#2c61b7",
+  "#843ec8",
+  "#005771",
+  "#2c2b33",
+
+  "#777680",
+  "#972d4e",
+  "#004c33",
+  "#6f4e32",
+  "#32529a",
+  "#60488a",
+  "#00485e",
+  "#1f1e2b",
+]
+
+[[palette]]
+slug = "niwatari-kutaka"
+subject = "touhou-project/niwatari-kutaka"
+
+[palette.colors]
+background = "#20150f"
+foreground = "#fbdccc"
+cursor = "#e37b33"
+selection_background = "#930000"
+ansi = [
+  "#2d211b",
+  "#f46b57",
+  "#b7cb53",
+  "#ecb22f",
+  "#9e88e4",
+  "#e59ac5",
+  "#6fbc80",
+  "#e5d0c6",
+
+  "#85746b",
+  "#ff9b94",
+  "#cee879",
+  "#ffd78e",
+  "#b29dff",
+  "#ffbeec",
+  "#8fd79c",
+  "#ffeadf",
+]
+
+[palette.colors.light]
+background = "#fff8f5"
+foreground = "#2c1c12"
+cursor = "#ad5205"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff1ea",
+  "#bf2516",
+  "#345a19",
+  "#815d00",
+  "#6c4bcb",
+  "#99457b",
+  "#005d34",
+  "#362923",
+
+  "#85746b",
+  "#953331",
+  "#294b11",
+  "#6f4f00",
+  "#5b39c1",
+  "#803c72",
+  "#004c2a",
+  "#2c1c12",
+]
+
+[[palette]]
+slug = "mima"
+subject = "touhou-project/mima"
+
+[palette.colors]
+background = "#131912"
+foreground = "#dae6d3"
+cursor = "#52b64e"
+selection_background = "#0101dc"
+ansi = [
+  "#1f251d",
+  "#e6734c",
+  "#65d874",
+  "#c5c02c",
+  "#00a5ba",
+  "#fb90ac",
+  "#00c0af",
+  "#d0d6ca",
+
+  "#73796f",
+  "#ff9b7a",
+  "#81f595",
+  "#e3e34f",
+  "#3dbace",
+  "#fdc1ce",
+  "#4fdbc7",
+  "#e6f2de",
+]
+
+[palette.colors.light]
+background = "#f5fbee"
+foreground = "#182216"
+cursor = "#178221"
+selection_background = "#d3d4fc"
+ansi = [
+  "#f0f6e9",
+  "#a74421",
+  "#005d20",
+  "#805d00",
+  "#006e7c",
+  "#ad385f",
+  "#005b52",
+  "#282e26",
+
+  "#73796f",
+  "#953612",
+  "#004d1d",
+  "#6e5000",
+  "#005e6a",
+  "#7d4353",
+  "#004b43",
+  "#182216",
+]
+
+[[palette]]
+slug = "horikawa-raiko"
+subject = "touhou-project/horikawa-raiko"
+
+[palette.colors]
+background = "#201514"
+foreground = "#fcdbd8"
+cursor = "#d95655"
+selection_background = "#930000"
+ansi = [
+  "#2d2120",
+  "#ea716c",
+  "#d1c35b",
+  "#f5ac65",
+  "#9f8cce",
+  "#e79abd",
+  "#87b881",
+  "#e6cfce",
+
+  "#857372",
+  "#ff9b95",
+  "#ede074",
+  "#ffd5b1",
+  "#b4a1e5",
+  "#ffc0db",
+  "#a0d39a",
+  "#ffe9e7",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1a"
+cursor = "#af3739"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff0ef",
+  "#b73133",
+  "#395922",
+  "#8f5616",
+  "#6d54ab",
+  "#9b4672",
+  "#165c3b",
+  "#362928",
+
+  "#857372",
+  "#953332",
+  "#2e491a",
+  "#724d28",
+  "#5d459c",
+  "#7f4060",
+  "#004c32",
+  "#2d1b1a",
+]
+
+[[palette]]
+slug = "ringo"
+subject = "touhou-project/ringo"
+
+[palette.colors]
+background = "#1e160d"
+foreground = "#f7dfc6"
+cursor = "#ffa300"
+selection_background = "#683c0a"
+ansi = [
+  "#2b2218",
+  "#f46b57",
+  "#bac882",
+  "#deb66e",
+  "#a48bc1",
+  "#e69cad",
+  "#73ba93",
+  "#e2d2c2",
+
+  "#827568",
+  "#f1a38a",
+  "#d6e49c",
+  "#f6de20",
+  "#bda0d5",
+  "#fec2cf",
+  "#9ad3ae",
+  "#ffead7",
+]
+
+[palette.colors.light]
+background = "#fff8f4"
+foreground = "#2a1d0e"
+cursor = "#a06500"
+selection_background = "#ffcea3"
+ansi = [
+  "#fff1e6",
+  "#bf2516",
+  "#3c5728",
+  "#7d5e1f",
+  "#74559b",
+  "#994a60",
+  "#0c5c3c",
+  "#342a20",
+
+  "#827568",
+  "#893f25",
+  "#2f491c",
+  "#6e5000",
+  "#684687",
+  "#7d4353",
+  "#0b4c34",
+  "#2a1d0e",
+]
+
+[[palette]]
+slug = "tenkyuu-chimata"
+subject = "touhou-project/tenkyuu-chimata"
+
+[palette.colors]
+background = "#17171f"
+foreground = "#e2e1f3"
+cursor = "#7c82df"
+selection_background = "#42028b"
+ansi = [
+  "#23232b",
+  "#d07d98",
+  "#5bd7a1",
+  "#f8ab70",
+  "#009dee",
+  "#f589f2",
+  "#5eb6d7",
+  "#d5d3de",
+
+  "#777680",
+  "#eba2b8",
+  "#70f5ba",
+  "#fbd7bc",
+  "#8aaed9",
+  "#e1c7fa",
+  "#85d1f0",
+  "#eeecfe",
+]
+
+[palette.colors.light]
+background = "#fbf8ff"
+foreground = "#1d1f2b"
+cursor = "#5058d1"
+selection_background = "#e1d0f9"
+ansi = [
+  "#f5f2fd",
+  "#994966",
+  "#005c3e",
+  "#955215",
+  "#0068a0",
+  "#a52aaa",
+  "#00576e",
+  "#2b2b34",
+
+  "#777680",
+  "#873c57",
+  "#004c33",
+  "#6e4e33",
+  "#32577d",
+  "#644884",
+  "#00485c",
+  "#1e1f2b",
+]
+
+[[palette]]
+slug = "eternity-larva"
+subject = "touhou-project/eternity-larva"
+
+[palette.colors]
+background = "#10191b"
+foreground = "#d5e5eb"
+cursor = "#67c6de"
+selection_background = "#4b4900"
+ansi = [
+  "#1d2528",
+  "#f3639a",
+  "#8ed357",
+  "#e8b400",
+  "#009fe6",
+  "#b7a3f8",
+  "#2dbcca",
+  "#cdd6d9",
+
+  "#70797b",
+  "#ff9abb",
+  "#74f5a3",
+  "#e4df44",
+  "#59b1ff",
+  "#d5cbfd",
+  "#27d9f7",
+  "#e0f1f6",
+]
+
+[palette.colors.light]
+background = "#f2fbfe"
+foreground = "#132226"
+cursor = "#007d93"
+selection_background = "#dddaa1"
+ansi = [
+  "#ecf5f8",
+  "#b82567",
+  "#2c5b00",
+  "#805d00",
+  "#00699a",
+  "#6b4fc0",
+  "#005961",
+  "#252d30",
+
+  "#70797b",
+  "#962c58",
+  "#004d28",
+  "#6e5000",
+  "#00588f",
+  "#574c88",
+  "#004955",
+  "#132226",
+]
+
+[[palette]]
+slug = "joutouguu-mayumi"
+subject = "touhou-project/joutouguu-mayumi"
+
+[palette.colors]
+background = "#1c170c"
+foreground = "#efe1c5"
+cursor = "#f1bc00"
+selection_background = "#400f5b"
+ansi = [
+  "#282318",
+  "#f46b57",
+  "#bfc850",
+  "#e0b56a",
+  "#00a6b4",
+  "#fd8fb0",
+  "#51bda3",
+  "#ded3c1",
+
+  "#7e7667",
+  "#ff9d73",
+  "#dbe569",
+  "#ffd794",
+  "#00bdcd",
+  "#ffc1d1",
+  "#6fd9be",
+  "#fbecd0",
+]
+
+[palette.colors.light]
+background = "#fff8f1"
+foreground = "#261f0d"
+cursor = "#8e6e00"
+selection_background = "#eacef4"
+ansi = [
+  "#fdf2e0",
+  "#bf2516",
+  "#36591d",
+  "#7f5d1b",
+  "#006e78",
+  "#af3563",
+  "#005b4b",
+  "#312c1f",
+
+  "#7e7667",
+  "#933704",
+  "#2c4a16",
+  "#704f00",
+  "#005e67",
+  "#7e4255",
+  "#004c3e",
+  "#261f0d",
+]
+
+[[palette]]
+slug = "nishida-satono"
+subject = "touhou-project/nishida-satono"
+
+[palette.colors]
+background = "#1e151a"
+foreground = "#f6dce6"
+cursor = "#cd559f"
+selection_background = "#890065"
+ansi = [
+  "#2b2126",
+  "#f56a5c",
+  "#cbc376",
+  "#f2ac7e",
+  "#998fc7",
+  "#db9ae2",
+  "#81b1d4",
+  "#e2d0d6",
+
+  "#827379",
+  "#ff99ac",
+  "#e7df8f",
+  "#ffd49a",
+  "#aea4dd",
+  "#fabdff",
+  "#9cccf0",
+  "#ffe8f1",
+]
+
+[palette.colors.light]
+background = "#fff8f8"
+foreground = "#2a1b22"
+cursor = "#a6347e"
+selection_background = "#fcc9e2"
+ansi = [
+  "#fff0f5",
+  "#c1221e",
+  "#3c5728",
+  "#945322",
+  "#6559a2",
+  "#9142a0",
+  "#205574",
+  "#34292e",
+
+  "#827379",
+  "#972e4a",
+  "#2e491b",
+  "#734d0b",
+  "#564a92",
+  "#7d3889",
+  "#0b4765",
+  "#2a1b23",
+]
+
+[[palette]]
+slug = "teireida-mai"
+subject = "touhou-project/teireida-mai"
+
+[palette.colors]
+background = "#18180e"
+foreground = "#e4e4c9"
+cursor = "#85866d"
+selection_background = "#00513b"
+ansi = [
+  "#242419",
+  "#f26787",
+  "#96cea1",
+  "#ccbc70",
+  "#5f9ebb",
+  "#f396a9",
+  "#76b8a3",
+  "#d6d5c4",
+
+  "#787869",
+  "#ff9a8c",
+  "#92f1aa",
+  "#e4e435",
+  "#41b7e5",
+  "#fec2cf",
+  "#92d4bc",
+  "#f0efd4",
+]
+
+[palette.colors.light]
+background = "#fcfae8"
+foreground = "#1f2110"
+cursor = "#63654e"
+selection_background = "#b5e1cc"
+ansi = [
+  "#f6f4e3",
+  "#ba2754",
+  "#265a37",
+  "#7c5f1f",
+  "#256a86",
+  "#a5415b",
+  "#045b4f",
+  "#2c2d21",
+
+  "#787869",
+  "#963329",
+  "#004d25",
+  "#6e5000",
+  "#005c78",
+  "#7d4353",
+  "#004c3d",
+  "#1f2110",
+]
+
+[[palette]]
+slug = "tsukumo-benben"
+subject = "touhou-project/tsukumo-benben"
+
+[palette.colors]
+background = "#18161e"
+foreground = "#e7dff2"
+cursor = "#ada0d7"
+selection_background = "#4a3d79"
+ansi = [
+  "#25222b",
+  "#f56968",
+  "#51d89f",
+  "#d8b86d",
+  "#7a8dff",
+  "#c4a3e5",
+  "#71b3da",
+  "#d8d2dd",
+
+  "#79757f",
+  "#ff97ba",
+  "#5df7b6",
+  "#f9d7b5",
+  "#93a6ff",
+  "#edc3ff",
+  "#8dcef6",
+  "#f2ebfd",
+]
+
+[palette.colors.light]
+background = "#fdf7ff"
+foreground = "#211e2b"
+cursor = "#7767af"
+selection_background = "#dcd1fb"
+ansi = [
+  "#f8f1fd",
+  "#c0212e",
+  "#005c3e",
+  "#7c5f1e",
+  "#2c4df6",
+  "#7950a5",
+  "#005677",
+  "#2d2b33",
+
+  "#79757f",
+  "#982a59",
+  "#004c32",
+  "#6d4f2c",
+  "#2748c3",
+  "#704189",
+  "#004764",
+  "#211e2b",
+]
+
+[[palette]]
+slug = "okazaki-yumemi"
+subject = "touhou-project/okazaki-yumemi"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#d95745"
+selection_background = "#880000"
+ansi = [
+  "#2e211f",
+  "#e57567",
+  "#d4c44a",
+  "#ffa85b",
+  "#ad85d4",
+  "#f095bf",
+  "#83b97a",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b8d",
+  "#f0e063",
+  "#ffd5b5",
+  "#a5a5e8",
+  "#ffc0da",
+  "#9dd593",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#af382a"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff0ee",
+  "#b3372c",
+  "#395922",
+  "#975100",
+  "#7e49b4",
+  "#a33e74",
+  "#035c38",
+  "#362927",
+
+  "#857370",
+  "#953429",
+  "#2e491b",
+  "#724d2c",
+  "#4a4ba1",
+  "#7f405f",
+  "#114d1e",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "goutokuji-mike"
+subject = "touhou-project/goutokuji-mike"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#d95745"
+selection_background = "#8f0f17"
+ansi = [
+  "#2e211f",
+  "#e57567",
+  "#d4c44a",
+  "#ffa85b",
+  "#ad85d4",
+  "#f095bf",
+  "#83b97a",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b8d",
+  "#f0e063",
+  "#ffd5b5",
+  "#c39aeb",
+  "#ffc0da",
+  "#9dd593",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#af382a"
+selection_background = "#ffcbc6"
+ansi = [
+  "#fff0ee",
+  "#b3372c",
+  "#395922",
+  "#975100",
+  "#7e49b4",
+  "#a33e74",
+  "#035c38",
+  "#362927",
+
+  "#857370",
+  "#953429",
+  "#2e491b",
+  "#724d2c",
+  "#6f39a4",
+  "#7f405f",
+  "#114d1e",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "himemushi-momoyo"
+subject = "touhou-project/himemushi-momoyo"
+
+[palette.colors]
+background = "#13181e"
+foreground = "#d9e4f0"
+cursor = "#75a0c6"
+selection_background = "#464a09"
+ansi = [
+  "#1f242a",
+  "#cc7f98",
+  "#47d99d",
+  "#ffa856",
+  "#7299c6",
+  "#c49fff",
+  "#4bbbc1",
+  "#d0d5dc",
+
+  "#72787e",
+  "#e8a3b8",
+  "#6af79d",
+  "#f8d598",
+  "#89aed8",
+  "#ddc8ff",
+  "#8cd2d8",
+  "#e4effc",
+]
+
+[palette.colors.light]
+background = "#f7f9ff"
+foreground = "#162129"
+cursor = "#467296"
+selection_background = "#d9dba4"
+ansi = [
+  "#eff4fc",
+  "#964b66",
+  "#005c3d",
+  "#955200",
+  "#3e6690",
+  "#7945c8",
+  "#00595d",
+  "#272d32",
+
+  "#72787e",
+  "#843d57",
+  "#004d27",
+  "#6b511c",
+  "#31577d",
+  "#60488a",
+  "#004a4f",
+  "#17212a",
+]
+
+[[palette]]
+slug = "tsukumo-yatsuhashi"
+subject = "touhou-project/tsukumo-yatsuhashi"
+
+[palette.colors]
+background = "#1d151b"
+foreground = "#f3dcea"
+cursor = "#b863a8"
+selection_background = "#67224d"
+ansi = [
+  "#2a2127",
+  "#f1678c",
+  "#d8c418",
+  "#f6ad74",
+  "#958be1",
+  "#ee8bfb",
+  "#57b6dd",
+  "#e0d0d8",
+
+  "#80747b",
+  "#ff98af",
+  "#ece082",
+  "#fcd6ba",
+  "#ab9fff",
+  "#fbbdff",
+  "#64d3ff",
+  "#ffe7f5",
+]
+
+[palette.colors.light]
+background = "#fff7f9"
+foreground = "#291c25"
+cursor = "#944486"
+selection_background = "#fcc9e1"
+ansi = [
+  "#fff0f7",
+  "#b82859",
+  "#395922",
+  "#92541b",
+  "#6051c8",
+  "#a617c0",
+  "#005771",
+  "#332930",
+
+  "#80747b",
+  "#972d4d",
+  "#2e491b",
+  "#6f4d31",
+  "#523dc2",
+  "#7d3889",
+  "#00485e",
+  "#291c25",
+]
+
+[[palette]]
+slug = "yomotsu-hisami"
+subject = "touhou-project/yomotsu-hisami"
+
+[palette.colors]
+background = "#1b161d"
+foreground = "#ecdef0"
+cursor = "#9575ac"
+selection_background = "#422455"
+ansi = [
+  "#27222a",
+  "#c68398",
+  "#67d872",
+  "#f3ae79",
+  "#8d91cc",
+  "#de96ef",
+  "#48b7e1",
+  "#dbd1dc",
+
+  "#7c757e",
+  "#eaa2b8",
+  "#9fedc6",
+  "#fad7bd",
+  "#a3a7dd",
+  "#f3c0fe",
+  "#8ccff1",
+  "#f7e9fb",
+]
+
+[palette.colors.light]
+background = "#fff7fd"
+foreground = "#241d29"
+cursor = "#75548e"
+selection_background = "#e9cef5"
+ansi = [
+  "#fbf0fb",
+  "#904f65",
+  "#005e1d",
+  "#905521",
+  "#565caa",
+  "#9539b1",
+  "#005770",
+  "#302a32",
+
+  "#7c757e",
+  "#863c57",
+  "#004c34",
+  "#6e4e34",
+  "#484f93",
+  "#763d88",
+  "#004860",
+  "#241d29",
+]
+
+[[palette]]
+slug = "ushizaki-urumi"
+subject = "touhou-project/ushizaki-urumi"
+
+[palette.colors]
+background = "#1a180d"
+foreground = "#ebe2c6"
+cursor = "#ebd239"
+selection_background = "#6e1b1b"
+ansi = [
+  "#262418",
+  "#f56967",
+  "#8fd363",
+  "#f4af2f",
+  "#6f9abf",
+  "#ff8eb0",
+  "#00c0ae",
+  "#dbd4c2",
+
+  "#7b7768",
+  "#ff9c7b",
+  "#b4ed8f",
+  "#ffd88b",
+  "#59b6d8",
+  "#ffc1d0",
+  "#71d8c3",
+  "#f6eed1",
+]
+
+[palette.colors.light]
+background = "#fff9ec"
+foreground = "#24200e"
+cursor = "#827200"
+selection_background = "#ffcbc7"
+ansi = [
+  "#faf3e0",
+  "#c0212d",
+  "#275c00",
+  "#855b00",
+  "#3b678a",
+  "#b03363",
+  "#005b51",
+  "#2f2c20",
+
+  "#7b7768",
+  "#943613",
+  "#1e4c00",
+  "#6e5000",
+  "#005c75",
+  "#7e4254",
+  "#004b41",
+  "#23200e",
+]
+
+[[palette]]
+slug = "yatadera-narumi"
+subject = "touhou-project/yatadera-narumi"
+
+[palette.colors]
+background = "#211513"
+foreground = "#e2e2e4"
+cursor = "#d95745"
+selection_background = "#5d0202"
+ansi = [
+  "#2e211f",
+  "#e57567",
+  "#d4c44a",
+  "#ffa85b",
+  "#ad85d4",
+  "#f095bf",
+  "#83b97a",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b8d",
+  "#f0e063",
+  "#ffd5b5",
+  "#c39aeb",
+  "#ffc0da",
+  "#9dd593",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#1e2021"
+cursor = "#af382a"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fff0ee",
+  "#b3372c",
+  "#395922",
+  "#975100",
+  "#7e49b4",
+  "#a33e74",
+  "#035c38",
+  "#362927",
+
+  "#857370",
+  "#953429",
+  "#2e491b",
+  "#724d2c",
+  "#6f39a4",
+  "#7f405f",
+  "#114d1e",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "yumeko"
+subject = "touhou-project/yumeko"
+
+[palette.colors]
+background = "#18180d"
+foreground = "#e6e4c8"
+cursor = "#d8d82f"
+selection_background = "#880000"
+ansi = [
+  "#252419",
+  "#f56962",
+  "#84d46c",
+  "#eeb12d",
+  "#8e8ee0",
+  "#ff8eb0",
+  "#00bfb4",
+  "#d8d5c3",
+
+  "#797869",
+  "#ff9c7b",
+  "#acee96",
+  "#ffd87c",
+  "#87a8e8",
+  "#ffc1d0",
+  "#6ed8c8",
+  "#f2efd3",
+]
+
+[palette.colors.light]
+background = "#fdfae7"
+foreground = "#20210f"
+cursor = "#767600"
+selection_background = "#ffcbc3"
+ansi = [
+  "#f7f4e2",
+  "#c02127",
+  "#0e5d00",
+  "#825d00",
+  "#5655c6",
+  "#b03363",
+  "#005a55",
+  "#2d2d21",
+
+  "#797869",
+  "#943613",
+  "#114d07",
+  "#6e5000",
+  "#2d5493",
+  "#7e4254",
+  "#004b43",
+  "#21200f",
+]
+
+[[palette]]
+slug = "tenkajin-chiyari"
+subject = "touhou-project/tenkajin-chiyari"
+
+[palette.colors]
+background = "#141911"
+foreground = "#dce6d1"
+cursor = "#b2de9c"
+selection_background = "#540093"
+ansi = [
+  "#20251d",
+  "#f4686d",
+  "#80d560",
+  "#e4b461",
+  "#45a0c5",
+  "#fd8dab",
+  "#47bcb8",
+  "#d1d6c9",
+
+  "#73796e",
+  "#ff9c7b",
+  "#96f37d",
+  "#ffd79b",
+  "#32b8e8",
+  "#fec0ce",
+  "#92d4bd",
+  "#e7f1dc",
+]
+
+[palette.colors.light]
+background = "#f6fbed"
+foreground = "#1a2215"
+cursor = "#557c44"
+selection_background = "#e5cff7"
+ansi = [
+  "#f0f5e8",
+  "#bf2336",
+  "#195d00",
+  "#825c0f",
+  "#006c8b",
+  "#b0345f",
+  "#005a58",
+  "#282e25",
+
+  "#73796e",
+  "#943613",
+  "#064e00",
+  "#714e09",
+  "#005c78",
+  "#7e4253",
+  "#004c3b",
+  "#192215",
+]
+
+[[palette]]
+slug = "kana-anaberal"
+subject = "touhou-project/kana-anaberal"
+
+[palette.colors]
+background = "#18180e"
+foreground = "#e6e4c8"
+cursor = "#d8d843"
+selection_background = "#0000dd"
+ansi = [
+  "#252419",
+  "#f46b57",
+  "#84d46c",
+  "#eeb12d",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00bfb4",
+  "#d8d5c3",
+
+  "#797869",
+  "#ff9c7b",
+  "#acee96",
+  "#ffd87c",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#6ed8c8",
+  "#f2efd3",
+]
+
+[palette.colors.light]
+background = "#fdfae7"
+foreground = "#20210f"
+cursor = "#767600"
+selection_background = "#d3d4fc"
+ansi = [
+  "#f7f4e2",
+  "#bf2516",
+  "#0e5d00",
+  "#825d00",
+  "#006d7e",
+  "#b03363",
+  "#005a55",
+  "#2d2d21",
+
+  "#797869",
+  "#943613",
+  "#114d07",
+  "#6e5000",
+  "#005e6b",
+  "#7e4254",
+  "#004b43",
+  "#21200f",
+]
+
+[[palette]]
+slug = "ellen"
+subject = "touhou-project/ellen"
+
+[palette.colors]
+background = "#18180e"
+foreground = "#e6e4c8"
+cursor = "#d8d843"
+selection_background = "#880000"
+ansi = [
+  "#252419",
+  "#f46b57",
+  "#84d46c",
+  "#eeb12d",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00bfb4",
+  "#d8d5c3",
+
+  "#797869",
+  "#ff9c7b",
+  "#acee96",
+  "#ffd87c",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#6ed8c8",
+  "#f2efd3",
+]
+
+[palette.colors.light]
+background = "#fdfae7"
+foreground = "#20210f"
+cursor = "#767600"
+selection_background = "#ffcbc3"
+ansi = [
+  "#f7f4e2",
+  "#bf2516",
+  "#0e5d00",
+  "#825d00",
+  "#006d7e",
+  "#b03363",
+  "#005a55",
+  "#2d2d21",
+
+  "#797869",
+  "#943613",
+  "#114d07",
+  "#6e5000",
+  "#005e6b",
+  "#7e4254",
+  "#004b43",
+  "#21200f",
+]
+
+[[palette]]
+slug = "kotohime"
+subject = "touhou-project/kotohime"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#d95745"
+selection_background = "#810081"
+ansi = [
+  "#2e211f",
+  "#f46a5c",
+  "#ccc468",
+  "#ffa933",
+  "#9889e6",
+  "#f589f2",
+  "#8ab783",
+  "#e6cfcc",
+
+  "#857370",
+  "#ff9b8f",
+  "#e9e081",
+  "#ffd6a9",
+  "#ae9ffd",
+  "#fdc0de",
+  "#a5d29d",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#af382a"
+selection_background = "#f5cbeb"
+ansi = [
+  "#fff0ee",
+  "#c0231e",
+  "#385921",
+  "#8d5700",
+  "#654dcf",
+  "#a52aaa",
+  "#1e5b3b",
+  "#362927",
+
+  "#857370",
+  "#95342b",
+  "#2e491a",
+  "#714d1e",
+  "#563dbe",
+  "#7d4063",
+  "#024d33",
+  "#2d1b18",
+]
+
+[[palette]]
+slug = "asakura-rikako"
+subject = "touhou-project/asakura-rikako"
+
+[palette.colors]
+background = "#1d151c"
+foreground = "#f2ddec"
+cursor = "#d66dd4"
+selection_background = "#810081"
+ansi = [
+  "#292128",
+  "#f06792",
+  "#d8c418",
+  "#ffa85d",
+  "#7197d3",
+  "#d698fa",
+  "#00bcd5",
+  "#dfd0da",
+
+  "#7f747c",
+  "#ff97b3",
+  "#eee078",
+  "#fdd5b8",
+  "#a5a5e8",
+  "#f4c0ff",
+  "#76d1ff",
+  "#fde8f7",
+]
+
+[palette.colors.light]
+background = "#fff7fa"
+foreground = "#281c26"
+cursor = "#a542a6"
+selection_background = "#f5cbeb"
+ansi = [
+  "#ffeff9",
+  "#b72a5f",
+  "#395922",
+  "#975100",
+  "#3c649d",
+  "#8d3ac0",
+  "#005965",
+  "#322a30",
+
+  "#7f747c",
+  "#982b52",
+  "#2e491b",
+  "#714d30",
+  "#4a4ba1",
+  "#773d89",
+  "#004861",
+  "#281c26",
+]
+
+[[palette]]
+slug = "hinanawi-tenshi"
+subject = "touhou-project/hinanawi-tenshi"
+
+[palette.colors]
+background = "#13181e"
+foreground = "#dbe3f1"
+cursor = "#2b85d4"
+selection_background = "#003a7a"
+ansi = [
+  "#1f242a",
+  "#cc7f98",
+  "#4ed89e",
+  "#b3c17a",
+  "#7598c7",
+  "#ca9cff",
+  "#4cbac5",
+  "#d1d4dd",
+
+  "#73777f",
+  "#ff97b1",
+  "#83f593",
+  "#f8dd3b",
+  "#8caed9",
+  "#e1c7ff",
+  "#8cd2db",
+  "#e6eefd",
+]
+
+[palette.colors.light]
+background = "#f8f9ff"
+foreground = "#18202a"
+cursor = "#0065aa"
+selection_background = "#c7d7fb"
+ansi = [
+  "#f0f4fc",
+  "#964b66",
+  "#005c3d",
+  "#7d5f1b",
+  "#416591",
+  "#8040c8",
+  "#005960",
+  "#282c33",
+
+  "#73777f",
+  "#982c50",
+  "#004d1c",
+  "#6e5000",
+  "#34577d",
+  "#64478a",
+  "#004a50",
+  "#18202a",
+]
+
+[[palette]]
+slug = "hata-no-kokoro"
+subject = "touhou-project/hata-no-kokoro"
+
+[palette.colors]
+background = "#201515"
+foreground = "#fcdbdb"
+cursor = "#ffbbbc"
+selection_background = "#103c5a"
+ansi = [
+  "#2d2021",
+  "#f46b54",
+  "#d8c139",
+  "#f6ab67",
+  "#2b9de7",
+  "#f08ee9",
+  "#7abb73",
+  "#e6cfcf",
+
+  "#857373",
+  "#ff99a7",
+  "#f5de53",
+  "#ffd5b3",
+  "#84aeff",
+  "#ffbcf6",
+  "#94d88c",
+  "#ffe9e8",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1b"
+cursor = "#a55e60"
+selection_background = "#bedaf7"
+ansi = [
+  "#fff0f0",
+  "#bd2916",
+  "#395823",
+  "#905519",
+  "#0068a0",
+  "#a132a1",
+  "#1e5c20",
+  "#362929",
+
+  "#857373",
+  "#972f45",
+  "#2f491b",
+  "#724d2a",
+  "#0152ac",
+  "#81387e",
+  "#084d12",
+  "#2d1b1b",
+]
+
+[[palette]]
+slug = "nagae-iku"
+subject = "touhou-project/nagae-iku"
+
+[palette.colors]
+background = "#17171f"
+foreground = "#e3e0f2"
+cursor = "#8383ff"
+selection_background = "#4d2a72"
+ansi = [
+  "#23232b",
+  "#f46a5c",
+  "#59d7a0",
+  "#efaf7e",
+  "#6895ec",
+  "#cd9bff",
+  "#4cb7e2",
+  "#d6d3de",
+
+  "#777680",
+  "#f49f9f",
+  "#8ff0c1",
+  "#fbd6bb",
+  "#95aae5",
+  "#ddc8ff",
+  "#95ceea",
+  "#efecfe",
+]
+
+[palette.colors.light]
+background = "#fcf8ff"
+foreground = "#1f1e2b"
+cursor = "#514cff"
+selection_background = "#e5cff7"
+ansi = [
+  "#f5f2fd",
+  "#c0231e",
+  "#005c3e",
+  "#8d5627",
+  "#2c61b7",
+  "#843ec8",
+  "#005771",
+  "#2c2b33",
+
+  "#777680",
+  "#8d393d",
+  "#004c33",
+  "#6f4e32",
+  "#32529a",
+  "#60488a",
+  "#00485e",
+  "#1f1e2b",
+]
+
+[[palette]]
+slug = "ibaraki-kasen"
+subject = "touhou-project/ibaraki-kasen"
+
+[palette.colors]
+background = "#201515"
+foreground = "#fcdbda"
+cursor = "#e75e67"
+selection_background = "#6b1021"
+ansi = [
+  "#2d2121",
+  "#e97178",
+  "#b9cb3b",
+  "#f5ac69",
+  "#a28ad0",
+  "#e699c5",
+  "#86aee3",
+  "#e6cfcf",
+
+  "#857373",
+  "#ff9a9a",
+  "#ecde8e",
+  "#ffd5b2",
+  "#b6a1e0",
+  "#ffbfe2",
+  "#a1cbfa",
+  "#ffe9e8",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1b"
+cursor = "#ba3543"
+selection_background = "#ffcacc"
+ansi = [
+  "#fff0f0",
+  "#b53242",
+  "#35591b",
+  "#8f561a",
+  "#7151af",
+  "#9b447c",
+  "#265281",
+  "#362929",
+
+  "#857373",
+  "#963237",
+  "#2f4a1b",
+  "#724d29",
+  "#604696",
+  "#7f3e67",
+  "#11456d",
+  "#2d1b1b",
+]
+
+[[palette]]
+slug = "yorigami-shion"
+subject = "touhou-project/yorigami-shion"
+
+[palette.colors]
+background = "#14181e"
+foreground = "#dbe3f1"
+cursor = "#0c94fc"
+selection_background = "#012c94"
+ansi = [
+  "#20242a",
+  "#cc7f98",
+  "#4fd89e",
+  "#b3c17a",
+  "#7598c7",
+  "#cb9cff",
+  "#4cbac6",
+  "#d1d4dd",
+
+  "#73777f",
+  "#f79d9e",
+  "#97eec3",
+  "#d5e3a1",
+  "#8daed9",
+  "#e2c7ff",
+  "#00dbea",
+  "#e7eefd",
+]
+
+[palette.colors.light]
+background = "#f8f9ff"
+foreground = "#18202a"
+cursor = "#006bba"
+selection_background = "#cfd5fc"
+ansi = [
+  "#f0f3fd",
+  "#964b66",
+  "#005c3d",
+  "#7d5f1b",
+  "#416591",
+  "#8140c8",
+  "#005961",
+  "#282c33",
+
+  "#73777f",
+  "#90373c",
+  "#004c33",
+  "#6b5117",
+  "#35577d",
+  "#654789",
+  "#004a50",
+  "#18202b",
+]
+
+[[palette]]
+slug = "usami-sumireko"
+subject = "touhou-project/usami-sumireko"
+
+[palette.colors]
+background = "#1d151c"
+foreground = "#f1ddec"
+cursor = "#b57cb2"
+selection_background = "#8c0310"
+ansi = [
+  "#292128",
+  "#f46875",
+  "#d8c418",
+  "#ffa85d",
+  "#7197d3",
+  "#d698fa",
+  "#00bcd5",
+  "#dfd0da",
+
+  "#7f747c",
+  "#ff97b4",
+  "#eee078",
+  "#fdd5b8",
+  "#91acdb",
+  "#f4c0ff",
+  "#76d1ff",
+  "#fde8f7",
+]
+
+[palette.colors.light]
+background = "#fff7fa"
+foreground = "#271c27"
+cursor = "#8a5689"
+selection_background = "#ffcbc6"
+ansi = [
+  "#ffeff9",
+  "#be233f",
+  "#395922",
+  "#975100",
+  "#3c649d",
+  "#8d3ac0",
+  "#005965",
+  "#322a30",
+
+  "#7f747c",
+  "#982b53",
+  "#2e491b",
+  "#714d30",
+  "#3a5580",
+  "#773d89",
+  "#004861",
+  "#281c26",
+]
+
+[[palette]]
+slug = "yorigami-jo-on"
+subject = "touhou-project/yorigami-jo-on"
+
+[palette.colors]
+background = "#20150e"
+foreground = "#fbddca"
+cursor = "#ff943d"
+selection_background = "#721364"
+ansi = [
+  "#2d211a",
+  "#f46877",
+  "#b3cb56",
+  "#eab32e",
+  "#9e88e4",
+  "#eb8cff",
+  "#6fbc80",
+  "#e5d1c5",
+
+  "#84746a",
+  "#ff9b92",
+  "#cbe87b",
+  "#ffd889",
+  "#b29dff",
+  "#ffbee9",
+  "#8fd79c",
+  "#ffeade",
+]
+
+[palette.colors.light]
+background = "#fff8f5"
+foreground = "#2c1c10"
+cursor = "#b25a00"
+selection_background = "#f8cae7"
+ansi = [
+  "#fff1ea",
+  "#be2341",
+  "#335918",
+  "#805d00",
+  "#6c4bcb",
+  "#a316c7",
+  "#005d34",
+  "#362a22",
+
+  "#84746a",
+  "#95332e",
+  "#294a10",
+  "#6d5000",
+  "#5b39c1",
+  "#803d6f",
+  "#004c2a",
+  "#2c1c11",
+]
+
+[[palette]]
+slug = "star-sapphire"
+subject = "touhou-project/star-sapphire"
+
+[palette.colors]
+background = "#15181e"
+foreground = "#dde2f2"
+cursor = "#6a81af"
+selection_background = "#663322"
+ansi = [
+  "#21242b",
+  "#c88198",
+  "#57d7a0",
+  "#e5b36f",
+  "#7397d0",
+  "#cd9bff",
+  "#40bacf",
+  "#d2d4de",
+
+  "#74777f",
+  "#e9a2b8",
+  "#96efc4",
+  "#edda99",
+  "#90addb",
+  "#e3c6ff",
+  "#86d2e3",
+  "#e9edfe",
+]
+
+[palette.colors.light]
+background = "#f9f9ff"
+foreground = "#1a202b"
+cursor = "#4a628e"
+selection_background = "#ffccbc"
+ansi = [
+  "#f2f3fd",
+  "#924e66",
+  "#005c3e",
+  "#835c20",
+  "#3f649a",
+  "#843ec8",
+  "#005965",
+  "#292c33",
+
+  "#74777f",
+  "#853c58",
+  "#004c34",
+  "#69511f",
+  "#39567f",
+  "#66468a",
+  "#004955",
+  "#1a202b",
+]
+
+[[palette]]
+slug = "luna-child"
+subject = "touhou-project/luna-child"
+
+[palette.colors]
+background = "#1d170c"
+foreground = "#f0e0cf"
+cursor = "#f8ca81"
+selection_background = "#553322"
+ansi = [
+  "#2a2318",
+  "#ef703d",
+  "#aece34",
+  "#f0b112",
+  "#00a7a9",
+  "#fc90ac",
+  "#4ec082",
+  "#e0d2c1",
+
+  "#807567",
+  "#ff9d7a",
+  "#c5eb5c",
+  "#ffd88b",
+  "#39bdbb",
+  "#fec2cf",
+  "#78da9c",
+  "#ffebd1",
+]
+
+[palette.colors.light]
+background = "#fff8f3"
+foreground = "#261e14"
+cursor = "#936b22"
+selection_background = "#ffccb5"
+ansi = [
+  "#fff2e2",
+  "#ac400e",
+  "#335917",
+  "#815d00",
+  "#006f70",
+  "#ad375e",
+  "#005d36",
+  "#332b20",
+
+  "#807567",
+  "#933711",
+  "#294a10",
+  "#6e5000",
+  "#005f5e",
+  "#7d4353",
+  "#004d2a",
+  "#281e0d",
+]
+
+[[palette]]
+slug = "sunny-milk"
+subject = "touhou-project/sunny-milk"
+
+[palette.colors]
+background = "#20150f"
+foreground = "#fbddcb"
+cursor = "#e3945d"
+selection_background = "#842323"
+ansi = [
+  "#2d211a",
+  "#ec7157",
+  "#b5cb55",
+  "#ebb22e",
+  "#9e88e4",
+  "#e59ac3",
+  "#6fbc80",
+  "#e5d0c5",
+
+  "#84746a",
+  "#ff9b93",
+  "#cce87a",
+  "#ffd88b",
+  "#b29dff",
+  "#ffbeea",
+  "#8fd79c",
+  "#ffeade",
+]
+
+[palette.colors.light]
+background = "#fff8f5"
+foreground = "#2c1c11"
+cursor = "#a5612f"
+selection_background = "#ffcbc7"
+ansi = [
+  "#fff1ea",
+  "#b23921",
+  "#345a19",
+  "#805d00",
+  "#6c4bcb",
+  "#994579",
+  "#005d34",
+  "#362a22",
+
+  "#84746a",
+  "#953330",
+  "#294a11",
+  "#6e5000",
+  "#5b39c1",
+  "#803c70",
+  "#004c2c",
+  "#2c1c11",
+]
+
+[[palette]]
+slug = "watatsuki-no-toyohime"
+subject = "touhou-project/watatsuki-no-toyohime"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#ece2c6"
+cursor = "#dac578"
+selection_background = "#3b2754"
+ansi = [
+  "#272418",
+  "#f56965",
+  "#93d260",
+  "#f5ae31",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0ab",
+  "#dcd4c2",
+
+  "#7c7767",
+  "#ff9c7b",
+  "#b7ec8d",
+  "#ffd790",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#72d8c1",
+  "#f8edd1",
+]
+
+[palette.colors.light]
+background = "#fff9ee"
+foreground = "#241f0e"
+cursor = "#82712d"
+selection_background = "#e4cff8"
+ansi = [
+  "#fbf3e0",
+  "#c0212b",
+  "#2d5b00",
+  "#875a00",
+  "#006d7e",
+  "#b03363",
+  "#005b50",
+  "#302c20",
+
+  "#7c7767",
+  "#943613",
+  "#234c00",
+  "#6f4f00",
+  "#005e6b",
+  "#7e4254",
+  "#004b40",
+  "#241f0e",
+]
+
+[[palette]]
+slug = "watatsuki-no-yorihime"
+subject = "touhou-project/watatsuki-no-yorihime"
+
+[palette.colors]
+background = "#1d151b"
+foreground = "#f2dceb"
+cursor = "#a3729b"
+selection_background = "#792f21"
+ansi = [
+  "#2a2128",
+  "#f1678f",
+  "#d8c418",
+  "#f6ad75",
+  "#948ce1",
+  "#ec8cfd",
+  "#57b6dd",
+  "#dfd0d9",
+
+  "#80747b",
+  "#ff97b1",
+  "#ece082",
+  "#fcd6ba",
+  "#a9a0ff",
+  "#f9beff",
+  "#64d3ff",
+  "#fee8f6",
+]
+
+[palette.colors.light]
+background = "#fff7f9"
+foreground = "#281c26"
+cursor = "#80537a"
+selection_background = "#ffcbc1"
+ansi = [
+  "#ffeff8",
+  "#b8285c",
+  "#395922",
+  "#93531b",
+  "#5e52c7",
+  "#a417c4",
+  "#005771",
+  "#322930",
+
+  "#80747b",
+  "#982c50",
+  "#2e491b",
+  "#6f4d31",
+  "#4f3ec2",
+  "#7b3a89",
+  "#00485e",
+  "#281c26",
+]
+
+[[palette]]
+slug = "hieda-no-akyuu"
+subject = "touhou-project/hieda-no-akyuu"
+
+[palette.colors]
+background = "#19180d"
+foreground = "#e7e3c8"
+cursor = "#dcd723"
+selection_background = "#6b2b3c"
+ansi = [
+  "#252419",
+  "#ca809a",
+  "#8ad284",
+  "#d0bb6f",
+  "#00a3ca",
+  "#e79bad",
+  "#70b7b9",
+  "#d8d5c3",
+
+  "#797769",
+  "#f29eb8",
+  "#d4e49d",
+  "#ffd78f",
+  "#00bae6",
+  "#fdc2cf",
+  "#8cd2d5",
+  "#f3efd3",
+]
+
+[palette.colors.light]
+background = "#fefae7"
+foreground = "#21200f"
+cursor = "#787500"
+selection_background = "#ffcad3"
+ansi = [
+  "#f8f4e1",
+  "#934d68",
+  "#165d1d",
+  "#7c5f1f",
+  "#006c87",
+  "#8f4c80",
+  "#005a5c",
+  "#2d2d21",
+
+  "#7a7769",
+  "#8d3657",
+  "#2f491c",
+  "#6f4f00",
+  "#005d74",
+  "#7a4359",
+  "#004a4d",
+  "#21200f",
+]
+
+[[palette]]
+slug = "motoori-kosuzu"
+subject = "touhou-project/motoori-kosuzu"
+
+[palette.colors]
+background = "#201510"
+foreground = "#fddccf"
+cursor = "#c78265"
+selection_background = "#444a2c"
+ansi = [
+  "#2d211c",
+  "#f46876",
+  "#bdc94d",
+  "#e4b370",
+  "#9e88e4",
+  "#e29ac9",
+  "#6fbc80",
+  "#e6d0c8",
+
+  "#85736d",
+  "#ff9a9a",
+  "#d5e674",
+  "#ffd797",
+  "#b29dff",
+  "#ffbdf2",
+  "#8fd79c",
+  "#ffe9e2",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b14"
+cursor = "#975a40"
+selection_background = "#d5dbb3"
+ansi = [
+  "#fff1ec",
+  "#be2340",
+  "#35591c",
+  "#825c22",
+  "#6c4bcb",
+  "#974581",
+  "#035d2c",
+  "#362924",
+
+  "#85736d",
+  "#963237",
+  "#2b4a14",
+  "#714e01",
+  "#5b39c1",
+  "#803a79",
+  "#004d22",
+  "#2d1b14",
+]
+
+[[palette]]
+slug = "okunoda-miyoi"
+subject = "touhou-project/okunoda-miyoi"
+
+[palette.colors]
+background = "#1c161d"
+foreground = "#efddee"
+cursor = "#a46db3"
+selection_background = "#234581"
+ansi = [
+  "#282229",
+  "#f06796",
+  "#d7c537",
+  "#f7ac73",
+  "#8b89fa",
+  "#e392f9",
+  "#43b5f4",
+  "#ddd1db",
+
+  "#7e747d",
+  "#ff97b7",
+  "#cde592",
+  "#fad6bc",
+  "#9aa6f7",
+  "#efc2ff",
+  "#89ceff",
+  "#fae9f9",
+]
+
+[palette.colors.light]
+background = "#fff7fb"
+foreground = "#261c28"
+cursor = "#824d91"
+selection_background = "#c9d7fb"
+ansi = [
+  "#fdf0fa",
+  "#b62a63",
+  "#395922",
+  "#945318",
+  "#5048ee",
+  "#9b2cbe",
+  "#00567b",
+  "#312a31",
+
+  "#7e747d",
+  "#982a56",
+  "#2a4a12",
+  "#6e4e34",
+  "#3749b6",
+  "#724089",
+  "#004767",
+  "#261c28",
+]
+
+[[palette]]
+slug = "morichika-rinnosuke"
+subject = "touhou-project/morichika-rinnosuke"
+
+[palette.colors]
+background = "#12181d"
+foreground = "#d8e4ef"
+cursor = "#1b9bd4"
+selection_background = "#05487f"
+ansi = [
+  "#1e2529",
+  "#f26e40",
+  "#6bd4a4",
+  "#b1c360",
+  "#4e9ae2",
+  "#bea1fe",
+  "#3bbbc7",
+  "#cfd5dc",
+
+  "#71787e",
+  "#ff9d9e",
+  "#99eec4",
+  "#d2e583",
+  "#79b0e4",
+  "#d8caff",
+  "#60d7e2",
+  "#e3effb",
+]
+
+[palette.colors.light]
+background = "#f6faff"
+foreground = "#162129"
+cursor = "#00719d"
+selection_background = "#c3d9fa"
+ansi = [
+  "#eef4fb",
+  "#af3d12",
+  "#005c3e",
+  "#815e00",
+  "#0067a9",
+  "#7249c7",
+  "#005960",
+  "#262d32",
+
+  "#71787e",
+  "#943339",
+  "#004c33",
+  "#6e5000",
+  "#165988",
+  "#5a4b8a",
+  "#004a4f",
+  "#152129",
+]
+
+[[palette]]
+slug = "unzan"
+subject = "touhou-project/unzan"
+
+[palette.colors]
+background = "#201515"
+foreground = "#fcdbdb"
+cursor = "#dd747a"
+selection_background = "#344040"
+ansi = [
+  "#2d2021",
+  "#e87178",
+  "#cfc451",
+  "#f9aa5f",
+  "#a488d6",
+  "#e895d5",
+  "#7bafea",
+  "#e6cfcf",
+
+  "#857373",
+  "#efa1a6",
+  "#e8e07b",
+  "#ffd5af",
+  "#b5a1e1",
+  "#ffbeeb",
+  "#9ecbfe",
+  "#ffe9e8",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1b"
+cursor = "#b6434d"
+selection_background = "#cddad9"
+ansi = [
+  "#fff0f0",
+  "#b43342",
+  "#385821",
+  "#92540e",
+  "#744db7",
+  "#9d3d8e",
+  "#105388",
+  "#362929",
+
+  "#857373",
+  "#8a3c44",
+  "#2e4a1a",
+  "#724d26",
+  "#5f4697",
+  "#803c71",
+  "#044572",
+  "#2d1b1b",
+]
+
+[[palette]]
+slug = "reisen"
+subject = "touhou-project/reisen"
+
+[palette.colors]
+background = "#13181e"
+foreground = "#d9e3f0"
+cursor = "#84add4"
+selection_background = "#2b3656"
+ansi = [
+  "#1f242a",
+  "#f2649a",
+  "#6cd4a4",
+  "#b1c360",
+  "#5699e4",
+  "#c3a0fc",
+  "#3dbbcb",
+  "#d0d5dd",
+
+  "#72787f",
+  "#ff98bb",
+  "#99eec4",
+  "#d2e583",
+  "#7dafe6",
+  "#dbc9ff",
+  "#61d7e6",
+  "#e5effc",
+]
+
+[palette.colors.light]
+background = "#f7f9ff"
+foreground = "#17212a"
+cursor = "#4d769a"
+selection_background = "#ccd6fc"
+ansi = [
+  "#eff4fc",
+  "#b72767",
+  "#005c3e",
+  "#815e00",
+  "#0d65ad",
+  "#7847c4",
+  "#005962",
+  "#272d33",
+
+  "#72787f",
+  "#972a59",
+  "#004c33",
+  "#6e5000",
+  "#1e5889",
+  "#5d4a8a",
+  "#004a51",
+  "#17212a",
+]
+
+[[palette]]
+slug = "maribel-hearn"
+subject = "touhou-project/maribel-hearn"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#eee2c5"
+cursor = "#bd9a0b"
+selection_background = "#431d86"
+ansi = [
+  "#282318",
+  "#f16d40",
+  "#b0cd32",
+  "#eab328",
+  "#00a6ab",
+  "#fc8fac",
+  "#62bd84",
+  "#dcd4c2",
+
+  "#7d7667",
+  "#ff9b7a",
+  "#b8ee60",
+  "#ffda63",
+  "#00bcd5",
+  "#fdc2cf",
+  "#5cdda5",
+  "#f9edd0",
+]
+
+[palette.colors.light]
+background = "#fff8f0"
+foreground = "#251f0d"
+cursor = "#866c00"
+selection_background = "#e0d0f9"
+ansi = [
+  "#fcf3e0",
+  "#af3d13",
+  "#335918",
+  "#805d00",
+  "#006f72",
+  "#ae365f",
+  "#005d33",
+  "#302c20",
+
+  "#7d7667",
+  "#953612",
+  "#264a0b",
+  "#6f5000",
+  "#005e6b",
+  "#7c4353",
+  "#004c33",
+  "#251f0d",
+]
+
+[[palette]]
+slug = "usami-renko"
+subject = "touhou-project/usami-renko"
+
+[palette.colors]
+background = "#161818"
+foreground = "#e2e2e2"
+cursor = "#d1d2d2"
+selection_background = "#3f1e1e"
+ansi = [
+  "#222424",
+  "#e57566",
+  "#94d180",
+  "#dbb848",
+  "#6b98d8",
+  "#e994db",
+  "#58babe",
+  "#d4d4d4",
+
+  "#767777",
+  "#ff9b8d",
+  "#afed99",
+  "#ffda66",
+  "#81adef",
+  "#ffbdf1",
+  "#76d5d9",
+  "#eeeeee",
+]
+
+[palette.colors.light]
+background = "#f9f9f9"
+foreground = "#1e2020"
+cursor = "#707272"
+selection_background = "#ffcbc9"
+ansi = [
+  "#f3f4f4",
+  "#b3372b",
+  "#255b19",
+  "#805d00",
+  "#3464a1",
+  "#9c3c94",
+  "#005a5c",
+  "#2a2c2d",
+
+  "#757777",
+  "#953429",
+  "#164d0b",
+  "#6e4f00",
+  "#235692",
+  "#803a78",
+  "#004a4d",
+  "#1e2020",
+]
+
+[[palette]]
+slug = "pyonta"
+subject = "touhou-project/pyonta"
+
+[palette.colors]
+background = "#1d170c"
+foreground = "#f3e0c5"
+cursor = "#f8cb82"
+selection_background = "#403000"
+ansi = [
+  "#2a2318",
+  "#ef703d",
+  "#aece35",
+  "#f0b112",
+  "#00a7a9",
+  "#fc90ac",
+  "#4dc083",
+  "#e0d2c1",
+
+  "#807567",
+  "#ff9d79",
+  "#c5eb5c",
+  "#ffd88a",
+  "#39bdbb",
+  "#fec2cf",
+  "#77da9c",
+  "#ffebd1",
+]
+
+[palette.colors.light]
+background = "#fff8f3"
+foreground = "#281e0d"
+cursor = "#926b23"
+selection_background = "#eed59c"
+ansi = [
+  "#fff2e2",
+  "#ac400e",
+  "#335917",
+  "#815d00",
+  "#006f70",
+  "#ad375e",
+  "#005c37",
+  "#332b20",
+
+  "#807567",
+  "#93370f",
+  "#294a10",
+  "#6d5000",
+  "#005f5e",
+  "#7d4353",
+  "#004d2a",
+  "#281e0d",
+]
+
+[[palette]]
+slug = "su-san"
+subject = "touhou-project/su-san"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#ede2c6"
+cursor = "#d2b74d"
+selection_background = "#5e0202"
+ansi = [
+  "#272418",
+  "#f16e41",
+  "#93d25f",
+  "#f6ae31",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0ab",
+  "#dcd4c2",
+
+  "#7c7767",
+  "#efa2a2",
+  "#b7ec8d",
+  "#ffd790",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#72d8c1",
+  "#f8edd1",
+]
+
+[palette.colors.light]
+background = "#fff9ef"
+foreground = "#241f0e"
+cursor = "#877002"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fbf3e0",
+  "#ae3e14",
+  "#2d5b00",
+  "#875a00",
+  "#006d7e",
+  "#b03364",
+  "#005b50",
+  "#302c20",
+
+  "#7c7767",
+  "#893d40",
+  "#234c00",
+  "#6f4f00",
+  "#005e6b",
+  "#7d4257",
+  "#004b40",
+  "#241f0e",
+]
