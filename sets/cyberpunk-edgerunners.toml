@@ -161,3 +161,165 @@ ansi = [
   "#204565",
   "#12231f",
 ]
+
+[[palette]]
+slug = "talia-yang"
+subject = "cyberpunk-edgerunners/talia-yang"
+
+[palette.colors]
+background = "#201514"
+foreground = "#fcdbda"
+cursor = "#ffb4b3"
+selection_background = "#7e2645"
+ansi = [
+  "#2d2120",
+  "#ef6c7d",
+  "#d3c169",
+  "#efae7c",
+  "#978cdb",
+  "#e792ea",
+  "#8ab785",
+  "#e6cfce",
+
+  "#857372",
+  "#fd9aaa",
+  "#f0dd82",
+  "#fcd6b9",
+  "#aca3e6",
+  "#febcff",
+  "#a4d39f",
+  "#ffe9e8",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1b"
+cursor = "#aa5b5c"
+selection_background = "#ffc9d5"
+ansi = [
+  "#fff0ef",
+  "#b92b48",
+  "#395823",
+  "#8d5627",
+  "#6353be",
+  "#9b37a6",
+  "#1d5b3d",
+  "#362928",
+
+  "#857372",
+  "#953048",
+  "#2f491c",
+  "#6f4e30",
+  "#54489e",
+  "#803689",
+  "#014d35",
+  "#2d1b1b",
+]
+
+[[palette]]
+slug = "roman-carax"
+subject = "cyberpunk-edgerunners/roman-carax"
+
+[palette.colors]
+background = "#201514"
+foreground = "#fcdbd9"
+cursor = "#da5556"
+selection_background = "#1d4266"
+ansi = [
+  "#2d2120",
+  "#f4686d",
+  "#cac54d",
+  "#ffa769",
+  "#669db9",
+  "#ff88d3",
+  "#7abb73",
+  "#e6cfce",
+
+  "#857372",
+  "#ff9a96",
+  "#e6e170",
+  "#ffd5b6",
+  "#75b3f6",
+  "#ffbfe3",
+  "#94d9b6",
+  "#ffe9e7",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1a"
+cursor = "#b0363a"
+selection_background = "#c2d9f9"
+ansi = [
+  "#fff0ef",
+  "#bf2336",
+  "#385820",
+  "#9d4d00",
+  "#306a84",
+  "#b31f8c",
+  "#1e5c20",
+  "#362928",
+
+  "#857372",
+  "#963233",
+  "#2d4919",
+  "#724d2d",
+  "#005893",
+  "#7f3e68",
+  "#004c33",
+  "#2d1b1a",
+]
+
+[[palette]]
+slug = "weak-kingsley"
+subject = "cyberpunk-edgerunners/weak-kingsley"
+
+[palette.colors]
+background = "#101917"
+foreground = "#d4e7e0"
+cursor = "#23cbb2"
+selection_background = "#3e3846"
+ansi = [
+  "#1c2623",
+  "#f46a5a",
+  "#43da87",
+  "#cdbb6f",
+  "#549dc9",
+  "#b5a7e5",
+  "#70b7b7",
+  "#ccd7d3",
+
+  "#6f7976",
+  "#ff9a78",
+  "#62f8a2",
+  "#f0dd87",
+  "#6fb3dd",
+  "#d4cbfb",
+  "#80d5d3",
+  "#dff2ec",
+]
+
+[palette.colors.light]
+background = "#f1fcf7"
+foreground = "#12231e"
+cursor = "#008170"
+selection_background = "#ded4e6"
+ansi = [
+  "#ecf6f2",
+  "#c0231b",
+  "#005d32",
+  "#7c5f1e",
+  "#0e6a93",
+  "#6857a6",
+  "#005a5a",
+  "#252e2b",
+
+  "#6f7976",
+  "#953510",
+  "#004d2a",
+  "#6e5006",
+  "#005b7f",
+  "#564d86",
+  "#004b4a",
+  "#12231f",
+]
