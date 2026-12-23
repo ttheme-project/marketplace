@@ -431,3 +431,57 @@ ansi = [
   "#004765",
   "#261c28",
 ]
+
+[[palette]]
+slug = "silica"
+subject = "sword-art-online/silica"
+
+[palette.colors]
+background = "#1e160d"
+foreground = "#f5dfc6"
+cursor = "#c39454"
+selection_background = "#8f0d1c"
+ansi = [
+  "#2b2218",
+  "#f26a73",
+  "#b9cb27",
+  "#d8b866",
+  "#b280e8",
+  "#ff8cb9",
+  "#72b5c6",
+  "#e1d2c2",
+
+  "#817567",
+  "#fa9e80",
+  "#d4e845",
+  "#ffd794",
+  "#9f9dec",
+  "#ffc1d3",
+  "#49dadb",
+  "#ffebd5",
+]
+
+[palette.colors.light]
+background = "#fff8f4"
+foreground = "#291e0e"
+cursor = "#8f662b"
+selection_background = "#ffcbc8"
+ansi = [
+  "#fff1e5",
+  "#bc263c",
+  "#35591b",
+  "#7d5e16",
+  "#843acf",
+  "#b12f6d",
+  "#005867",
+  "#332b20",
+
+  "#817567",
+  "#91391a",
+  "#2b4a15",
+  "#704f00",
+  "#4a46b0",
+  "#7e4257",
+  "#004a4b",
+  "#291d0e",
+]
