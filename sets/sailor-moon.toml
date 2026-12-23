@@ -539,3 +539,57 @@ ansi = [
   "#004b41",
   "#16221a",
 ]
+
+[[palette]]
+slug = "luna"
+subject = "sailor-moon/luna"
+
+[palette.colors]
+background = "#211513"
+foreground = "#fddbd5"
+cursor = "#fc7a65"
+selection_background = "#2c235d"
+ansi = [
+  "#2e211e",
+  "#ea7078",
+  "#c2c672",
+  "#edaf73",
+  "#a488d4",
+  "#f390d2",
+  "#80b97d",
+  "#e6cfcb",
+
+  "#857370",
+  "#ff999f",
+  "#dee295",
+  "#ffd979",
+  "#b7a0e2",
+  "#ffbfe6",
+  "#a1d39b",
+  "#ffe9e5",
+]
+
+[palette.colors.light]
+background = "#fff8f6"
+foreground = "#2d1b18"
+cursor = "#cd3b28"
+selection_background = "#dad2fb"
+ansi = [
+  "#fff0ee",
+  "#b53142",
+  "#395922",
+  "#895825",
+  "#744eb5",
+  "#a8328b",
+  "#0a5d36",
+  "#362927",
+
+  "#857370",
+  "#96303d",
+  "#2e491b",
+  "#6e4f00",
+  "#614499",
+  "#7f3e6b",
+  "#004c34",
+  "#2d1b18",
+]
