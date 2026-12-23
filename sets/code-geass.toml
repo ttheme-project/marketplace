@@ -323,3 +323,57 @@ ansi = [
   "#1e446a",
   "#2a1b23",
 ]
+
+[[palette]]
+slug = "leila-malcal"
+subject = "code-geass/leila-malcal"
+
+[palette.colors]
+background = "#18180e"
+foreground = "#e5e4c9"
+cursor = "#d4d4b3"
+selection_background = "#243075"
+ansi = [
+  "#242419",
+  "#e9734b",
+  "#9bd148",
+  "#e2b54c",
+  "#36a0cc",
+  "#fd8fac",
+  "#7db898",
+  "#d7d5c4",
+
+  "#787869",
+  "#ff9b7b",
+  "#b3ef64",
+  "#ffd5ad",
+  "#00b9ef",
+  "#ffc2cb",
+  "#97d4b2",
+  "#f0efd4",
+]
+
+[palette.colors.light]
+background = "#fcfae8"
+foreground = "#202110"
+cursor = "#737458"
+selection_background = "#d1d5fc"
+ansi = [
+  "#f6f4e2",
+  "#a8431f",
+  "#2f5b0e",
+  "#805d00",
+  "#006b8e",
+  "#af365f",
+  "#1f5a40",
+  "#2c2d21",
+
+  "#787869",
+  "#953614",
+  "#254b08",
+  "#724d24",
+  "#005c79",
+  "#7e434e",
+  "#0a4c33",
+  "#202110",
+]
