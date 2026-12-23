@@ -7127,3 +7127,273 @@ ansi = [
   "#004b40",
   "#241f0e",
 ]
+
+[[palette]]
+slug = "shanghai-doll"
+subject = "touhou-project/shanghai-doll"
+
+[palette.colors]
+background = "#1a180d"
+foreground = "#ece2c6"
+cursor = "#e5d182"
+selection_background = "#353c5b"
+ansi = [
+  "#272418",
+  "#f36781",
+  "#91d261",
+  "#f5ae30",
+  "#00a5bd",
+  "#ff8eb0",
+  "#74b5c6",
+  "#dbd4c2",
+
+  "#7c7767",
+  "#ff9b88",
+  "#b5ec8e",
+  "#ffd78e",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#67d7d8",
+  "#f7edd1",
+]
+
+[palette.colors.light]
+background = "#fff9ee"
+foreground = "#241f0e"
+cursor = "#81722d"
+selection_background = "#cfd5fc"
+ansi = [
+  "#fbf3e0",
+  "#bc244d",
+  "#2a5b00",
+  "#865a00",
+  "#006d7e",
+  "#b03363",
+  "#025867",
+  "#2f2c20",
+
+  "#7c7767",
+  "#953424",
+  "#204c00",
+  "#6f4f00",
+  "#005e6b",
+  "#7e4254",
+  "#004a4b",
+  "#241f0e",
+]
+
+[[palette]]
+slug = "sendai-hakurei-no-miko"
+subject = "touhou-project/sendai-hakurei-no-miko"
+
+[palette.colors]
+background = "#201515"
+foreground = "#fcdbdb"
+cursor = "#d95460"
+selection_background = "#3f465f"
+ansi = [
+  "#2d2021",
+  "#d87c78",
+  "#d1c35c",
+  "#f4ad61",
+  "#8d91cb",
+  "#db9dd0",
+  "#7eba78",
+  "#e6cfcf",
+
+  "#857373",
+  "#f59f9b",
+  "#ecdf80",
+  "#ffd5ae",
+  "#97abdc",
+  "#f9c0ee",
+  "#9cd595",
+  "#ffe9e8",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1b"
+cursor = "#af3543"
+selection_background = "#cfd6f5"
+ansi = [
+  "#fff0f0",
+  "#a74241",
+  "#395922",
+  "#8e5710",
+  "#565ca9",
+  "#8e4b86",
+  "#135c2e",
+  "#362929",
+
+  "#857373",
+  "#8e3938",
+  "#2e491b",
+  "#724d25",
+  "#3a5489",
+  "#7b3f75",
+  "#0f4d20",
+  "#2d1b1b",
+]
+
+[[palette]]
+slug = "tokiko"
+subject = "touhou-project/tokiko"
+
+[palette.colors]
+background = "#1a161e"
+foreground = "#eadff1"
+cursor = "#bca4da"
+selection_background = "#3a417f"
+ansi = [
+  "#26222a",
+  "#ec715f",
+  "#5bd7a1",
+  "#faaa6a",
+  "#8093da",
+  "#c8a4d7",
+  "#61b3eb",
+  "#dad2dd",
+
+  "#7b757f",
+  "#ff9aaa",
+  "#68f6b8",
+  "#fbd6bb",
+  "#99aade",
+  "#eec3f7",
+  "#8aceff",
+  "#f5eafc",
+]
+
+[palette.colors.light]
+background = "#fff7ff"
+foreground = "#231d2a"
+cursor = "#8264aa"
+selection_background = "#d2d4fc"
+ansi = [
+  "#faf1fc",
+  "#b93022",
+  "#005c3e",
+  "#955211",
+  "#405dba",
+  "#7d5292",
+  "#00557d",
+  "#2f2a33",
+
+  "#7b757f",
+  "#962f47",
+  "#004c32",
+  "#6f4e32",
+  "#395292",
+  "#714280",
+  "#004768",
+  "#231d2a",
+]
+
+[[palette]]
+slug = "hourai-doll"
+subject = "touhou-project/hourai-doll"
+
+[palette.colors]
+background = "#19180d"
+foreground = "#e7e3c8"
+cursor = "#dad588"
+selection_background = "#641e34"
+ansi = [
+  "#252419",
+  "#f46876",
+  "#87d469",
+  "#f0b02d",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0b2",
+  "#d8d5c3",
+
+  "#7a7768",
+  "#ff9c7b",
+  "#aeee94",
+  "#ffd881",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#6fd8c7",
+  "#f3efd3",
+]
+
+[palette.colors.light]
+background = "#fefae7"
+foreground = "#21200f"
+cursor = "#787432"
+selection_background = "#ffc9d4"
+ansi = [
+  "#f8f4e1",
+  "#be2340",
+  "#185d00",
+  "#835c00",
+  "#006d7e",
+  "#b03363",
+  "#005a53",
+  "#2e2d21",
+
+  "#7a7768",
+  "#943613",
+  "#144d04",
+  "#6e5000",
+  "#005e6b",
+  "#7e4254",
+  "#004b43",
+  "#21200f",
+]
+
+[[palette]]
+slug = "jacket-girl"
+subject = "touhou-project/jacket-girl"
+
+[palette.colors]
+background = "#1f160d"
+foreground = "#e9e1de"
+cursor = "#cb955b"
+selection_background = "#742d22"
+ansi = [
+  "#2b2218",
+  "#dc7c58",
+  "#bfca1d",
+  "#f5ae2e",
+  "#b282d9",
+  "#fc8ebc",
+  "#72bc77",
+  "#e3d1c3",
+
+  "#837568",
+  "#f0a489",
+  "#dae63f",
+  "#ffd796",
+  "#bc9ee4",
+  "#ffc1d6",
+  "#8fd791",
+  "#ffead9",
+]
+
+[palette.colors.light]
+background = "#fff8f4"
+foreground = "#221f1d"
+cursor = "#956631"
+selection_background = "#ffcbc2"
+ansi = [
+  "#fff1e7",
+  "#9e4b2b",
+  "#36591d",
+  "#865b00",
+  "#8444b9",
+  "#af3271",
+  "#0e5d24",
+  "#342a20",
+
+  "#837568",
+  "#884024",
+  "#2c4a16",
+  "#714e00",
+  "#67419b",
+  "#7e415a",
+  "#004e19",
+  "#2a1d0f",
+]
