@@ -593,3 +593,165 @@ ansi = [
   "#004c3e",
   "#261f0d",
 ]
+
+[[palette]]
+slug = "kamishiro-nagisa"
+subject = "persona-5/kamishiro-nagisa"
+
+[palette.colors]
+background = "#201515"
+foreground = "#fcdbda"
+cursor = "#d05c63"
+selection_background = "#75303b"
+ansi = [
+  "#2d2121",
+  "#e5756b",
+  "#c5c65d",
+  "#f3ac76",
+  "#7698c3",
+  "#e892ed",
+  "#7fbb78",
+  "#e6cfcf",
+
+  "#857373",
+  "#f4a098",
+  "#e2e376",
+  "#ffd697",
+  "#9da9e2",
+  "#fdbcff",
+  "#99d792",
+  "#ffe9e8",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1b"
+cursor = "#a73d46"
+selection_background = "#ffcacf"
+ansi = [
+  "#fff0f0",
+  "#b33731",
+  "#37591f",
+  "#905521",
+  "#43658e",
+  "#9d34aa",
+  "#0d5d2f",
+  "#362929",
+
+  "#857373",
+  "#8d3b35",
+  "#2d4a18",
+  "#724e02",
+  "#3e5098",
+  "#7f3789",
+  "#0e4d1a",
+  "#2d1b1b",
+]
+
+[[palette]]
+slug = "arai-motoha"
+subject = "persona-5/arai-motoha"
+
+[palette.colors]
+background = "#1c170c"
+foreground = "#f0e1c5"
+cursor = "#ffc301"
+selection_background = "#760000"
+ansi = [
+  "#292318",
+  "#f46b57",
+  "#c1c84f",
+  "#e0b56a",
+  "#6292ff",
+  "#fd8fb2",
+  "#52bda2",
+  "#ded3c1",
+
+  "#7f7667",
+  "#ff9d75",
+  "#dde468",
+  "#ffd796",
+  "#5caff0",
+  "#ffc1d2",
+  "#70d9bd",
+  "#fcecd0",
+]
+
+[palette.colors.light]
+background = "#fff8f2"
+foreground = "#261f0d"
+cursor = "#906d00"
+selection_background = "#ffcbc3"
+ansi = [
+  "#fef2e0",
+  "#bf2516",
+  "#36591d",
+  "#7f5d1b",
+  "#005bd8",
+  "#af3465",
+  "#005b4a",
+  "#312b1f",
+
+  "#7f7667",
+  "#933708",
+  "#2c4917",
+  "#714e00",
+  "#005989",
+  "#7e4256",
+  "#004c3d",
+  "#261f0d",
+]
+
+[[palette]]
+slug = "maruki-takuto"
+subject = "persona-5/maruki-takuto"
+
+[palette.colors]
+background = "#10191b"
+foreground = "#d4e6e9"
+cursor = "#7c9499"
+selection_background = "#443d32"
+ansi = [
+  "#1c2527",
+  "#f2639a",
+  "#abcb90",
+  "#e8b172",
+  "#5c99dd",
+  "#c9a3d7",
+  "#70b7b7",
+  "#cdd6d8",
+
+  "#6f797b",
+  "#ff98bb",
+  "#bbea9d",
+  "#ffd76a",
+  "#66afff",
+  "#f6c1f0",
+  "#8ed1de",
+  "#dff1f5",
+]
+
+[palette.colors.light]
+background = "#f2fbfd"
+foreground = "#122225"
+cursor = "#556c71"
+selection_background = "#e1d6c6"
+ansi = [
+  "#ecf5f7",
+  "#b72768",
+  "#3c5728",
+  "#855a24",
+  "#1e66a6",
+  "#7e5193",
+  "#005a5a",
+  "#252e2f",
+
+  "#6f797b",
+  "#972a59",
+  "#254b10",
+  "#6e5000",
+  "#005796",
+  "#784077",
+  "#004953",
+  "#122225",
+]
