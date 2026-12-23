@@ -269,3 +269,111 @@ ansi = [
   "#004c2c",
   "#2c1c11",
 ]
+
+[[palette]]
+slug = "ushiromiya-ange"
+subject = "umineko/ushiromiya-ange"
+
+[palette.colors]
+background = "#201514"
+foreground = "#dbe4eb"
+cursor = "#c66a69"
+selection_background = "#7c2c28"
+ansi = [
+  "#2d2120",
+  "#f4687a",
+  "#cdc536",
+  "#f7ad37",
+  "#689cbb",
+  "#bea4ea",
+  "#74bc6c",
+  "#e6cfce",
+
+  "#857372",
+  "#ff99a3",
+  "#eae151",
+  "#ffd6a3",
+  "#76b1fe",
+  "#f5c0ff",
+  "#8ed986",
+  "#ffe9e8",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#182126"
+cursor = "#9d4a4a"
+selection_background = "#ffcbc6"
+ansi = [
+  "#fff0ef",
+  "#be2344",
+  "#385921",
+  "#895900",
+  "#336986",
+  "#7251ac",
+  "#145d19",
+  "#362928",
+
+  "#857372",
+  "#973041",
+  "#2e491a",
+  "#724e17",
+  "#00569b",
+  "#773c89",
+  "#004e0e",
+  "#2d1b1a",
+]
+
+[[palette]]
+slug = "furudo-erika"
+subject = "umineko/furudo-erika"
+
+[palette.colors]
+background = "#16171f"
+foreground = "#e3e3d4"
+cursor = "#95a9fd"
+selection_background = "#7a2c3a"
+ansi = [
+  "#22232b",
+  "#f1659a",
+  "#55d79f",
+  "#f7ad73",
+  "#4797f9",
+  "#f196b0",
+  "#6cb5cc",
+  "#d4d3de",
+
+  "#767680",
+  "#ff99bb",
+  "#74f4ba",
+  "#fad7bd",
+  "#8cace6",
+  "#f8c1e2",
+  "#88d1e8",
+  "#ecedfe",
+]
+
+[palette.colors.light]
+background = "#fbf8ff"
+foreground = "#1f2017"
+cursor = "#4a69dc"
+selection_background = "#ffcacf"
+ansi = [
+  "#f4f2fd",
+  "#b62967",
+  "#005c3e",
+  "#935318",
+  "#0063b9",
+  "#a44163",
+  "#00586a",
+  "#2a2c34",
+
+  "#767680",
+  "#972b59",
+  "#004c33",
+  "#6e4e34",
+  "#30558d",
+  "#7a4268",
+  "#004958",
+  "#1c1f2b",
+]
