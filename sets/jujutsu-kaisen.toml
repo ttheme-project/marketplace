@@ -593,3 +593,57 @@ ansi = [
   "#00485e",
   "#281c26",
 ]
+
+[[palette]]
+slug = "orimoto-rika"
+subject = "jujutsu-kaisen/orimoto-rika"
+
+[palette.colors]
+background = "#201515"
+foreground = "#fcdbdc"
+cursor = "#cf5c6a"
+selection_background = "#293170"
+ansi = [
+  "#2d2021",
+  "#e5756e",
+  "#c5c65d",
+  "#f4ad76",
+  "#9c8adb",
+  "#e692ee",
+  "#7cafe9",
+  "#e5cfd0",
+
+  "#857373",
+  "#f4a099",
+  "#e2e376",
+  "#fdd5b9",
+  "#afa4de",
+  "#fbbdff",
+  "#9ecaff",
+  "#ffe9e9",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b1c"
+cursor = "#a73d4c"
+selection_background = "#d2d4fc"
+ansi = [
+  "#fff0f0",
+  "#b33734",
+  "#37591f",
+  "#91541e",
+  "#6a50be",
+  "#9c33ae",
+  "#135387",
+  "#362929",
+
+  "#857373",
+  "#8d3b36",
+  "#2d4a18",
+  "#714d31",
+  "#574a93",
+  "#7d3889",
+  "#004475",
+  "#2d1b1c",
+]
