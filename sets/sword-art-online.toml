@@ -485,3 +485,327 @@ ansi = [
   "#004a4b",
   "#291d0e",
 ]
+
+[[palette]]
+slug = "llenn"
+subject = "sword-art-online/llenn"
+
+[palette.colors]
+background = "#1f1519"
+foreground = "#f8dbe4"
+cursor = "#ffaacf"
+selection_background = "#7a294b"
+ansi = [
+  "#2c2125",
+  "#e3747c",
+  "#d1c427",
+  "#f4ac76",
+  "#7d91e4",
+  "#fd8eb7",
+  "#4eb3f8",
+  "#e3d0d5",
+
+  "#827378",
+  "#fa9ca1",
+  "#e9e161",
+  "#fcd6ba",
+  "#96a8ee",
+  "#febeeb",
+  "#8ecdff",
+  "#ffe8ef",
+]
+
+[palette.colors.light]
+background = "#fff8f8"
+foreground = "#2b1b21"
+cursor = "#b05281"
+selection_background = "#ffc9d9"
+ansi = [
+  "#fff0f4",
+  "#af3947",
+  "#385821",
+  "#92541e",
+  "#395acd",
+  "#af326b",
+  "#005580",
+  "#34292d",
+
+  "#827378",
+  "#92353f",
+  "#2e491a",
+  "#6f4d31",
+  "#314eaa",
+  "#7f3d72",
+  "#00466a",
+  "#2b1b22",
+]
+
+[[palette]]
+slug = "mito"
+subject = "sword-art-online/mito"
+
+[palette.colors]
+background = "#19161e"
+foreground = "#e9dff1"
+cursor = "#aa95cc"
+selection_background = "#643564"
+ansi = [
+  "#26222a",
+  "#ef679b",
+  "#59d7a0",
+  "#efaf7e",
+  "#7692ed",
+  "#db95ff",
+  "#57b5e8",
+  "#d9d2dd",
+
+  "#7a757f",
+  "#fc98b9",
+  "#8ff0c1",
+  "#fbd6bb",
+  "#9da8e6",
+  "#e4c6ff",
+  "#97ceec",
+  "#f4eafd",
+]
+
+[palette.colors.light]
+background = "#fef7ff"
+foreground = "#221d2a"
+cursor = "#7c62aa"
+selection_background = "#f3cbed"
+ansi = [
+  "#f9f1fc",
+  "#b52b68",
+  "#005c3e",
+  "#8d5627",
+  "#2d5ad1",
+  "#9331c6",
+  "#005678",
+  "#2e2b33",
+
+  "#7a757f",
+  "#962c59",
+  "#004c33",
+  "#6f4e32",
+  "#3e4e9e",
+  "#6a4487",
+  "#004860",
+  "#221d2a",
+]
+
+[[palette]]
+slug = "yuna"
+subject = "sword-art-online/yuna"
+
+[palette.colors]
+background = "#201517"
+foreground = "#fadbdf"
+cursor = "#f46b8d"
+selection_background = "#3d3b40"
+ansi = [
+  "#2d2123",
+  "#f46876",
+  "#d5c43f",
+  "#ffa766",
+  "#988fc5",
+  "#e994dc",
+  "#6db1ef",
+  "#e5cfd2",
+
+  "#847375",
+  "#ff9a9d",
+  "#ecdf81",
+  "#ffd5b7",
+  "#a4a5ec",
+  "#ffbdf2",
+  "#96ceeb",
+  "#ffe9eb",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2c1b1e"
+cursor = "#cc275f"
+selection_background = "#dad6dc"
+ansi = [
+  "#fff0f1",
+  "#be2340",
+  "#395922",
+  "#9c4e00",
+  "#6559a0",
+  "#9c3d95",
+  "#005485",
+  "#36292b",
+
+  "#847375",
+  "#96313a",
+  "#2e491b",
+  "#724c2e",
+  "#484aa6",
+  "#803a79",
+  "#00485f",
+  "#2c1b1e",
+]
+
+[[palette]]
+slug = "argo-the-rat"
+subject = "sword-art-online/argo-the-rat"
+
+[palette.colors]
+background = "#1a180d"
+foreground = "#eae3c6"
+cursor = "#e2d37c"
+selection_background = "#59422b"
+ansi = [
+  "#262418",
+  "#f06d40",
+  "#8dd364",
+  "#f3af2f",
+  "#00a5bd",
+  "#ff8eb0",
+  "#00c0af",
+  "#dad4c2",
+
+  "#7b7768",
+  "#ff9c7b",
+  "#b2ed90",
+  "#ffd889",
+  "#4fb9cd",
+  "#ffc1d0",
+  "#70d8c4",
+  "#f6eed1",
+]
+
+[palette.colors.light]
+background = "#fff9ea"
+foreground = "#23200e"
+cursor = "#7e7327"
+selection_background = "#f3d1b2"
+ansi = [
+  "#faf3e1",
+  "#ae3e13",
+  "#255c00",
+  "#855b00",
+  "#006d7e",
+  "#b03363",
+  "#005b52",
+  "#2f2c20",
+
+  "#7b7768",
+  "#943613",
+  "#1b4c00",
+  "#6d5000",
+  "#005e6b",
+  "#7e4254",
+  "#004b41",
+  "#23200e",
+]
+
+[[palette]]
+slug = "fukaziroh"
+subject = "sword-art-online/fukaziroh"
+
+[palette.colors]
+background = "#1c170c"
+foreground = "#f1e1c5"
+cursor = "#f1cd81"
+selection_background = "#424434"
+ansi = [
+  "#292318",
+  "#f06e41",
+  "#b5c986",
+  "#e3b600",
+  "#00a6af",
+  "#fd90ac",
+  "#3dbf9c",
+  "#ded3c1",
+
+  "#7f7667",
+  "#ff9c7b",
+  "#caea4f",
+  "#ffd969",
+  "#00bec7",
+  "#fec2cf",
+  "#5fdbb7",
+  "#fcecd0",
+]
+
+[palette.colors.light]
+background = "#fff8f2"
+foreground = "#261f0d"
+cursor = "#8a6e2c"
+selection_background = "#d8d9c3"
+ansi = [
+  "#fef2e0",
+  "#ae3e14",
+  "#3c5828",
+  "#805d00",
+  "#006e75",
+  "#ae375e",
+  "#005b47",
+  "#312b1f",
+
+  "#7f7667",
+  "#943613",
+  "#2a4a12",
+  "#6e4f00",
+  "#005f63",
+  "#7d4353",
+  "#004c3b",
+  "#271f0d",
+]
+
+[[palette]]
+slug = "pitohui"
+subject = "sword-art-online/pitohui"
+
+[palette.colors]
+background = "#16171f"
+foreground = "#e1e1f3"
+cursor = "#777eb0"
+selection_background = "#444556"
+ansi = [
+  "#22232b",
+  "#e1776c",
+  "#87d0ac",
+  "#efaf7e",
+  "#7c97c4",
+  "#bea4ee",
+  "#77b4ca",
+  "#d5d3de",
+
+  "#767680",
+  "#ff9baf",
+  "#70f5ba",
+  "#fad7bd",
+  "#89abf0",
+  "#ddc8ff",
+  "#7ad2ef",
+  "#edecfe",
+]
+
+[palette.colors.light]
+background = "#fbf8ff"
+foreground = "#1d1f2c"
+cursor = "#545d98"
+selection_background = "#d6d5eb"
+ansi = [
+  "#f4f2fd",
+  "#af3b33",
+  "#065c3f",
+  "#8d5627",
+  "#49648e",
+  "#7250b1",
+  "#0c576b",
+  "#2b2b34",
+
+  "#767680",
+  "#952f4c",
+  "#004c33",
+  "#6e4e34",
+  "#25539c",
+  "#60488a",
+  "#004959",
+  "#1d1f2b",
+]
