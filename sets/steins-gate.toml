@@ -323,3 +323,165 @@ ansi = [
   "#004b43",
   "#192216",
 ]
+
+[[palette]]
+slug = "urushibara-luka"
+subject = "steins-gate/urushibara-luka"
+
+[palette.colors]
+background = "#1b1711"
+foreground = "#ebe1d7"
+cursor = "#9c948b"
+selection_background = "#862020"
+ansi = [
+  "#28231d",
+  "#e57566",
+  "#94d180",
+  "#dbb848",
+  "#6b98d8",
+  "#e994db",
+  "#58babe",
+  "#dcd3c9",
+
+  "#7d766d",
+  "#ff9b8d",
+  "#afed99",
+  "#ffda66",
+  "#81adef",
+  "#ffbdf1",
+  "#76d5d9",
+  "#f6ece2",
+]
+
+[palette.colors.light]
+background = "#fff8f3"
+foreground = "#231f19"
+cursor = "#716a62"
+selection_background = "#ffcbc6"
+ansi = [
+  "#fcf2e7",
+  "#b3372b",
+  "#255b19",
+  "#805d00",
+  "#3464a1",
+  "#9c3c94",
+  "#005a5c",
+  "#302b25",
+
+  "#7d766d",
+  "#953429",
+  "#164d0b",
+  "#6e4f00",
+  "#235692",
+  "#803a78",
+  "#004a4d",
+  "#231f19",
+]
+
+[[palette]]
+slug = "kiryuu-moeka"
+subject = "steins-gate/kiryuu-moeka"
+
+[palette.colors]
+background = "#1e160d"
+foreground = "#f5dfc6"
+cursor = "#e2b26e"
+selection_background = "#2d3d3a"
+ansi = [
+  "#2a2218",
+  "#f26d40",
+  "#a6cf4a",
+  "#dcb900",
+  "#b180e6",
+  "#fc8fac",
+  "#52be8d",
+  "#e1d2c2",
+
+  "#817567",
+  "#ff9c7b",
+  "#bfec5f",
+  "#ffdb3f",
+  "#c896ff",
+  "#fdc2cf",
+  "#70dba4",
+  "#ffebd4",
+]
+
+[palette.colors.light]
+background = "#fff8f4"
+foreground = "#291e0e"
+cursor = "#926b2e"
+selection_background = "#c9dbd7"
+ansi = [
+  "#fff1e4",
+  "#af3d13",
+  "#315a13",
+  "#805d00",
+  "#833ccd",
+  "#ae365f",
+  "#005c3d",
+  "#332b20",
+
+  "#817567",
+  "#943613",
+  "#284b0e",
+  "#6e5000",
+  "#7429bf",
+  "#7c4353",
+  "#004d30",
+  "#291e0e",
+]
+
+[[palette]]
+slug = "hashida-itaru"
+subject = "steins-gate/hashida-itaru"
+
+[palette.colors]
+background = "#1d170c"
+foreground = "#f3e0c5"
+cursor = "#ecb23d"
+selection_background = "#253b3a"
+ansi = [
+  "#292318",
+  "#f16e40",
+  "#9fd050",
+  "#d8bb00",
+  "#00a7ab",
+  "#fc90ac",
+  "#4dbf91",
+  "#e0d3c1",
+
+  "#807667",
+  "#ff9c7c",
+  "#baed69",
+  "#fddc18",
+  "#00bec3",
+  "#fdc2cf",
+  "#6bdbab",
+  "#feebd0",
+]
+
+[palette.colors.light]
+background = "#fff8f3"
+foreground = "#281e0d"
+cursor = "#956a00"
+selection_background = "#c3dcda"
+ansi = [
+  "#fff2e1",
+  "#ae3e12",
+  "#305b0f",
+  "#815e00",
+  "#006f71",
+  "#ad375e",
+  "#005c40",
+  "#322b20",
+
+  "#807667",
+  "#943614",
+  "#264b0a",
+  "#6e4f00",
+  "#005f61",
+  "#7c4353",
+  "#004c34",
+  "#281e0d",
+]
