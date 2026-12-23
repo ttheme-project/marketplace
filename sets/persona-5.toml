@@ -485,3 +485,111 @@ ansi = [
   "#004d2c",
   "#291d0e",
 ]
+
+[[palette]]
+slug = "yoshizawa-kasumi"
+subject = "persona-5/yoshizawa-kasumi"
+
+[palette.colors]
+background = "#201513"
+foreground = "#fddbd7"
+cursor = "#da564e"
+selection_background = "#871c25"
+ansi = [
+  "#2d211f",
+  "#f46870",
+  "#d0c517",
+  "#faaa5c",
+  "#b47dee",
+  "#ff87dc",
+  "#76bc68",
+  "#e6cfcd",
+
+  "#857371",
+  "#ff999f",
+  "#e9e255",
+  "#ffd5af",
+  "#c19af2",
+  "#ffbfe6",
+  "#97d785",
+  "#ffe9e6",
+]
+
+[palette.colors.light]
+background = "#fff8f7"
+foreground = "#2d1b19"
+cursor = "#af3732"
+selection_background = "#ffcbc9"
+ansi = [
+  "#fff0ef",
+  "#bf2339",
+  "#385921",
+  "#925408",
+  "#8733d9",
+  "#b41797",
+  "#185d14",
+  "#362927",
+
+  "#857371",
+  "#96303d",
+  "#2e491a",
+  "#724d26",
+  "#6d37ae",
+  "#7f3e6b",
+  "#114d0b",
+  "#2d1b19",
+]
+
+[[palette]]
+slug = "kawakami-sadayo"
+subject = "persona-5/kawakami-sadayo"
+
+[palette.colors]
+background = "#1c170c"
+foreground = "#efe1c5"
+cursor = "#d6a818"
+selection_background = "#342420"
+ansi = [
+  "#282318",
+  "#ea743e",
+  "#bfc850",
+  "#e0b56a",
+  "#7699c2",
+  "#fd8fb0",
+  "#51bda3",
+  "#ded3c1",
+
+  "#7e7667",
+  "#ff9d73",
+  "#dbe569",
+  "#ffd794",
+  "#45b4e8",
+  "#ffc1d1",
+  "#6fd9be",
+  "#fbecd0",
+]
+
+[palette.colors.light]
+background = "#fff8f1"
+foreground = "#261f0d"
+cursor = "#8e6e00"
+selection_background = "#edd1cb"
+ansi = [
+  "#fdf2e0",
+  "#a8440f",
+  "#36591d",
+  "#7f5d1b",
+  "#42668c",
+  "#af3563",
+  "#005b4b",
+  "#312c1f",
+
+  "#7e7667",
+  "#933704",
+  "#2c4a16",
+  "#704f00",
+  "#005b7c",
+  "#7e4255",
+  "#004c3e",
+  "#261f0d",
+]
