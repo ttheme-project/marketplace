@@ -323,3 +323,219 @@ ansi = [
   "#00466a",
   "#241d29",
 ]
+
+[[palette]]
+slug = "sailor-chibi-moon"
+subject = "sailor-moon/sailor-chibi-moon"
+
+[palette.colors]
+background = "#1f1519"
+foreground = "#f8dbe4"
+cursor = "#ffc0d9"
+selection_background = "#563345"
+ansi = [
+  "#2c2125",
+  "#f46c4d",
+  "#cbc376",
+  "#f0ad7c",
+  "#9b8ec6",
+  "#dd99df",
+  "#81b1d4",
+  "#e3d0d5",
+
+  "#837378",
+  "#ff9ba4",
+  "#e7df8f",
+  "#ffd598",
+  "#b0a3dd",
+  "#febbff",
+  "#9cccf0",
+  "#ffe8ef",
+]
+
+[palette.colors.light]
+background = "#fff8f8"
+foreground = "#2b1b21"
+cursor = "#a15d7b"
+selection_background = "#fcc9e0"
+ansi = [
+  "#fff0f3",
+  "#b63416",
+  "#3c5728",
+  "#8f5526",
+  "#6858a1",
+  "#92449a",
+  "#205574",
+  "#34292d",
+
+  "#827378",
+  "#953141",
+  "#2e491b",
+  "#724e06",
+  "#594992",
+  "#803589",
+  "#0b4765",
+  "#2b1b22",
+]
+
+[[palette]]
+slug = "sailor-saturn"
+subject = "sailor-moon/sailor-saturn"
+
+[palette.colors]
+background = "#18171e"
+foreground = "#e1e2e5"
+cursor = "#8479b5"
+selection_background = "#4a2418"
+ansi = [
+  "#24232b",
+  "#f0669b",
+  "#51d89f",
+  "#dbb934",
+  "#788eff",
+  "#c3a3e6",
+  "#71b3d9",
+  "#d7d2de",
+
+  "#79757f",
+  "#ff98ba",
+  "#5df7b6",
+  "#f6d9b4",
+  "#92a6ff",
+  "#ecc3ff",
+  "#8ccff6",
+  "#f1ebfe",
+]
+
+[palette.colors.light]
+background = "#fdf8ff"
+foreground = "#1d2022"
+cursor = "#64579f"
+selection_background = "#ffccbd"
+ansi = [
+  "#f7f1fd",
+  "#b52a68",
+  "#005c3e",
+  "#805d00",
+  "#254ef5",
+  "#7850a6",
+  "#005676",
+  "#2d2b33",
+
+  "#79757f",
+  "#972b58",
+  "#004c32",
+  "#6a502a",
+  "#2448c3",
+  "#6f4189",
+  "#004762",
+  "#201e2b",
+]
+
+[[palette]]
+slug = "sailor-uranus"
+subject = "sailor-moon/sailor-uranus"
+
+[palette.colors]
+background = "#1b170c"
+foreground = "#eee1c5"
+cursor = "#f3ce5d"
+selection_background = "#132847"
+ansi = [
+  "#282318",
+  "#f16d40",
+  "#a3cf60",
+  "#eab333",
+  "#459aea",
+  "#ff8faa",
+  "#55be8b",
+  "#ddd3c1",
+
+  "#7d7667",
+  "#ff9c7c",
+  "#c3ea89",
+  "#e6e345",
+  "#4fb4e0",
+  "#ffc2cd",
+  "#8cd6a9",
+  "#faedd0",
+]
+
+[palette.colors.light]
+background = "#fff8f0"
+foreground = "#251f0d"
+cursor = "#8b6f00"
+selection_background = "#c7d8fb"
+ansi = [
+  "#fdf3e0",
+  "#af3d13",
+  "#2f5b0e",
+  "#805d00",
+  "#0066ab",
+  "#b0355c",
+  "#005c3b",
+  "#302c20",
+
+  "#7d7667",
+  "#943614",
+  "#264b09",
+  "#6e4f00",
+  "#005c79",
+  "#7e4350",
+  "#004d2e",
+  "#251f0d",
+]
+
+[[palette]]
+slug = "sailor-neptune"
+subject = "sailor-moon/sailor-neptune"
+
+[palette.colors]
+background = "#121914"
+foreground = "#d7e7d8"
+cursor = "#34c37b"
+selection_background = "#233448"
+ansi = [
+  "#1e2620",
+  "#e8724a",
+  "#6ed68f",
+  "#cfbe15",
+  "#4e9eca",
+  "#b6a3f8",
+  "#73b8a9",
+  "#ced7cd",
+
+  "#717971",
+  "#ff9c7b",
+  "#7ff58f",
+  "#ffd887",
+  "#44b6ef",
+  "#d4cbfb",
+  "#8ed4c4",
+  "#e2f2e3",
+]
+
+[palette.colors.light]
+background = "#f3fcf2"
+foreground = "#152319"
+cursor = "#00834d"
+selection_background = "#c7d9f2"
+ansi = [
+  "#edf6ec",
+  "#a9431f",
+  "#005d2f",
+  "#805d00",
+  "#006a93",
+  "#6a4fc1",
+  "#075b4e",
+  "#262e28",
+
+  "#717971",
+  "#943613",
+  "#004e1b",
+  "#6d5000",
+  "#005b7e",
+  "#564d86",
+  "#004b41",
+  "#16221a",
+]
