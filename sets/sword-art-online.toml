@@ -30,28 +30,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fbf8ff"
-foreground = "#1d1f2c"
-cursor = "#5562ae"
-selection_background = "#d7d6de"
+background = "#f8f9ff"
+foreground = "#1f1e2b"
+cursor = "#5a61ab"
+selection_background = "#d5d6de"
 ansi = [
-  "#f4f2fd",
-  "#a83c67",
-  "#215a43",
-  "#8e5626",
-  "#48648e",
-  "#6a589d",
-  "#10576c",
-  "#2b2c34",
+  "#f2f3fc",
+  "#a73c66",
+  "#205a41",
+  "#905523",
+  "#446496",
+  "#67599b",
+  "#19566c",
+  "#2a2b32",
 
-  "#767680",
-  "#8e3559",
-  "#004c34",
-  "#6e4e34",
-  "#375585",
-  "#5b4b88",
-  "#00485c",
-  "#1d1f2b",
+  "#75777e",
+  "#933058",
+  "#004d32",
+  "#724c2e",
+  "#34548f",
+  "#584c87",
+  "#00485e",
+  "#1c1e2d",
 ]
 
 [[palette]]
@@ -84,28 +84,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fff8f5"
-foreground = "#1e1f23"
-cursor = "#9a6735"
-selection_background = "#e0d5cc"
+background = "#fff9f3"
+foreground = "#201f23"
+cursor = "#9d652b"
+selection_background = "#ddd6cd"
 ansi = [
-  "#fff1e8",
-  "#bd2920",
-  "#3c5828",
-  "#8f551b",
-  "#72559a",
-  "#9e475b",
-  "#1c5b41",
-  "#352a21",
+  "#fff1e6",
+  "#bc2a22",
+  "#37581f",
+  "#945300",
+  "#735696",
+  "#a3435a",
+  "#1f5b3a",
+  "#352a20",
 
-  "#837469",
-  "#8c3c21",
-  "#2f4a1c",
-  "#724e14",
-  "#65458e",
-  "#7e4252",
-  "#084c34",
-  "#2b1d0f",
+  "#827569",
+  "#923819",
+  "#2c4916",
+  "#754c01",
+  "#67458a",
+  "#834051",
+  "#004d30",
+  "#2a1d12",
 ]
 
 [[palette]]
@@ -138,28 +138,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#f2fcf5"
-foreground = "#13231c"
-cursor = "#3f7d67"
-selection_background = "#ead2cd"
+background = "#f0fcf7"
+foreground = "#15231b"
+cursor = "#3d7d65"
+selection_background = "#e7d2cf"
 ansi = [
-  "#ecf6ef",
-  "#9e4b2e",
-  "#185c30",
-  "#805d00",
-  "#34688b",
-  "#665a9c",
-  "#015b4e",
+  "#eaf6f1",
+  "#a34727",
+  "#165c2c",
+  "#815e00",
+  "#37678a",
+  "#695a98",
+  "#055b4d",
   "#252e2a",
 
-  "#707974",
-  "#8a3e23",
-  "#1b4b2b",
-  "#6c5010",
-  "#175c73",
-  "#584b8c",
-  "#004b41",
-  "#14231d",
+  "#6f7a75",
+  "#8e3c20",
+  "#1a4b27",
+  "#6d4f00",
+  "#1f5b72",
+  "#5c4b87",
+  "#004b40",
+  "#11231c",
 ]
 
 [[palette]]
@@ -192,28 +192,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#f6fbee"
-foreground = "#192216"
-cursor = "#337c27"
-selection_background = "#b7e1c8"
+background = "#f3fcf0"
+foreground = "#1a2113"
+cursor = "#327c1e"
+selection_background = "#b3e1c9"
 ansi = [
-  "#f0f6e8",
-  "#a84422",
-  "#37582c",
-  "#7c5f1e",
+  "#edf6eb",
+  "#ad3f15",
+  "#365827",
+  "#7e5e10",
   "#006d80",
-  "#66599f",
-  "#005c3d",
-  "#282e25",
+  "#69599b",
+  "#005d3c",
+  "#262e25",
 
-  "#73796e",
-  "#8c3d21",
-  "#274b0d",
-  "#6e4f00",
-  "#025f5f",
-  "#574c8a",
-  "#044c35",
-  "#192216",
+  "#71796f",
+  "#903a1c",
+  "#2a4a00",
+  "#6e5001",
+  "#095e5e",
+  "#5b4b86",
+  "#054d34",
+  "#182316",
 ]
 
 [[palette]]
@@ -246,28 +246,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fff8ef"
-foreground = "#241f0e"
-cursor = "#84712d"
-selection_background = "#ccd6fc"
+background = "#fffae9"
+foreground = "#271f07"
+cursor = "#86701d"
+selection_background = "#c3d9ff"
 ansi = [
-  "#fcf3e0",
-  "#ae3e12",
-  "#36591d",
-  "#805d00",
-  "#255cce",
-  "#714ac3",
-  "#005d30",
-  "#302c20",
+  "#f9f3e3",
+  "#b23a00",
+  "#345a15",
+  "#805d02",
+  "#3558d3",
+  "#744cba",
+  "#005c30",
+  "#302c1f",
 
-  "#7d7767",
-  "#8b3e23",
-  "#2f491c",
-  "#6c5010",
-  "#145987",
-  "#684589",
-  "#004d28",
-  "#251f0d",
+  "#7c7768",
+  "#8f3a1e",
+  "#2b4a12",
+  "#6e5002",
+  "#205886",
+  "#6b4585",
+  "#004d2c",
+  "#241f10",
 ]
 
 [[palette]]
@@ -300,28 +300,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fff7fc"
-foreground = "#251d29"
-cursor = "#765684"
-selection_background = "#ffcbc5"
+background = "#fdf8ff"
+foreground = "#271c28"
+cursor = "#765683"
+selection_background = "#fecbc5"
 ansi = [
-  "#fcf0fb",
-  "#be2626",
-  "#005c3e",
-  "#8d5627",
-  "#5256c4",
-  "#845185",
-  "#145575",
-  "#302a32",
+  "#f9f1fc",
+  "#bd2828",
+  "#005c3d",
+  "#8f5524",
+  "#5a56ba",
+  "#835282",
+  "#1d5474",
+  "#302b32",
 
-  "#7d747e",
-  "#853e50",
-  "#124b36",
-  "#6e4e34",
-  "#494e93",
-  "#6e4384",
-  "#094763",
-  "#251c29",
+  "#7b757e",
+  "#8a3a4f",
+  "#134b34",
+  "#724c2e",
+  "#4e4e8e",
+  "#704381",
+  "#164663",
+  "#261c29",
 ]
 
 [[palette]]
@@ -354,28 +354,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fff8f3"
-foreground = "#1d2023"
-cursor = "#8d6d2c"
-selection_background = "#b3deea"
+background = "#fff9ed"
+foreground = "#1f1f22"
+cursor = "#906b1b"
+selection_background = "#afdfeb"
 ansi = [
-  "#fff2e0",
-  "#af3d13",
-  "#305b0f",
-  "#805d00",
-  "#3664a3",
-  "#ad375e",
-  "#005c40",
+  "#fcf3e2",
+  "#b33900",
+  "#335b10",
+  "#7f5c00",
+  "#3462aa",
+  "#b42e5e",
+  "#005b40",
   "#322b1f",
 
-  "#807667",
-  "#943614",
-  "#264b09",
-  "#6e4f00",
-  "#005a83",
-  "#7c4353",
-  "#004c35",
-  "#271e0d",
+  "#7f7668",
+  "#9b2f00",
+  "#2a4c0c",
+  "#6e5000",
+  "#005a86",
+  "#814152",
+  "#004d34",
+  "#271f10",
 ]
 
 [[palette]]
@@ -408,28 +408,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fff7fb"
-foreground = "#261c28"
-cursor = "#816b85"
-selection_background = "#cfd9dc"
+background = "#fff6ff"
+foreground = "#281c28"
+cursor = "#826983"
+selection_background = "#cfd9dd"
 ansi = [
-  "#fdf0fa",
-  "#b12e6f",
-  "#395922",
-  "#935318",
-  "#3557d9",
-  "#8643b9",
-  "#005679",
-  "#312a31",
+  "#faf1fa",
+  "#b12e6e",
+  "#385821",
+  "#95520d",
+  "#4857cb",
+  "#8744b2",
+  "#00557a",
+  "#302a31",
 
-  "#7e747d",
-  "#9b2559",
-  "#314820",
-  "#6f4e33",
-  "#314bb4",
-  "#6b4489",
-  "#004765",
-  "#261c28",
+  "#7d757d",
+  "#a01961",
+  "#2e4a1b",
+  "#744b2d",
+  "#414ba8",
+  "#6d4486",
+  "#004767",
+  "#271c28",
 ]
 
 [[palette]]
@@ -462,28 +462,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fff8f4"
-foreground = "#291e0e"
-cursor = "#8f662b"
-selection_background = "#ffcbc8"
+background = "#fff9f0"
+foreground = "#2c1d08"
+cursor = "#926622"
+selection_background = "#ffcbc7"
 ansi = [
-  "#fff1e5",
-  "#bc263c",
-  "#35591b",
-  "#7d5e16",
-  "#843acf",
-  "#b12f6d",
-  "#005867",
-  "#332b20",
+  "#fef1e2",
+  "#bb283e",
+  "#36591c",
+  "#805e03",
+  "#863ec5",
+  "#b7246d",
+  "#095767",
+  "#342b1f",
 
-  "#817567",
-  "#91391a",
-  "#2b4a15",
-  "#704f00",
-  "#4a46b0",
-  "#7e4257",
+  "#807668",
+  "#96350f",
+  "#2d4a16",
+  "#704e00",
+  "#5247a6",
+  "#833f56",
   "#004a4b",
-  "#291d0e",
+  "#281d10",
 ]
 
 [[palette]]
@@ -516,28 +516,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fff8f8"
-foreground = "#2b1b21"
-cursor = "#b05281"
-selection_background = "#ffc9d9"
+background = "#fff8fa"
+foreground = "#2e1921"
+cursor = "#b34f80"
+selection_background = "#fbcada"
 ansi = [
-  "#fff0f4",
-  "#af3947",
-  "#385821",
-  "#92541e",
-  "#395acd",
-  "#af326b",
-  "#005580",
-  "#34292d",
+  "#ffeff5",
+  "#ae3b49",
+  "#395921",
+  "#945319",
+  "#4959c1",
+  "#b6296b",
+  "#005582",
+  "#35292d",
 
-  "#827378",
-  "#92353f",
+  "#827479",
+  "#9a2b3c",
   "#2e491a",
-  "#6f4d31",
-  "#314eaa",
-  "#7f3d72",
-  "#00466a",
-  "#2b1b22",
+  "#754c2a",
+  "#3f4da1",
+  "#823b71",
+  "#00466e",
+  "#2b1b21",
 ]
 
 [[palette]]
@@ -570,28 +570,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fef7ff"
-foreground = "#221d2a"
-cursor = "#7c62aa"
-selection_background = "#f3cbed"
+background = "#fbf9ff"
+foreground = "#241d29"
+cursor = "#7e62a6"
+selection_background = "#efccee"
 ansi = [
-  "#f9f1fc",
-  "#b52b68",
-  "#005c3e",
-  "#8d5627",
-  "#2d5ad1",
-  "#9331c6",
-  "#005678",
-  "#2e2b33",
+  "#f6f2fc",
+  "#b42c68",
+  "#005d3d",
+  "#8f5524",
+  "#3f58cb",
+  "#9534be",
+  "#005679",
+  "#2e2b32",
 
-  "#7a757f",
-  "#962c59",
-  "#004c33",
-  "#6f4e32",
-  "#3e4e9e",
-  "#6a4487",
-  "#004860",
-  "#221d2a",
+  "#79767e",
+  "#9d2358",
+  "#004c32",
+  "#744c2c",
+  "#464e97",
+  "#694586",
+  "#0d4761",
+  "#221d2b",
 ]
 
 [[palette]]
@@ -624,27 +624,27 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fff8f7"
-foreground = "#2c1b1e"
-cursor = "#cc275f"
-selection_background = "#dad6dc"
+background = "#fff8f9"
+foreground = "#2f1a1d"
+cursor = "#ca2960"
+selection_background = "#d9d6dc"
 ansi = [
-  "#fff0f1",
-  "#be2340",
+  "#fff0f3",
+  "#bd2642",
   "#395922",
-  "#9c4e00",
-  "#6559a0",
-  "#9c3d95",
-  "#005485",
-  "#36292b",
+  "#9b4f00",
+  "#67599b",
+  "#9e3b93",
+  "#00528a",
+  "#36282b",
 
   "#847375",
-  "#96313a",
-  "#2e491b",
-  "#724c2e",
-  "#484aa6",
-  "#803a79",
-  "#00485f",
+  "#a02537",
+  "#2e4a1b",
+  "#774a25",
+  "#4f499e",
+  "#833778",
+  "#0b4760",
   "#2c1b1e",
 ]
 
@@ -678,28 +678,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fff9ea"
-foreground = "#23200e"
-cursor = "#7e7327"
-selection_background = "#f3d1b2"
+background = "#fdfae9"
+foreground = "#251f08"
+cursor = "#80710e"
+selection_background = "#efd3b8"
 ansi = [
-  "#faf3e1",
-  "#ae3e13",
-  "#255c00",
-  "#855b00",
+  "#f7f3e3",
+  "#b33900",
+  "#2c5b00",
+  "#855c00",
   "#006d7e",
-  "#b03363",
-  "#005b52",
-  "#2f2c20",
+  "#b72963",
+  "#005a52",
+  "#2f2d20",
 
   "#7b7768",
-  "#943613",
-  "#1b4c00",
-  "#6d5000",
+  "#9a3000",
+  "#244c00",
+  "#6e5000",
   "#005e6b",
-  "#7e4254",
-  "#004b41",
-  "#23200e",
+  "#833f53",
+  "#004c41",
+  "#221f10",
 ]
 
 [[palette]]
@@ -732,28 +732,28 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fff8f2"
-foreground = "#261f0d"
-cursor = "#8a6e2c"
-selection_background = "#d8d9c3"
+background = "#fff9eb"
+foreground = "#291e06"
+cursor = "#8e6c1b"
+selection_background = "#d6d9c6"
 ansi = [
-  "#fef2e0",
-  "#ae3e14",
-  "#3c5828",
-  "#805d00",
+  "#fbf3e2",
+  "#b23a00",
+  "#385920",
+  "#805e03",
   "#006e75",
-  "#ae375e",
+  "#b52d5d",
   "#005b47",
-  "#312b1f",
+  "#322b1f",
 
-  "#7f7667",
-  "#943613",
-  "#2a4a12",
-  "#6e4f00",
+  "#7e7768",
+  "#9a3000",
+  "#2b4913",
+  "#6e4f02",
   "#005f63",
-  "#7d4353",
-  "#004c3b",
-  "#271f0d",
+  "#824052",
+  "#004b3a",
+  "#261e10",
 ]
 
 [[palette]]
@@ -786,26 +786,26 @@ ansi = [
 ]
 
 [palette.colors.light]
-background = "#fbf8ff"
-foreground = "#1d1f2c"
-cursor = "#545d98"
-selection_background = "#d6d5eb"
+background = "#f8f9ff"
+foreground = "#1f1e2b"
+cursor = "#565c9b"
+selection_background = "#d4d6ea"
 ansi = [
-  "#f4f2fd",
-  "#af3b33",
-  "#065c3f",
-  "#8d5627",
-  "#49648e",
-  "#7250b1",
-  "#0c576b",
-  "#2b2b34",
+  "#f2f4fc",
+  "#ad3e36",
+  "#055c3d",
+  "#8f5524",
+  "#446498",
+  "#7450aa",
+  "#15576a",
+  "#2a2c32",
 
-  "#767680",
-  "#952f4c",
-  "#004c33",
-  "#6e4e34",
-  "#25539c",
-  "#60488a",
-  "#004959",
-  "#1d1f2b",
+  "#75767e",
+  "#9d254b",
+  "#004c32",
+  "#724c2e",
+  "#2c51a3",
+  "#634886",
+  "#00495a",
+  "#1c1e2d",
 ]
