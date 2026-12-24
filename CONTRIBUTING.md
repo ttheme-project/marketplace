@@ -73,9 +73,6 @@ When preparing your pull request:
 - **Put the character's colors in `cursor`, `selection` and `foreground`**, which
   every screen and card draws a palette by; an ANSI color holds one only where
   its hue fits that color's role.
-- **Say where the ANSI ramp's base scheme came from**:
-  [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes),
-  or a source whose license permits it.
 - **Write the other mode.** `[palette.colors]` is the palette in the mode it was
   made in, and `[palette.colors.light]` (`[palette.colors.dark]` for a light
   palette) the same palette in the other one. From a ttheme checkout,
@@ -97,6 +94,5 @@ you have up.
   [`ttheme-palette` skill](https://github.com/ttheme-project/ttheme/blob/main/skills/ttheme-palette/SKILL.md),
   with what
   [`builtin-palettes`](https://github.com/ttheme-project/ttheme/blob/main/.agents/skills/builtin-palettes/SKILL.md)
-  changes in it for this marketplace, measures and harmonizes a palette the same
-  way.
+  changes in it for this marketplace, measures and makes a palette the same way.
 - **The set format:** [Make a Palette](https://ttheme.dev/docs/guide/make).
